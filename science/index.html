@@ -614,7 +614,8 @@ async function decodeReport(hash){const data=hash.slice('#report='.length);if(!/
  const obj=JSON.parse(new TextDecoder('utf-8',{fatal:true}).decode(bytes));
  if(!obj||obj.v!==2||!Array.isArray(obj.a)||!obj.a.every(r=>Array.isArray(r)&&typeof r[0]==='number'))throw Error();
  return obj;}
-async function copyText(s,status){try{await navigator.clipboard.writeText(s);status.textContent='Copied. Open your message to Dr. Mohamed and paste it.';return;}catch{}
+async function copyText(s,status){let ok=false;try{if(navigator.clipboard&&navigator.clipboard.writeText){ok=await Promise.race([navigator.clipboard.writeText(s).then(()=>true),new Promise(r=>setTimeout(()=>r(false),900))]);}}catch{}
+ if(ok){status.textContent='Copied. Open your message to Dr. Mohamed and paste it.';return;}
  const area=el('textarea','sharetext');area.setAttribute('aria-label','Report to copy');area.value=s;area.readOnly=true;status.replaceChildren(el('p','quiet','Select and copy the report below, then paste it in your message.'),area);area.focus();area.select();}
 function row(tag,kids,cls){const n=el(tag,cls);for(const k of kids)n.append(k);return n;}
 function renderReport(){
