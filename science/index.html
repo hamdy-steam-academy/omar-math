@@ -1,0 +1,665 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex, nofollow"><title>Ecosystem Practice | Grade 7</title>
+<style>
+:root{color-scheme:light;--ink:#122a33;--sub:#4c6470;--blue:#16624f;--line:#d6e5df;--paper:#f1f8f5;--white:#fff;--teal:#0b6b57;--sand:#a9702a;--sky:#dff0f7}*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.55 system-ui,sans-serif}button,input,select{font:inherit}button,select{cursor:pointer}button:focus-visible,input:focus-visible,select:focus-visible,summary:focus-visible{outline:3px solid #2f9d7e;outline-offset:3px}.wrap{width:min(100% - 32px,1060px);margin:auto}.hero{background:radial-gradient(ellipse at 95% 10%,#1d5a4b 0%,#0d2f28 60%);color:white;padding:27px 0 30px}.hero .wrap{display:flex;justify-content:space-between;align-items:center;gap:24px}.kicker,.eyebrow{font-size:.74rem;font-weight:800;letter-spacing:.11em;text-transform:uppercase}.kicker{color:#b6e3d4}.hero h1{font-size:clamp(2rem,5vw,3.25rem);line-height:1.08;margin:.27em 0 .24em;letter-spacing:-.045em}.hero p{margin:0;color:#e2f2ec}.credit{font-weight:650}.hero mark{background:#154238;color:#d7f0e6;border:1px solid #3c7565;border-radius:16px;padding:13px 17px;font-size:1.28rem;white-space:nowrap}.layout{display:grid;grid-template-columns:244px minmax(0,1fr);gap:22px;margin:24px auto}.panel{border:1px solid var(--line);border-radius:20px;background:white;box-shadow:0 8px 22px #123a2f0a}.rail{align-self:start;padding:17px}.eyebrow{color:var(--blue);margin:0 0 10px}.rail label{display:none}.rail select{display:none}.rail nav{display:grid;gap:5px}.topic{background:white;border:1px solid transparent;color:var(--sub);text-align:left;border-radius:9px;padding:8px;min-height:44px;display:grid;grid-template-columns:22px 1fr auto;align-items:center;gap:6px;font-size:.84rem;line-height:1.25}.topic[aria-current=true]{color:#0d4437;background:#e9f6f0;border-color:#bfe0d2;font-weight:800}.topic small{font-variant-numeric:tabular-nums}.topic .n{display:inline-grid;place-items:center;width:21px;height:21px;border-radius:50%;background:#eef4f2;color:#3d5c52;font-size:.72rem;font-weight:800}.topic[aria-current=true] .n{background:#16624f;color:#fff}.rail details{margin:12px 0 0;border-top:1px solid var(--line);font-size:.86rem;color:var(--sub)}summary{cursor:pointer;padding:11px 0;font-weight:700;min-height:44px}.rail details p{margin:0}.card{padding:clamp(17px,4vw,31px)}.top{display:flex;justify-content:space-between;align-items:baseline;gap:8px;color:var(--sub);font-size:.86rem;flex-wrap:wrap}.stats{font-weight:750;color:var(--ink)}progress{display:block;width:100%;height:8px;margin:9px 0 18px;border:0;border-radius:8px;background:#e6efeb;overflow:hidden;appearance:none}progress::-webkit-progress-bar{background:#e6efeb}progress::-webkit-progress-value{background:#1c7d64}progress::-moz-progress-bar{background:#1c7d64}.viewtools{display:flex;align-items:center;justify-content:space-between;gap:8px;margin:0 0 13px;flex-wrap:wrap}.viewtools .btn{font-size:.86rem;min-height:44px;padding:6px 10px}.viewtools #livelabel{font-size:.82rem;font-weight:650;color:var(--sub)}.meta{display:flex;gap:9px;flex-wrap:wrap;align-items:center;margin-bottom:8px}.badge{border-radius:6px;padding:3px 8px;background:#e9f6f0;color:#14523f;font-size:.75rem;font-weight:750}.badge.check{background:#fdf1d9;color:#7a5312}.level{font-size:.78rem;color:var(--sub);font-weight:700}.card h2{margin:0 0 10px;line-height:1.27;font-size:clamp(1.25rem,3vw,1.65rem);letter-spacing:-.017em}.idea{font-size:1.03rem;margin:8px 0 12px}.board{display:grid;grid-template-columns:minmax(0,1fr) minmax(220px,.78fr);align-items:start;gap:14px}.visual{background:linear-gradient(#f8fdfb,#eef7f3);border:1px solid var(--line);border-radius:13px;padding:9px;text-align:center}.visual svg{display:block;width:100%;max-width:470px;margin:auto;height:auto}.diagramlabel,.worked h3{font-size:.77rem;margin:0 0 8px;text-transform:uppercase;letter-spacing:.09em;color:var(--blue)}.worked{border:1px solid var(--line);background:#fff;border-radius:13px;padding:12px 14px}.worked ol{padding-left:1.3em;margin:0;line-height:1.45}.worked li{padding:3px 0;font-size:.92rem}.remember{padding:9px 11px;border:1px solid #ecd9b0;background:#fffaee;color:#5f4515;border-radius:9px;margin:11px 0;font-size:.91rem}.vocab{display:flex;flex-wrap:wrap;gap:6px;margin:10px 0 0}.vocab span{background:#f3f8f6;border:1px solid var(--line);border-radius:999px;padding:4px 9px;font-size:.79rem;color:#37564c}.vocab b{color:#0e3c30}.teachfoot{display:flex;justify-content:space-between;gap:8px;align-items:center;flex-wrap:wrap;margin-top:14px}.btn{min-height:45px;padding:8px 15px;border:1px solid #b7d2c7;border-radius:9px;background:white;color:var(--ink);font-weight:700}.btn.primary{background:#14584a;border-color:#14584a;color:white}.btn:hover:not(:disabled){filter:brightness(.95)}.btn:disabled{opacity:.52;cursor:not-allowed}.btn.small{min-height:38px;padding:5px 11px;font-size:.84rem}.options{border:0;padding:0;margin:0;display:grid;grid-template-columns:1fr 1fr;gap:9px;min-width:0}.options button{display:flex;align-items:center;gap:9px;padding:10px 12px;border-radius:9px;border:1px solid var(--line);min-height:50px;background:#fff;text-align:left;color:var(--ink);font-weight:600;font-size:.95rem;overflow-wrap:anywhere}.options button[aria-pressed=true]{background:#eaf6f0;border-color:#4b9c80;box-shadow:inset 0 0 0 1px #4b9c80}.options button.right{background:#e7f7ee;border-color:#1f8a5f}.options button.wrong{background:#fdeeea;border-color:#c05c3c}.feedback{margin:13px 0 0;padding:10px 13px;border-left:4px solid #b44336;border-radius:7px;background:#fff3ef;color:#722a22;white-space:pre-line;overflow-wrap:anywhere}.feedback.good{border-color:var(--teal);background:#e9f6f1;color:#145747}.feedback b{display:block;margin-bottom:3px}.steps{display:flex;gap:8px;justify-content:space-between;flex-wrap:wrap;margin-top:16px}.steps div{display:flex;gap:8px;flex-wrap:wrap}.typed input{height:48px;min-width:0;width:100%;border:1px solid #93b7aa;background:white;border-radius:8px;padding:0 11px;color:var(--ink);font-weight:600}.tip{display:block;font-size:.81rem;color:var(--sub);font-weight:400;margin-top:5px}
+/* widgets */
+.widget{margin:12px 0 0;border:1px solid var(--line);border-radius:13px;background:#fbfefd;padding:11px}.widget h3{margin:0 0 4px;font-size:.95rem}.widget .hint{font-size:.82rem;color:var(--sub);margin:0 0 9px}.chips{display:flex;flex-wrap:wrap;gap:7px}.chip{min-height:42px;padding:6px 12px;border-radius:999px;border:1px solid #b7d2c7;background:#fff;font-weight:700;font-size:.88rem;color:#173f34}.chip[aria-pressed=true]{background:#14584a;color:#fff;border-color:#14584a}.chip.done{opacity:.45}.chip.ok{border-color:#1f8a5f;background:#e7f7ee}.chip.bad{border-color:#c05c3c;background:#fdeeea}.buckets{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:9px}.bucket{min-height:86px;border:2px dashed #b7d2c7;border-radius:11px;background:#fff;padding:7px;display:flex;flex-wrap:wrap;gap:5px;align-content:flex-start;text-align:left}.bucket h4{margin:0 0 5px;font-size:.8rem;letter-spacing:.06em;text-transform:uppercase;color:#3f6157;width:100%}.bucket.hot{border-color:#16624f;background:#f2fbf7}.bucket .placed{font-size:.79rem;border-radius:6px;padding:3px 7px;background:#eef7f2;border:1px solid #cfe5da;font-weight:700}.bucket .placed.bad{background:#fdeeea;border-color:#e0b3a6}.ladder{display:grid;gap:5px;margin-top:8px}.rung{display:grid;grid-template-columns:1fr auto;align-items:center;gap:8px;border:1px solid var(--line);background:#fff;border-radius:9px;padding:7px 9px;text-align:left;min-height:44px}.rung b{font-size:.88rem}.rung span{font-size:.76rem;color:var(--sub)}.rung[aria-pressed=true]{border-color:#16624f;background:#eaf6f0;box-shadow:inset 3px 0 0 #16624f}.simrow{display:flex;gap:7px;flex-wrap:wrap;margin-top:8px}.calcgrid{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:8px 0}.calcgrid label{font-size:.82rem;font-weight:700;color:#3f6157;display:grid;gap:4px}.calcgrid input{height:44px;border:1px solid #93b7aa;border-radius:8px;padding:0 10px;font-weight:700;width:100%}.out{font-size:1.02rem;margin:6px 0 0}.out b{font-size:1.3rem;color:#14523f}input[type=range]{width:100%;accent-color:#16624f;min-height:40px}
+.reportpanel{overflow-wrap:anywhere}.reportpanel h2{margin-bottom:2px}.reportpanel p{margin:7px 0}.rstats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:7px;margin:12px 0}.metric{border:1px solid var(--line);border-radius:10px;padding:9px;background:#f6fbf8}.metric b{display:block;font-size:1.25rem}.metric span{font-size:.78rem;color:var(--sub)}.reportgrid{display:grid;grid-template-columns:minmax(165px,1fr) minmax(0,1.7fr);gap:12px;align-items:start;margin:13px 0}.chart{border:1px solid var(--line);border-radius:11px;padding:10px;background:#fff}.chart h3{margin:0;color:var(--blue);font-size:.9rem}.chart svg{display:block;height:auto;width:100%}.chart .ring{max-width:196px;margin:auto}.legend{display:flex;gap:12px;flex-wrap:wrap;color:var(--sub);font-size:.78rem}.legend i{display:inline-block;width:10px;height:10px;border-radius:3px;margin-right:4px}.correctkey{background:#087c62}.wrongkey{background:#c05c3c}.rrow{margin-top:5px}.rrow strong{font-size:.8rem}.rrow div{display:flex;justify-content:space-between;gap:5px;font-size:.74rem}.rrow svg{width:100%;height:9px}.log{margin:8px 0;padding:0;list-style:none}.log li{border-top:1px solid var(--line);padding:7px 0}.log li:last-child{border-bottom:1px solid var(--line)}.log li p{font-size:.9rem;margin:0}.log li p:last-child{color:var(--sub);font-size:.84rem}.log .yes{color:#00624f}.log .no{color:#942f22}.rfoot{display:flex;flex-wrap:wrap;margin:12px 0;gap:7px}.quiet{font-size:.84rem;color:var(--sub)}#share-status{min-height:24px}.sharetext{width:100%;min-height:88px;padding:7px}footer .wrap{padding:0 0 22px;font-size:.82rem;color:var(--sub)}[hidden]{display:none!important}.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+@media(max-width:700px){.hero .wrap{display:block}.hero{padding:19px 0 20px}.hero mark{display:none}.layout{grid-template-columns:1fr;gap:10px;margin:12px auto}.rail{padding:10px 13px}.rail nav,.rail .eyebrow,.rail details{display:none}.rail label{display:grid;grid-template-columns:auto minmax(0,1fr);align-items:center;gap:8px;font-weight:750;font-size:.86rem}.rail select{display:block;width:100%;min-height:44px;border:1px solid var(--line);border-radius:8px;padding:5px;color:var(--ink);background:white}.options{gap:7px;grid-template-columns:1fr}.options button{padding:8px 10px;font-size:.95rem}.btn{padding:7px 11px}progress{margin-bottom:14px}.board,.reportgrid{grid-template-columns:1fr}.card{padding:15px}.visual{padding:6px}.viewtools{margin-bottom:5px}.viewtools .btn{font-size:.77rem}.viewtools #livelabel{font-size:.75rem}.reportgrid .ring{max-width:150px}.buckets{grid-template-columns:1fr}.bucket{min-height:74px}}
+@media(max-width:360px){.wrap{width:calc(100% - 22px)}.calcgrid{grid-template-columns:1fr}}
+.subjbar{background:#0d2f28;border-bottom:1px solid #1d5a4b}.subjbar .wrap{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:7px 0;font-size:.82rem;font-weight:750}.subjbar a{color:#cfe8df;text-decoration:none;padding:6px 11px;border-radius:9px;min-height:38px;display:inline-flex;align-items:center}.subjbar a[aria-current=true]{background:#1f7a5c;color:#fff}.subjbar nav{display:flex;gap:6px}
+</style></head><body>
+<div class="subjbar"><div class="wrap"><a href="../">Omar’s practice</a><nav><a href="../maths/">Maths</a><a href="../science/" aria-current="true">Science</a></nav></div></div>
+<header class="hero"><div class="wrap"><div><div class="kicker">Grade 7 · Unit 4 Ecosystem Structure · Lesson 1</div><h1>What Makes an Ecosystem?</h1><p>Omar's practice session · <span class="credit">Created by Dr. Mohamed Hamdy</span></p></div><mark aria-hidden="true">🌵 🦎 ☀️</mark></div></header>
+<main class="wrap layout"><aside class="panel rail"><h2 class="eyebrow">Lesson ideas</h2><label>Idea <select id="select"></select></label><nav id="nav" aria-label="Lesson ideas"></nav><details><summary>Quick guide</summary><p>Read the short idea, look at the picture, then practise. Each idea starts with a one-sentence explanation and a worked example from the book. You can retry any question and keep going.</p></details></aside>
+<section class="panel card" aria-label="Lesson and practice"><div class="top"><span id="counter"></span><span class="stats" id="score"></span></div><progress id="progress" aria-label="Questions solved"></progress><div class="viewtools"><span id="livelabel"></span><button class="btn" id="report-btn" type="button">Session report</button></div><div id="teach" hidden></div><div class="reportpanel" id="report" hidden></div><div id="practice" hidden><div class="meta"><span class="badge" id="lesson"></span><span class="badge check" id="qtag" hidden></span><span class="level" id="level"></span></div>
+<h2 id="prompt" tabindex="-1"></h2><div id="answer"></div><div id="feedback" class="feedback" role="status" hidden></div><div class="steps"><div><button class="btn primary" type="button" id="check">Check answer</button><button class="btn" type="button" id="next">Next →</button></div><button class="btn" type="button" id="back">← Back</button></div></div></section></main>
+<footer><div class="wrap">Progress is saved on this device. No sign-in and no automatic reports.</div></footer><noscript><div class="wrap">Turn on JavaScript to check your answers.</div></noscript>
+<script>
+'use strict';
+const TOPICS=[
+ {name:'What is an ecosystem',tag:'Ecosystem'},
+ {name:'Organism to ecosystem',tag:'Levels'},
+ {name:'Habitats',tag:'Habitat'},
+ {name:'Biotic and abiotic',tag:'Factors'},
+ {name:'Depending on each other',tag:'Interactions'},
+ {name:'Change and stability',tag:'Change'},
+ {name:'Population density',tag:'Density'},
+ {name:'Limiting factors and carrying capacity',tag:'Limits'}
+];
+const TEACH=[
+ {idea:'An ecosystem is a system. It is all the living things in a place, all the non-living things there, and the way they work on each other.',
+  steps:['Start with the desert: the cactus, the lizard and the insects are the living parts.','Sunlight, sand, air and temperature are the non-living parts.','The cactus uses sunlight and water. The lizard eats insects and hides under rocks.','All of that together, plus the way it interacts, is the ecosystem.'],
+  rule:'An ecosystem is not just a list of organisms. It is the interactions that make it a system.',
+  vocab:[['ecosystem','all the biotic factors, all the abiotic factors, and their interactions working together']],
+  visual:'desert'},
+ {idea:'Life is organised in steps: one organism, then all of one species, then all the species, then the whole system with its non-living parts.',
+  steps:['One frog near a pond is an organism.','All the frogs of the same species in that pond are a population.','The frogs, fish, insects, plants and microorganisms together are the community.','That community plus sunlight, water, soil and temperature is the ecosystem.'],
+  rule:'Population = one species. Community = all the populations. Ecosystem = community + abiotic factors.',
+  vocab:[['organism','a single living individual'],['population','all members of one species living together in an area'],['community','all the populations interacting in an area'],['ecosystem','the community plus all the abiotic factors'],['cellular level','where organisation begins in an organism: cells build into tissues, organs and organ systems']],
+  visual:'ladder'},
+ {idea:'A habitat is the place where an organism lives. It has to give the organism exactly what it needs.',
+  steps:['A desert lizard lives on hot sand, with sparse plants for cover and insects for food.','A trout lives in cold, oxygen-rich streams with rocky bottoms.','Both places match the needs of the organism that lives there.'],
+  rule:'A habitat is not just any place. It has to match the organism\u2019s needs: food, water, shelter and space.',
+  vocab:[['habitat','the place where an organism lives; the combination of resources and conditions that match its needs']],
+  visual:'habitat'},
+ {idea:'Biotic factors are the living parts of an environment. Abiotic factors are the non-living parts that make life possible.',
+  steps:['Biotic: plants, animals, fungi, bacteria, and decaying trees.','Abiotic: sunlight, water, air, soil and rocks, and temperature.','A decaying tree looks dead, but it is still biotic: it is the remains of a once-living thing.'],
+  rule:'Decaying trees are biotic. Sunlight, water, air, soil and temperature are abiotic.',
+  vocab:[['biotic factors','all the living components of an environment'],['abiotic factors','all the non-living components that create the conditions for life']],
+  visual:'sort'},
+ {idea:'Living things depend on each other and on the non-living parts. Energy starts with the sun, moves through plants to animals, and decomposers return material to the soil.',
+  steps:['Plants use sunlight, water and minerals from the soil.','Insects eat the plants. The frog eats the insects. The heron eats the frog.','When any of these die, bacteria and fungi break them down and the nutrients go back into the system.'],
+  rule:'Follow one organism: what it eats, what eats it, and what it needs from the non-living environment.',
+  vocab:[['interaction','when one part of an ecosystem affects another part']],
+  visual:'food'},
+ {idea:'A change in one part ripples through the whole ecosystem. Stability means keeping balance, not staying the same.',
+  steps:['Water levels in the pond fall during a drought, so the frog\u2019s habitat changes.','With less water, fewer insects survive.','The frog population may decrease.','As the frog population changes, other organisms in the community are affected too.'],
+  rule:'A small change may have a small effect. A change bigger than the system can adjust to shifts its structure.',
+  vocab:[['stability','the ability to maintain balance despite small environmental variations'],['disturbance','an event, such as a storm or a drought, that changes ecosystem structure']],
+  visual:'ripple'},
+ {idea:'Population density tells you how crowded one species is: the number of individuals in a unit of area.',
+  steps:['A researcher counts 50 oak trees in a 100-square-metre plot.','Population density = number of organisms \u00f7 area.','50 \u00f7 100 = 0.5. So the density is 0.5 oak trees per square metre.'],
+  rule:'Population density = number of organisms \u00f7 area. The answer is individuals per square metre.',
+  vocab:[['population density','the number of individuals of one species per unit of area']],
+  visual:'density'},
+ {idea:'A limiting factor is anything that restricts how much a population can grow. Carrying capacity is the largest population the environment can support over a long time.',
+  steps:['No ecosystem can support an unlimited population.','As a population gets close to the limit, scarce food makes it harder to survive and reproduce, so growth slows.','A new disease can lower the limit. A new food source can raise it.','That is why ecosystems are described as dynamic.'],
+  rule:'No ecosystem can support an unlimited population.',
+  vocab:[['limiting factor','any biotic or abiotic factor that restricts the growth, abundance or distribution of a population'],['carrying capacity','the largest population size the environment can support over a long period of time']],
+  visual:'curve'}
+];
+const Q=[];let qi=0;
+const mc=(s,r,p,o,a,w,tag)=>Q.push({s,r,p,o,a,w,tag,kind:'choice'});
+const tf=(s,r,p,a,w,tag)=>mc(s,r,p,['True','False'],a,w,tag);
+const numq=(s,r,p,a,w)=>Q.push({s,r,p,a:String(a),w,kind:'num'});
+const sh=(s,r,p,a,acc,w)=>Q.push({s,r,p,a,w,kind:'short',acc});
+const sortq=(s,r,item,cat,w)=>Q.push({s,r,p:'Where does it belong: '+item+'?',o:['Biotic','Abiotic'],a:cat,w,kind:'sort',item});
+/* Topic 0 — What is an ecosystem */
+mc(0,0,'Which best describes an ecosystem?',['All the living things in a place','All the living things, all the non-living things, and how they interact','Only the animals that live in a place','A group of organisms of the same species'],1,'An ecosystem includes the biotic factors, the abiotic factors, and their interactions working together.');
+tf(0,0,'An ecosystem is just a collection of organisms and their surroundings.', 'False','The book says it is more than that: it is a dynamic system where biotic factors, abiotic factors and their interactions work together.');
+mc(0,0,'Which of these is an ecosystem?',['A single cactus','A compost pile','A rock','A lizard'],'A compost pile','A compost pile has living things, non-living things and interactions. The book gives ponds and compost piles as small ecosystems.');
+tf(0,0,'A pond can be an ecosystem.','True','The book calls ponds small ecosystems that connect to larger ones.');
+mc(0,0,'Why do scientists study ecosystems?',['To understand how changes in one part ripple through the whole system','To count every organism on Earth','To stop ecosystems from ever changing','To remove all limiting factors'],0,'Scientists study ecosystems to understand how changes in one part ripple through the entire system.');
+tf(0,0,'The non-living parts of a place are part of its ecosystem.','True','An ecosystem is the living parts, the non-living parts and their interactions.');
+mc(0,1,'Which is NOT part of an ecosystem?',['The soil','The sunlight','The temperature','A drawing of the ecosystem'],'A drawing of the ecosystem','Soil, sunlight and temperature are abiotic parts of the ecosystem. A drawing is a picture of it, not a part of it.');
+tf(0,1,'If one part of an ecosystem changes, the other parts are not affected.','False','Changes in one part ripple through the entire system.');
+sh(0,1,'An ecosystem is a ______ system where biotic factors, abiotic factors and their interactions work together.','dynamic',['dynamic'],'The book calls an ecosystem a dynamic system.');
+tf(0,1,'Small ecosystems, like ponds, connect to larger ones, like forests or oceans.','True','Small ecosystems connect to larger ones.');
+mc(0,1,'The desert in Figure 1.1 has a cactus, a lizard, sand, sunlight and temperature. What makes it an ecosystem?',['It has more than one living thing','It includes living things, non-living things and their interactions','It is hot and dry','It has a picture in a book'],1,'An ecosystem is the living parts, the non-living parts and the way they interact.');
+tf(0,2,'A compost pile is too small to be an ecosystem.','False','The book names ponds and compost piles as small ecosystems.');
+mc(0,2,'What is the focus question of this whole lesson?',['How do living and non-living factors interact?','How many species live on Earth?','What is the biggest ecosystem?','Why do organisms need names?'],0,'The essential question is: how do living and non-living factors interact?');
+mc(0,2,'Which sentence uses the word ecosystem correctly?',['The ecosystem of the lizard is its sharp claws.','The pond is an ecosystem: frogs, insects, plants, water, sunlight and soil all interact there.','An ecosystem is a list of animals in a book.','An ecosystem is only the non-living parts of a place.'],1,'An ecosystem is the living things, the non-living things and their interactions.');
+tf(0,2,'An ecosystem includes interactions, not just a list of parts.','True','It is a system, so the interactions matter.');
+/* Topic 1 — Levels of organisation */
+mc(1,0,'What is one single living individual called?',['A population','An organism','A community','An ecosystem'],1,'One living individual is an organism.');
+mc(1,0,'All the squirrels in one park are...',['an organism','a population','a community','an ecosystem'],1,'A population is all members of one species living together in an area.');
+mc(1,0,'Squirrels, oak trees, hawks, fungi and earthworms in the same park together form...',['a population','a community','an organism','a habitat'],1,'A community is all the populations interacting in an area.');
+mc(1,0,'The community plus soil, sunlight, rainfall and rocks is...',['a population','a community','an ecosystem','a habitat'],2,'An ecosystem is the community plus all the abiotic factors.');
+tf(1,0,'A population can include two different species.','False','A population is all members of one species.');
+tf(1,0,'All the frogs of the same species in a pond form a population.','True','Same species, same area: that is a population.');
+mc(1,0,'Which level comes right after population?',['Organism','Community','Ecosystem','Cellular level'],1,'The order is organism, population, community, ecosystem.');
+mc(1,0,'Put the levels in order from smallest to largest.',['Organism, population, community, ecosystem','Population, organism, ecosystem, community','Community, population, organism, ecosystem','Ecosystem, community, population, organism'],0,'Each level contains the one before it.');
+sh(1,0,'All members of one species living together in an area.','population',['population'],'That is a population.');
+sh(1,0,'All the populations interacting in an area.','community',['community'],'That is a community.');
+mc(1,1,'A single frog near a pond is...',['a population','an organism','a community','an ecosystem'],1,'One frog is one organism.');
+mc(1,1,'The frogs, fish, insects, plants and microorganisms in a pond together are...',['a population','a community','an ecosystem','an organism'],1,'All the populations together make the community.');
+mc(1,1,'That community plus sunlight, water, soil and temperature is...',['a population','a habitat','an ecosystem','a species'],2,'Community plus abiotic factors is the ecosystem.');
+tf(1,1,'The hawks and earthworms in the same park belong to the squirrel population.','False','Population refers only to members of the same species.');
+mc(1,1,'Which level includes the non-living factors?',['Organism','Population','Community','Ecosystem'],3,'Only the ecosystem level includes the abiotic factors.');
+tf(1,1,'The cellular level is where organisation begins in an organism.','True','Cells build into tissues, organs and organ systems.');
+mc(1,2,'Which list is in the book\u2019s order, starting at the smallest?',['Cellular level, organism, population, community, ecosystem','Organism, cellular level, population, community, ecosystem','Population, cellular level, organism, community, ecosystem','Community, population, organism, cellular level, ecosystem'],0,'The ladder starts at the cellular level and ends at the ecosystem.');
+mc(1,2,'A group of oak trees of the same species in one area is a population because...',['they are all plants','they are the same species living in one area','they are the same size','they are all alive'],1,'A population is one species in one area.');
+/* Topic 2 — Habitats */
+mc(2,0,'What is a habitat?',['The place where an organism lives','All the living things in an area','The number of organisms in an area','A group of the same species'],0,'A habitat is the place where an organism lives.');
+tf(2,0,'A habitat is just any place where an organism could live.','False','It is the specific combination of resources and conditions that match the organism\u2019s needs.');
+mc(2,0,'A desert lizard\u2019s habitat includes...',['cold, oxygen-rich water','hot sand, sparse plants for cover, and insects for food','deep snow and pine trees','ocean water and coral'],1,'That is the book\u2019s example of a lizard\u2019s habitat.');
+mc(2,0,'A trout\u2019s habitat is...',['hot sand and rocks','cold, oxygen-rich streams with rocky bottoms','a compost pile','dry desert air'],1,'The book describes a trout\u2019s habitat as cold, oxygen-rich streams with rocky bottoms.');
+tf(2,0,'Two different species can live in the same habitat.','True','A pond habitat holds frogs, fish, insects and plants.');
+mc(2,0,'Which of these is something a habitat must give an organism?',['Food for energy','Water for life processes','Shelter from predators or weather','All of these'],3,'Organisms need food, water, shelter and enough space.');
+tf(2,1,'Habitat and ecosystem mean the same thing.','False','A habitat is the place one organism lives. An ecosystem includes all the organisms, the non-living parts and their interactions.');
+sh(2,1,'The place where an organism lives.','habitat',['habitat'],'That is a habitat.');
+mc(2,1,'A highway divides a forest. How does that change the deer\u2019s habitat?',['It gives the deer more food','It can separate the deer from resources on the other side','It makes the deer a population','It removes the non-living factors'],1,'Highways can divide habitats, so the deer may not reach the resources it needs.');
+tf(2,1,'When organisms cannot reach the resources they need, their survival may be threatened.','True','That is what the deer by the highway shows.');
+mc(2,1,'Why might the deer by the highway take the risk of crossing?',['To find food, water or shelter on the other side','To count the cars','To change its species','To become an ecosystem'],0,'The deer may need resources that are on the other side of the road.');
+tf(2,2,'Every organism needs enough space to grow and reproduce.','True','Space is one of the conditions organisms need.');
+mc(2,2,'Which statement about a habitat is correct?',['A habitat is the same for every organism','A habitat matches the needs of the organism that lives there','A habitat is only the non-living parts','A habitat is always very large'],1,'A habitat is the combination of resources and conditions that match an organism\u2019s needs.');
+mc(2,2,'Organisms need food mainly for...',['energy','a name','a habitat','a population'],0,'Food gives organisms energy.');
+/* Topic 3 — Biotic and abiotic */
+sortq(3,0,'cactus','Biotic','A cactus is a living plant.');
+sortq(3,0,'sunlight','Abiotic','Sunlight is non-living; it powers photosynthesis.');
+sortq(3,0,'lizard','Biotic','A lizard is a living animal.');
+sortq(3,0,'sand','Abiotic','Sand is non-living.');
+sortq(3,0,'bacteria','Biotic','Bacteria are living, even though they are tiny.');
+sortq(3,0,'temperature','Abiotic','Temperature is a non-living condition.');
+sortq(3,0,'water','Abiotic','Water is a non-living part of the environment.');
+sortq(3,0,'hawk','Biotic','A hawk is a living animal.');
+sortq(3,0,'soil','Abiotic','Soil is non-living; it provides minerals and support.');
+sortq(3,0,'a decaying log','Biotic','A decaying tree is still biotic: it is the remains of a once-living thing.');
+sortq(3,1,'air','Abiotic','Air is non-living; it carries oxygen and carbon dioxide.');
+sortq(3,1,'fungi','Biotic','Fungi are living things that break down dead material.');
+sortq(3,1,'a rock','Abiotic','Rocks are non-living.');
+sortq(3,1,'an earthworm','Biotic','An earthworm is a living animal.');
+sortq(3,1,'an oak tree','Biotic','An oak tree is a living plant.');
+sortq(3,1,'rainfall','Abiotic','Rainfall is a non-living condition.');
+tf(3,0,'A decaying tree is abiotic because it is no longer alive.','False','Decaying trees are still classified as biotic factors because they are the remains of once-living things.');
+tf(3,0,'Sunlight powers photosynthesis.','True','That is one of the abiotic factors the book lists.');
+mc(3,1,'Which abiotic factor provides minerals, support and terrain?',['Sunlight','Soil and rocks','Bacteria','Fungi'],1,'Soil and rocks provide minerals, support and terrain.');
+mc(3,1,'Air contains...',['oxygen and carbon dioxide','only water','sand and rocks','sunlight'],0,'Air contains oxygen and carbon dioxide.');
+mc(3,1,'Which is a biotic factor?',['Temperature','Fungi','Soil','Air'],1,'Fungi are living, so they are biotic.');
+mc(3,1,'Which is an abiotic factor?',['Bacteria','Water','A hawk','Grass'],1,'Water is non-living.');
+mc(3,2,'Which list is all abiotic?',['Sunlight, water, air, soil, temperature','Cactus, lizard, bacteria, fungi','Sunlight, cactus, water, hawk','Bacteria, air, fungi, rock'],0,'All five in the first list are non-living.');
+tf(3,2,'Bacteria and other microscopic life are biotic factors.','True','They are living, so they are biotic.');
+sh(3,2,'All the living components of an environment.','biotic factors',['biotic'],'Those are the biotic factors.');
+sh(3,2,'All the non-living components that create conditions for life.','abiotic factors',['abiotic'],'Those are the abiotic factors.');
+mc(3,2,'Plants that make food from sunlight are...',['abiotic factors','biotic factors','limiting factors','populations'],1,'Plants are living, so they are biotic factors.');
+/* Topic 4 — Depending on each other */
+mc(4,0,'In a pond, which organism gets its energy directly from the sun?',['The frog','The plants','The heron','The bacteria'],1,'Plants make food from sunlight.');
+mc(4,0,'A frog eats insects. What does this tell you?',['The frog depends on insects for food','The frog makes its own food','The frog is abiotic','The frog is a population'],0,'Eating insects is a dependence on another living thing.');
+mc(4,0,'If the insects in a pond disappear, what is most likely to happen to the frogs?',['They will have less food, so the population may decrease','They will make their own food','They will become plants','Nothing will change'],0,'Fewer insects means less food for the frogs.');
+mc(4,0,'What do fungi and bacteria do with dead material?',['They break it down and cycle nutrients','They turn it into sunlight','They make it abiotic','They count it'],0,'They break down dead material and cycle nutrients.');
+tf(4,0,'Organisms live in isolation from the non-living parts of their surroundings.','False','Organisms constantly interact with the non-living parts.');
+mc(4,0,'Which is a living thing depending on a non-living part?',['A frog eating an insect','A plant using sunlight','A heron eating a frog','A hawk eating a squirrel'],1,'Sunlight is non-living, and the plant depends on it.');
+mc(4,0,'Which is an interaction between two living things?',['A cactus standing in the sun','A frog eating an insect','Sand warming up','Rain falling'],1,'Both the frog and the insect are living.');
+tf(4,0,'Every organism in the desert picture depends on the non-living conditions around it.','True','The book says every organism depends on sunlight, sand and temperature.');
+mc(4,1,'Put the pond food chain in order.',['Plants, insects, frog, heron','Frog, plants, heron, insects','Heron, frog, insects, plants','Insects, plants, frog, heron'],0,'Energy moves from plants to insects to frog to heron.');
+mc(4,1,'Herons eat frogs. If the frog population falls, the herons may...',['have less food','make their own food','become abiotic','turn into insects'],0,'The herons depend on the frogs for food.');
+mc(4,1,'What do plants take from the soil?',['Minerals and water','Sunlight','Oxygen only','Insects'],0,'Soil provides minerals and support.');
+tf(4,1,'Decomposers return nutrients to the ecosystem.','True','Bacteria and fungi break down dead material and cycle nutrients.');
+mc(4,1,'Which statement about interactions is true?',['Only animals interact','Living things interact with living and non-living parts','Interactions do not change anything','Only non-living parts interact'],1,'Organisms interact with other organisms and with the non-living parts.');
+sh(4,2,'Organisms that break down dead material.','decomposers',['decomposer','fungi','bacteria'],'Fungi and bacteria break down dead material.');
+/* Topic 5 — Change and stability */
+mc(5,0,'During a drought, what happens first in the pond?',['Water levels decrease','The herons make more food','The frogs become plants','The sunlight stops'],0,'Less rain means water levels fall.');
+mc(5,0,'With less water, what happens to insects in the pond?',['Fewer insects may survive','More insects appear','Insects become abiotic','Nothing changes'],0,'Fewer insects may survive when there is less water.');
+mc(5,0,'As the frog population changes, what happens to other organisms?',['They may also be affected','They are never affected','They become non-living','They stop interacting'],0,'A change at one level can influence the whole ecosystem.');
+tf(5,0,'Stability means an ecosystem never changes.','False','Stability is the ability to maintain balance despite small environmental variations.');
+tf(5,0,'A small temperature change may have minimal impact.','True','The book gives this as an example of a small change.');
+tf(5,0,'A prolonged drought may significantly alter population patterns.','True','The book gives this as an example of a large change.');
+mc(5,0,'If change exceeds the system\u2019s capacity to adjust...',['the structure of the ecosystem may shift','nothing happens','the ecosystem stops being an ecosystem','all organisms become abiotic'],0,'Some populations may decrease while others increase.');
+mc(5,0,'Which is a disturbance?',['A major storm that knocks down trees','A sunny afternoon','A rock on the ground','A name for a species'],0,'A storm is a disturbance that can change ecosystem structure.');
+mc(5,1,'Why are ecosystems described as dynamic?',['Because conditions and carrying capacity can change','Because they never change','Because they have no interactions','Because they are all the same'],0,'Conditions change, so carrying capacity changes too.');
+tf(5,1,'A change at one level can influence the entire ecosystem.','True','That is the lesson of the pond drought.');
+mc(5,1,'Put the drought ripple in order.',['Less water, fewer insects, fewer frogs, other organisms affected','Fewer frogs, less water, more insects, storms','More insects, less water, fewer frogs, more plants','Less water, more frogs, fewer insects, no change'],0,'The change moves from the water to the insects, then the frogs, then the rest of the community.');
+sh(5,1,'The ability to maintain balance despite small environmental variations.','stability',['stability'],'That is stability.');
+mc(5,1,'Explain how a decrease in one abiotic factor could indirectly affect multiple populations.',['Organisms depend on that factor, so populations that need it may decline, and the organisms that depend on them are affected too','It cannot affect more than one population','Only the non-living parts change','Populations never depend on abiotic factors'],0,'Fewer resources affect the populations that use them, and then the populations that depend on those.','Progress Check 3');
+mc(5,2,'A storm knocks down many trees in a forest. What happens to the ecosystem\u2019s structure?',['It may shift: some populations decrease and others may increase','It stays exactly the same','The abiotic factors disappear','It becomes a population'],0,'When change exceeds the system\u2019s capacity to adjust, structure shifts.');
+tf(5,2,'Scientists use evidence and reasoning to judge how ecosystem structure affects recovery.','True','The book says scientists analyse changes using evidence and reasoning.');
+mc(5,2,'Which change is most likely to have a minimal impact?',['A small temperature change','A prolonged drought','A major storm','A new disease'],0,'A small temperature change may have minimal impact.');
+tf(5,2,'When conditions change, carrying capacity can change too.','True','A new disease or a new food source changes carrying capacity.');
+mc(5,2,'Which question would help a scientist explain a change in an ecosystem?',['Which populations are directly affected, which indirectly, and how did the community structure shift?','How many letters are in the species name?','What colour is the pond?','How old is the scientist?'],0,'Those are the questions the book asks about water availability.');
+/* Strong explanations */
+mc(5,1,'Which is the stronger scientific explanation?',['The rabbit population decreased.','The rabbit population decreased because there was less plant growth during the drought, so less food was available.','The rabbits did not like the weather.','The rabbit population decreased, and that is all we know.'],1,'The stronger explanation names the change, links it to food, and supports the reasoning.','Explanation');
+mc(5,1,'Which is the stronger scientific explanation for fewer frogs in a pond?',['There were fewer frogs.','Fewer frogs were found because the drought lowered the water level, fewer insects survived, and the frogs had less food.','Frogs are not very nice animals.','The pond looked different.'],1,'It names the cause and shows how it reached the frogs.','Explanation');
+mc(5,2,'Which is the stronger scientific explanation for a forest after a storm?',['The forest changed.','After the storm knocked down many trees, some populations lost shelter, so their numbers may fall, while others may increase.','Storms are scary.','Trees fell down.'],1,'It identifies the change, the factor, and how populations are affected.','Explanation');
+mc(5,2,'Which is the stronger scientific explanation for a rise in a deer population?',['There are more deer now.','A new food source became available, so more deer could survive and reproduce, and the population grew toward the new carrying capacity.','Deer are interesting.','The deer moved.'],1,'It names the resource change and links it to survival and growth.','Explanation');
+mc(5,2,'A strong scientific explanation must include...',['evidence that supports the reasoning','only a description of what was seen','a guess with no evidence','a list of species names'],0,'The book says a strong explanation includes evidence to support the reasoning.','Explanation');
+mc(5,2,'Which sentence is evidence rather than a claim?',['Water levels in the pond fell by half during the drought.','The frogs were unhappy.','Frogs are the best pond animals.','The pond is a lovely place.'],0,'A measurement is evidence; the others are opinions.','Explanation');
+mc(5,1,'What makes this explanation weak: \u201cThe frog population decreased because the pond dried up\u201d?',['It does not explain how the change affected the frogs\u2019 food or habitat','It is too long','It names the drought','It is about frogs'],0,'The stronger explanation links the drought to fewer insects and less food.','Explanation');
+mc(5,2,'Which explanation best matches the book\u2019s strong example?',['The population decreased.','The population decreased because plant growth fell during the drought, so there was less food.','The population decreased because it is smaller now.','The population decreased, probably.'],1,'It gives the cause and the evidence behind it.','Explanation');
+/* Topic 6 — Population density */
+mc(6,0,'Population density is...',['the number of individuals of one species per unit of area','the number of species in an area','the number of habitats in an area','the number of non-living factors'],0,'Population density counts individuals of one species per unit of area.');
+mc(6,0,'Which formula is correct?',['Population density = number of organisms \u00f7 area','Population density = area \u00f7 number of organisms','Population density = number of organisms \u00d7 area','Population density = number of species \u00f7 area'],0,'Divide the number of organisms by the area.');
+numq(6,0,'50 oak trees in a 100 m\u00b2 plot. What is the population density, in trees per m\u00b2?',0.5,'50 \u00f7 100 = 0.5 trees per square metre.');
+numq(6,0,'20 fish in a 4 m\u00b2 area of pond. What is the population density, in fish per m\u00b2?',5,'20 \u00f7 4 = 5 fish per square metre.');
+numq(6,0,'30 plants in a 10 m\u00b2 plot. What is the population density, in plants per m\u00b2?',3,'30 \u00f7 10 = 3 plants per square metre.');
+numq(6,1,'12 birds counted in a 3 m\u00b2 area. What is the population density, in birds per m\u00b2?',4,'12 \u00f7 3 = 4 birds per square metre.');
+numq(6,1,'100 ants in a 25 m\u00b2 area. What is the population density, in ants per m\u00b2?',4,'100 \u00f7 25 = 4 ants per square metre.');
+numq(6,1,'8 cacti in a 16 m\u00b2 area. What is the population density, in cacti per m\u00b2?',0.5,'8 \u00f7 16 = 0.5 cacti per square metre.');
+numq(6,1,'A researcher counts 60 ants in a 5 m\u00b2 garden plot. What is the population density, in ants per m\u00b2?',12,'60 \u00f7 5 = 12 ants per square metre.');
+numq(6,2,'24 lizards in a 6 m\u00b2 area. What is the population density, in lizards per m\u00b2?',4,'24 \u00f7 6 = 4 lizards per square metre.');
+tf(6,0,'Population density is the number of species in an area.','False','It is the number of individuals of one species per unit of area.');
+tf(6,0,'Population density helps scientists compare populations in different ecosystems.','True','That is one of its uses in the book.');
+tf(6,1,'Population density can show how a population changes over time.','True','Scientists track density over time.');
+mc(6,1,'Which two numbers do you need to calculate population density?',['Number of organisms and area','Number of species and area','Number of organisms and time','Area and temperature'],0,'You divide the number of organisms by the area.');
+mc(6,1,'Which population has the higher density?',['50 trees in 100 m\u00b2','50 trees in 200 m\u00b2','They are the same','There is no way to tell'],0,'The same number of trees in half the area gives twice the density: 0.5 compared with 0.25 trees per m\u00b2.');
+mc(6,2,'A density of 0.5 trees per m\u00b2 in a 100 m\u00b2 plot means...',['there are 50 trees','there are 0.5 trees','there are 200 trees','there are 100 trees'],0,'0.5 per square metre over 100 square metres is 50 trees.');
+sh(6,2,'The number of individuals of one species per unit of area.','population density',['population density'],'That is population density.');
+mc(6,2,'Which unit fits population density?',['Organisms per square metre','Metres per second','Degrees Celsius','Litres per minute'],0,'Density is organisms per unit of area.');
+mc(6,2,'A low density might show that a population is...',['struggling to find resources','always growing','not living in an ecosystem','abiotic'],0,'The Warm-Up says a low density may show a population is struggling to find resources or recover.');
+/* Topic 7 — Limiting factors and carrying capacity */
+mc(7,0,'A limiting factor is...',['any biotic or abiotic factor that restricts the growth, abundance or distribution of a population','any animal that eats plants','the number of species in an area','a place where an organism lives'],0,'That is the book\u2019s definition of a limiting factor.');
+mc(7,0,'Carrying capacity is...',['the largest population size the environment can support over a long period','the number of organisms in one square metre','the number of species in an ecosystem','the amount of sunlight in an area'],0,'That is the book\u2019s definition of carrying capacity.');
+tf(7,0,'No ecosystem can support an unlimited population.','True','The book says this directly.');
+mc(7,0,'Which is a common limiting factor named in the book?',['Food','The scientist\u2019s name','The colour of the soil','The number of pages in the book'],0,'Food is one of the common limiting factors.');
+mc(7,0,'Which list gives common limiting factors?',['Food, water, sunlight, shelter, space','Food, names, colours, shapes','Sunlight, songs, stories','Water, numbers, letters'],0,'The book lists food, water, sunlight, shelter and space.');
+tf(7,0,'As a population approaches carrying capacity, the limiting factor becomes more important.','True','That is how growth slows near the limit.');
+tf(7,1,'Carrying capacity never changes.','False','If conditions change, carrying capacity changes too.');
+mc(7,1,'A new food source becomes available. What happens to carrying capacity?',['It increases','It decreases','It stays the same','It disappears'],0,'More food can support a larger population.');
+mc(7,1,'A new disease appears. What happens to carrying capacity?',['It decreases','It increases','It stays the same','It becomes a population'],0,'A disease can reduce the population the environment supports.');
+mc(7,1,'If food is scarce, members of the population may...',['struggle to survive and reproduce, slowing growth','make their own food','become abiotic','grow faster'],0,'Scarce food makes survival and reproduction harder.');
+sh(7,1,'The largest population size the environment can support over a long period.','carrying capacity',['carrying capacity'],'That is carrying capacity.');
+sh(7,1,'Any biotic or abiotic factor that restricts the growth, abundance or distribution of a population.','limiting factor',['limiting factor'],'That is a limiting factor.');
+mc(7,1,'A drought reduces water in an ecosystem. What happens to carrying capacity?',['It decreases','It increases','It stays the same','It turns into a limiting factor'],0,'Less water means the environment supports fewer organisms.');
+mc(7,2,'Which is an abiotic limiting factor?',['Water','A predator','Food plants','A disease'],0,'Water is non-living.');
+mc(7,2,'Why is resource availability considered a limiting factor?',['Because organisms need those resources, and how much is available limits how large a population can grow','Because resources are non-living','Because resources never change','Because scientists like counting them'],0,'A population cannot grow beyond what its resources can support.','Progress Check 3');
+tf(7,2,'When conditions change, the carrying capacity of the ecosystem changes too.','True','A new disease or a new food source changes the carrying capacity.');
+mc(7,2,'What happens when a population goes above the carrying capacity?',['Some members struggle to survive and reproduce, so growth slows','The ecosystem makes more resources automatically','The population keeps growing forever','The limiting factors stop working'],0,'The limiting factor becomes stronger near the limit.');
+mc(7,2,'Which statement about carrying capacity is correct?',['It is the largest population the environment can support over a long time','It is the number of species in a habitat','It is the same in every ecosystem','It only applies to plants'],0,'That is the book\u2019s definition.');
+/* normalise and order */
+Q.forEach((q,i)=>{q.i=i;if(typeof q.a==='number')q.a=q.o[q.a];});
+Q.sort((a,b)=>a.s-b.s||a.r-b.r);
+Q.forEach((q,i)=>{q.i=i;});
+const byTopic=t=>Q.filter(q=>q.s===t);
+/* ---------- drawing helpers ---------- */
+const C={ink:'#14313a',sub:'#4a6470',green:'#1f7a5c',greenBg:'#e3f3eb',amber:'#a9702a',amberBg:'#fdf1da',blue:'#2b6f9e',sky:'#eaf5fa',water:'#cbe7ef',sand:'#f0dcae',line:'#c9dcd6'};
+const T=(x,y,s,fill=C.ink,sz=11,w=700,anchor='middle')=>{if(typeof w==='string'){anchor=w;w=700;}return `<text x="${x}" y="${y}" text-anchor="${anchor}" font-size="${sz}" font-weight="${w}" fill="${fill}" font-family="system-ui,sans-serif">${s}</text>`;};
+const LN=(x1,y1,x2,y2,st=C.line,w=1.4,dash='')=>`<path d="M${x1} ${y1}L${x2} ${y2}" fill="none" stroke="${st}" stroke-width="${w}" stroke-linecap="round"${dash?' stroke-dasharray="'+dash+'"':''}/>`;
+const RT=(x,y,w,h,f,st='none',r=6)=>`<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="${r}" fill="${f}" stroke="${st}"/>`;
+const CI=(x,y,r,f,st='none')=>`<circle cx="${x}" cy="${y}" r="${r}" fill="${f}"${st?' stroke="'+st+'"':''}/>`;
+const svg=(inner,label,h)=>`<svg viewBox="0 0 360 ${h}" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="${label}">${inner}</svg>`;
+const dot=(x,y,t)=>CI(x-2,y-3,2.5,t==='B'?C.green:C.amber);
+function label(x,y,tx,ty,text,kind,anchor){const col=kind==='B'?C.green:C.amber;return LN(x,y,tx,ty,col,1.1)+T(x+ (anchor==='start'?2:anchor==='end'?-2:0),y+(ty>y?12:ty<y?-4:4),text,col,10.5,700,anchor||'middle');}
+/* ---------- 1. desert scene ---------- */
+function desert(){const s=[];
+ s.push(RT(0,0,360,262,'#eaf5fa','none',0));
+ s.push(CI(36,40,17,'#f7c948'));
+ for(let i=0;i<8;i++){const a=i*Math.PI/4;s.push(LN(36+Math.cos(a)*22,40+Math.sin(a)*22,36+Math.cos(a)*28,40+Math.sin(a)*28,'#f0b429',1.6));}
+ s.push(T(36,80,'Sunlight',C.amber,11));
+ for(const [x,y] of [[196,30],[210,40],[224,28],[238,38],[252,30]])s.push(CI(x,y,2.2,'#9fc7d8'));
+ s.push(T(224,16,'Air: oxygen + carbon dioxide',C.amber,10.5));
+ s.push(`<path d="M0 196Q90 174 180 192T360 182L360 262L0 262Z" fill="${C.sand}"/>`);
+ s.push(`<path d="M0 220Q110 202 200 216T360 210L360 262L0 262Z" fill="#e6cc95"/>`);
+ s.push(RT(70,130,14,64,'#3f8f5f','none',7));
+ s.push(RT(52,144,14,9,'#3f8f5f','none',5));s.push(RT(52,144,9,28,'#3f8f5f','none',5));
+ s.push(RT(84,154,12,8,'#3f8f5f','none',4));s.push(RT(88,136,8,24,'#3f8f5f','none',4));
+ s.push(T(58,120,'Cactus',C.green,11,'start'));
+ s.push(LN(62,124,70,134,C.green,1));
+ s.push(`<g transform="translate(152 198) rotate(-8)"><ellipse cx="0" cy="0" rx="15" ry="6.5" fill="#6d9b4e"/><circle cx="16" cy="-2" r="6" fill="#6d9b4e"/><path d="M-15 0Q-28 2 -34 10" fill="none" stroke="#6d9b4e" stroke-width="4" stroke-linecap="round"/><path d="M-6 6L-12 13M6 6L12 13" stroke="#6d9b4e" stroke-width="3" stroke-linecap="round"/></g>`);
+ s.push(T(112,214,'Lizard',C.green,11,'end'));
+ s.push(LN(116,210,142,202,C.green,1));
+ s.push(`<path d="M236 204L252 188L270 198L268 212L240 212Z" fill="#b9a894"/>`);
+ s.push(T(284,190,'Rocks',C.amber,11,'start'));
+ s.push(LN(282,193,270,201,C.amber,1));
+ s.push(`<g transform="translate(252 232) rotate(-6)"><rect x="-30" y="-8" width="60" height="16" rx="7" fill="#8a6242"/><ellipse cx="30" cy="0" rx="4" ry="8" fill="#6d4a30"/></g>`);
+ for(const [x,y] of [[238,228],[246,234],[256,229],[264,235]])s.push(CI(x,y,2,'#c9a227'));
+ s.push(T(306,252,'Decaying log',C.green,11,'end'));
+ s.push(LN(300,248,276,238,C.green,1));
+ s.push(T(184,252,'Bacteria',C.green,11,'middle'));
+ s.push(LN(202,248,236,236,C.green,1));
+ s.push(RT(316,58,9,40,'#fff',C.amber,5));
+ s.push(CI(320,102,6,'#e07a5f'));
+ s.push(RT(318,66,4,32,'#e07a5f','none',2));
+ s.push(T(318,126,'Temperature',C.amber,11));
+ s.push(T(64,252,'Sand and soil',C.amber,11));
+ return svg(s.join(''),'Desert ecosystem: cactus, lizard, bacteria and a decaying log are biotic; sunlight, air, sand, rocks and temperature are abiotic.',262)+
+ '<div class="legend"><span><i class="correctkey"></i>living (biotic)</span><span><i style="background:#a9702a"></i>non-living (abiotic)</span></div>';
+}
+/* ---------- 2. habitat pair ---------- */
+function habitat(){const s=[];
+ s.push(RT(0,0,172,150,'#eaf5fa','none',0));
+ s.push(`<path d="M0 100Q46 86 92 98T172 94L172 150L0 150Z" fill="${C.sand}"/>`);
+ s.push(RT(34,62,9,42,'#3f8f5f','none',5));
+ s.push(`<g transform="translate(96 122)"><ellipse cx="0" cy="0" rx="12" ry="5" fill="#6d9b4e"/><circle cx="13" cy="-2" r="5" fill="#6d9b4e"/><path d="M-12 0Q-22 2 -26 8" fill="none" stroke="#6d9b4e" stroke-width="3.5" stroke-linecap="round"/></g>`);
+ s.push(T(86,20,'Desert',C.ink,12));
+ s.push(T(86,38,'hot sand, sparse plants, insects',C.sub,9.5));
+ s.push(T(86,142,'Lizard',C.green,10));
+ s.push(RT(188,0,172,150,'#dff0f7','none',0));
+ s.push(`<path d="M188 74Q240 64 290 76T360 70L360 132Q300 140 240 130T188 134Z" fill="${C.water}"/>`);
+ for(let i=0;i<7;i++)s.push(CI(200+i*24,86+((i%3)*14),3.5,'#8fa9b3'));
+ s.push(`<g transform="translate(268 104) rotate(-6)"><ellipse cx="0" cy="0" rx="17" ry="7" fill="#8c7a5e"/><path d="M17 0L27 -7L27 7Z" fill="#8c7a5e"/><circle cx="-8" cy="-3" r="1.8" fill="#14313a"/></g>`);
+ s.push(T(274,20,'Cold stream',C.ink,12));
+ s.push(T(274,38,'oxygen-rich water, rocky bottom',C.sub,9.5));
+ s.push(T(274,142,'Trout',C.green,10));
+ return svg(s.join(''),'Two habitats: a hot desert with sparse plants for a lizard, and a cold oxygen-rich stream with a rocky bottom for a trout.',150);
+}
+/* ---------- 3. pond scenes for the ladder ---------- */
+function frog(x,y,sc){return `<g transform="translate(${x} ${y}) scale(${sc})"><ellipse cx="0" cy="0" rx="10" ry="7" fill="#4f9e5f"/><circle cx="-4" cy="-6" r="2.6" fill="#eaf5fa"/><circle cx="-4" cy="-6" r="1.2" fill="#14313a"/><circle cx="4" cy="-6" r="2.6" fill="#eaf5fa"/><circle cx="4" cy="-6" r="1.2" fill="#14313a"/><path d="M-8 5L-14 10M8 5L14 10" stroke="#4f9e5f" stroke-width="2.6" stroke-linecap="round"/></g>`;}
+function fish(x,y){return `<g transform="translate(${x} ${y})"><ellipse cx="0" cy="0" rx="10" ry="5" fill="#e08b4c"/><path d="M10 0L17 -5L17 5Z" fill="#e08b4c"/><circle cx="-5" cy="-1" r="1.3" fill="#14313a"/></g>`;}
+function pond(k){
+ const s=[];
+ s.push(RT(0,0,360,200,'#eaf5fa','none',0));
+ if(k>=3){s.push(CI(316,30,14,'#f7c948'));for(let i=0;i<8;i++){const a=i*Math.PI/4;s.push(LN(316+Math.cos(a)*18,30+Math.sin(a)*18,316+Math.cos(a)*23,30+Math.sin(a)*23,'#f0b429',1.4));}}
+ s.push(RT(0,74,360,100,C.water,'none',0));
+ s.push(RT(0,168,360,32,'#cbb98a','none',0));
+ for(const x of [24,34,44,310,322,334])s.push(LN(x,80,x+3,52,'#3f8f5f',2.2));
+ for(let i=0;i<4;i++)s.push(`<ellipse cx="${110+i*55}" cy="${160-(i%2)*10}" rx="15" ry="6" fill="#6aa86f" opacity=".85"/>`);
+ if(k>=2){s.push(fish(120,118));s.push(fish(236,138));s.push(fish(300,108));
+  for(const [x,y] of [[90,96],[150,88],[210,104],[268,94],[330,120],[180,130]])s.push(CI(x,y,2.4,'#3d5a66'));
+  for(const x of [64,286])s.push(LN(x,150,x,110,'#3f8f5f',1.6));}
+ const frogs=k===0?[[180,150]]:k===1?[[150,150],[210,150],[180,132],[232,166]]:[[150,150],[210,150],[180,132],[232,166]];
+ for(const [x,y] of frogs)s.push(frog(x,y,k===0?1.5:1.1));
+ if(k>=3){s.push(T(316,60,'Sunlight',C.amber,10));s.push(T(60,66,'Water',C.amber,10));s.push(T(180,192,'Soil',C.amber,10));s.push(T(258,60,'Temperature',C.amber,10));
+  s.push(`<rect x="6" y="6" width="348" height="188" rx="10" fill="none" stroke="${C.green}" stroke-width="2" stroke-dasharray="6 5"/>`);
+  s.push(T(180,20,'Ecosystem = community + abiotic factors',C.green,10.5));}
+ return svg(s.join(''),'A pond at level '+(k+1)+' of the ladder.',200);
+}
+const LEVELS=[
+ {n:'Organism',d:'One frog near the pond. A single living individual.',cap:'One frog = one organism.'},
+ {n:'Population',d:'All the frogs of the same species in that pond.',cap:'All the frogs of one species = a population. The herons nearby belong to another population.'},
+ {n:'Community',d:'The frogs, fish, insects, plants and microorganisms together.',cap:'All the populations interacting = the community.'},
+ {n:'Ecosystem',d:'That community plus sunlight, water, soil and temperature.',cap:'Community + abiotic factors = the ecosystem.'}
+];
+function ladderWidget(){return '<div class="widget"><h3>Step up the ladder: the pond</h3><p class="hint">Tap each level to see the same pond at a bigger scale.</p><div id="ladder-scene">'+pond(0)+'</div><div class="ladder" id="ladder-rungs">'+LEVELS.map((l,i)=>`<button class="rung" type="button" data-lvl="${i}" aria-pressed="${i===0}"><span><b>${i+1}. ${l.n}</b><br><span>${l.d}</span></span><span aria-hidden="true">${i===0?'✓':'›'}</span></button>`).join('')+'</div><p class="out" id="ladder-cap"><b>'+LEVELS[0].cap+'</b></p></div>';}
+function initLadder(root){const rungs=[...root.querySelectorAll('.rung')];const scene=root.querySelector('#ladder-scene');const cap=root.querySelector('#ladder-cap');
+ rungs.forEach(b=>b.addEventListener('click',()=>{const k=+b.dataset.lvl;rungs.forEach(x=>x.setAttribute('aria-pressed',String(x===b)));scene.innerHTML=pond(k);cap.innerHTML='<b>'+LEVELS[k].cap+'</b>';}));}
+/* ---------- 4. sorting widget ---------- */
+const SORTITEMS=[['cactus','Biotic'],['sunlight','Abiotic'],['lizard','Biotic'],['sand','Abiotic'],['bacteria','Biotic'],['temperature','Abiotic'],['water','Abiotic'],['hawk','Biotic'],['soil','Abiotic'],['a decaying log','Biotic']];
+let sortState=null;
+function sortWidget(){return '<div class="widget"><h3>Sort it: biotic or abiotic?</h3><p class="hint">Tap an item, then tap the box where it belongs.</p><div class="chips" id="sort-chips"></div><div class="buckets"><button class="bucket" type="button" data-cat="B"><h4>Biotic · living</h4><div class="placed-wrap" id="put-B"></div></button><button class="bucket" type="button" data-cat="A"><h4>Abiotic · non-living</h4><div class="placed-wrap" id="put-A"></div></button></div><p class="out" id="sort-out">0 of '+SORTITEMS.length+' placed</p></div>';}
+function initSort(root){sortState={sel:null,placed:{}};
+ const chips=root.querySelector('#sort-chips'),out=root.querySelector('#sort-out');
+ function draw(){chips.innerHTML=SORTITEMS.map(([it,cat],i)=>{const p=sortState.placed[i];return `<button class="chip ${p?(p.ok?'ok':'bad'):''}${p?' done':''}" type="button" data-i="${i}" aria-pressed="${sortState.sel===i}" ${p?'disabled':''}>${it}</button>`;}).join('');
+  for(const c of ['B','A']){const wrap=root.querySelector('#put-'+c);wrap.innerHTML=SORTITEMS.map(([it,cat],i)=>{const p=sortState.placed[i];return p&&p.cat===c?`<span class="placed${p.ok?'':' bad'}">${it}</span>`:'';}).join('');}
+  const n=Object.keys(sortState.placed).length,right=Object.values(sortState.placed).filter(p=>p.ok).length;
+  out.innerHTML=n?`<b>${n} of ${SORTITEMS.length} placed · ${right} right</b>`:'0 of '+SORTITEMS.length+' placed';
+  chips.querySelectorAll('.chip').forEach(b=>b.addEventListener('click',()=>{sortState.sel=+b.dataset.i;draw();}));}
+ root.querySelectorAll('.bucket').forEach(bk=>bk.addEventListener('click',()=>{if(sortState.sel===null)return;const i=sortState.sel,cat=bk.dataset.cat,ok=SORTITEMS[i][1]===(cat==='B'?'Biotic':'Abiotic');sortState.placed[i]={cat,ok};sortState.sel=null;draw();}));
+ draw();}
+/* ---------- 5. food web ---------- */
+function foodWeb(){const s=[];
+ s.push(RT(0,0,360,200,'#fbfefd','none',0));
+ const arrow=(x1,y1,x2,y2,col,dash)=>{const a=Math.atan2(y2-y1,x2-x1),b=6;return LN(x1,y1,x2,y2,col,2,dash||'')+LN(x2,y2,x2-b*Math.cos(a-.6),y2-b*Math.sin(a-.6),col,2)+LN(x2,y2,x2-b*Math.cos(a+.6),y2-b*Math.sin(a+.6),col,2);};
+ /* sun */
+ s.push(CI(32,52,13,'#f7c948'));
+ for(let i=0;i<8;i++){const a=i*Math.PI/4;s.push(LN(32+Math.cos(a)*17,52+Math.sin(a)*17,32+Math.cos(a)*22,52+Math.sin(a)*22,'#f0b429',1.4));}
+ /* plants */
+ s.push(LN(104,64,104,40,'#3f8f5f',3));
+ s.push(`<ellipse cx="95" cy="48" rx="10" ry="5" fill="#4f9e5f" transform="rotate(-25 95 48)"/>`);
+ s.push(`<ellipse cx="113" cy="54" rx="10" ry="5" fill="#4f9e5f" transform="rotate(25 113 54)"/>`);
+ /* insect */
+ s.push(`<g transform="translate(176 50)"><ellipse cx="0" cy="0" rx="9" ry="5.5" fill="#8a6a3a"/><circle cx="-9" cy="-1" r="3.4" fill="#8a6a3a"/><path d="M-6 -5L-10 -11M0 -5L2 -12M6 -4L11 -10" stroke="#8a6a3a" stroke-width="1.4" stroke-linecap="round"/><path d="M-4 5L-7 11M2 5L4 11M7 4L10 9" stroke="#8a6a3a" stroke-width="1.4" stroke-linecap="round"/></g>`);
+ /* frog */
+ s.push(frog(248,52,1.3));
+ /* heron */
+ s.push(`<g transform="translate(320 50) scale(.85)"><ellipse cx="0" cy="0" rx="15" ry="7.5" fill="#8fa1ab"/><path d="M-13 0Q-20 -7 -17 -15" fill="none" stroke="#8fa1ab" stroke-width="3.8" stroke-linecap="round"/><circle cx="-18" cy="-17" r="4.6" fill="#8fa1ab"/><path d="M-22 -18L-29 -16" stroke="#e0a53c" stroke-width="2.2" stroke-linecap="round"/><path d="M-4 7L-6 18M5 7L7 18" stroke="#8fa1ab" stroke-width="2.2" stroke-linecap="round"/></g>`);
+ /* chain arrows */
+ s.push(arrow(50,52,86,52,C.green));
+ s.push(arrow(122,52,158,52,C.green));
+ s.push(arrow(194,52,230,52,C.green));
+ s.push(arrow(266,52,300,52,C.green));
+ /* labels */
+ s.push(T(32,84,'Sun',C.amber,11));
+ s.push(T(104,84,'Plants',C.green,11));
+ s.push(T(176,84,'Insects',C.green,11));
+ s.push(T(248,84,'Frog',C.green,11));
+ s.push(T(320,84,'Heron',C.green,11));
+ /* decomposers */
+ s.push(`<g transform="translate(176 148)"><path d="M-14 0Q0 -18 14 0Z" fill="#b06a4a"/><rect x="-4" y="0" width="8" height="12" rx="3" fill="#e8d7c4"/></g>`);
+ s.push(T(176,178,'Bacteria & fungi',C.green,11));
+ s.push(arrow(104,64,160,134,'#8a6242','4 4'));
+ s.push(arrow(248,64,196,134,'#8a6242','4 4'));
+ s.push(arrow(320,64,208,140,'#8a6242','4 4'));
+ s.push(T(180,194,'energy moves left to right · dashed arrows: broken down',C.sub,9.5));
+ return svg(s.join(''),'Food and energy relationships in a pond: the sun gives energy to plants, insects eat plants, the frog eats insects, the heron eats the frog, and bacteria and fungi break down dead material.',250);}
+/* ---------- 6. drought ripple ---------- */
+function rippleScene(level){
+ const s=[],top=182-(28+level*0.74),hh=182-top;
+ s.push(RT(0,0,360,205,'#eaf5fa','none',0));
+ s.push(CI(320,26,12,'#f7c948'));
+ s.push(RT(0,top,360,hh,C.water,'none',0));
+ s.push(RT(0,182,360,23,'#cbb98a','none',0));
+ if(level<55){for(let i=0;i<7;i++)s.push(LN(30+i*46,188,38+i*46,199,'#a58f63',1.6));}
+ for(const x of [26,38,320,332])s.push(LN(x,top+2,x+3,Math.max(30,top-24),'#3f8f5f',2));
+ const frogs=level>75?4:level>50?3:level>25?2:1;
+ const spots=[[150,top+22],[212,top+30],[180,top+8],[236,top+40]];
+ for(let i=0;i<frogs;i++)s.push(frog(spots[i][0],Math.min(spots[i][1],174),1));
+ const insects=Math.round(level/14);
+ for(let i=0;i<insects;i++)s.push(CI(70+i*26,top+12+((i%2)*8),2.3,'#3d5a66'));
+ if(level>60)s.push(`<g transform="translate(292 92)"><ellipse cx="0" cy="0" rx="14" ry="7" fill="#8fa1ab"/><path d="M-12 0Q-19 -7 -16 -14" fill="none" stroke="#8fa1ab" stroke-width="3.6" stroke-linecap="round"/><circle cx="-17" cy="-16" r="4.4" fill="#8fa1ab"/><path d="M-21 -17L-28 -15" stroke="#e0a53c" stroke-width="2.2" stroke-linecap="round"/><path d="M-3 7L-5 17M5 7L7 17" stroke="#8fa1ab" stroke-width="2.2" stroke-linecap="round"/></g>`);
+ return svg(s.join(''),'A pond with the water level set to '+level+' percent. Fewer insects and frogs appear as the water falls.',205);
+}
+function rippleWidget(){return '<div class="widget"><h3>Change the water, watch the ripple</h3><p class="hint">Drag the slider. The water level is the abiotic factor. Watch the insects, then the frogs, then the heron.</p><div id="ripple-scene">'+rippleScene(100)+'</div><p class="quiet" id="ripple-stats"></p><label for="ripple-range" style="font-size:.84rem;font-weight:700;color:#3f6157">Water level</label><input id="ripple-range" type="range" min="0" max="100" step="5" value="100" aria-label="Water level"><p class="out" id="ripple-cap"><b>Full pond.</b> Insects have water and plants. The frogs have insects. The heron has frogs.</p></div>';}
+function initRipple(root){const r=root.querySelector('#ripple-range'),sc=root.querySelector('#ripple-scene'),cap=root.querySelector('#ripple-cap'),st=root.querySelector('#ripple-stats');
+ function upd(){const v=+r.value;sc.innerHTML=rippleScene(v);
+  const frogs=v>75?4:v>50?3:v>25?2:1,insects=Math.round(v/14),heron=v>60;
+  st.textContent='Water '+v+'% · insects '+insects+' · frogs '+frogs+' · heron '+(heron?'present':'gone');
+  let t;
+  if(v>=80)t='<b>Full pond.</b> Insects have water and plants. The frogs have insects. The heron has frogs.';
+  else if(v>=55)t='<b>Less water.</b> Some insects are gone. The frogs have less food, so the population may start to fall.';
+  else if(v>=30)t='<b>Drought.</b> Fewer insects survive, the frog population drops, and the heron has less food. Other organisms in the community are affected too.';
+  else t='<b>Almost dry.</b> The habitat has changed. Most of the community has lost what it needs, and the structure of the ecosystem has shifted.';
+  cap.innerHTML=t;}
+ r.addEventListener('input',upd);upd();}
+/* ---------- 7. density calculator ---------- */
+function dotPlot(count,area){const s=[];const n=Math.min(160,Math.max(0,Math.round(count)));
+ s.push(RT(0,0,330,150,'#fdf6e6','#d8c9a6',8));
+ for(let i=1;i<6;i++)s.push(LN(i*55,0,i*55,150,'#e8dcc0',1));
+ for(let i=1;i<3;i++)s.push(LN(0,i*50,330,i*50,'#e8dcc0',1));
+ for(let i=0;i<n;i++){const gx=i%14,gy=Math.floor(i/14);s.push(CI(12+gx*23+(gy%2?5:0),14+gy*19,3.6,'#1f7a5c'));}
+ s.push(T(165,166,'Each dot is one organism. The plot is '+area+' m².',C.sub,10));
+ return svg(s.join(''),'A plot of '+count+' organisms in '+area+' square metres.',172);}
+function densityWidget(){return '<div class="widget"><h3>Work out a population density</h3><p class="hint">Type the number of organisms and the area, then press Calculate.</p><div class="calcgrid"><label>Number of organisms<input id="d-count" type="number" min="0" step="1" value="50" inputmode="numeric"></label><label>Area in m²<input id="d-area" type="number" min="1" step="1" value="100" inputmode="numeric"></label></div><div class="simrow"><button class="btn small primary" type="button" id="d-go">Calculate</button><button class="btn small" type="button" data-ex="50,100">50 oaks in 100 m²</button><button class="btn small" type="button" data-ex="60,5">60 ants in 5 m²</button><button class="btn small" type="button" data-ex="20,4">20 fish in 4 m²</button></div><p class="out" id="d-out"><b>0.5</b> per square metre</p><div id="d-plot">'+dotPlot(50,100)+'</div></div>';}
+function initDensity(root){const c=root.querySelector('#d-count'),a=root.querySelector('#d-area'),out=root.querySelector('#d-out'),plot=root.querySelector('#d-plot');
+ function calc(){const n=Math.max(0,Number(c.value)||0),ar=Math.max(0.0001,Number(a.value)||0);const d=n/ar;const shown=Number.isInteger(d)?d:(Math.round(d*1000)/1000);
+  out.innerHTML='<b>'+shown+'</b> per square metre &nbsp;<span class="quiet">('+n+' ÷ '+ar+' = '+shown+')</span>';
+  plot.innerHTML=dotPlot(n,ar);}
+ root.querySelector('#d-go').addEventListener('click',calc);
+ root.querySelectorAll('[data-ex]').forEach(b=>b.addEventListener('click',()=>{const [n,ar]=b.dataset.ex.split(',');c.value=n;a.value=ar;calc();}));
+ calc();}
+/* ---------- 8. carrying capacity curve ---------- */
+function seedCurve(ceil,steps){const pts=[{t:0,p:6}];let p=6;for(let t=2;t<=steps;t+=2){p=Math.max(1,p+0.075*p*(1-p/ceil));pts.push({t,p});}return {pts,p,t:steps};}
+let curve=(()=>{const s=seedCurve(60,60);return {ceiling:60,pop:s.p,t:s.t,pts:s.pts,factor:'food',msg:'The population is slowing as it nears the carrying capacity.',grow:null};})(),curveTimer=null;
+function curveScene(){
+ const c=curve,w=360,h=235,x0=44,y0=196,x1=344,y1=26;
+ const scale=146/Math.max(60,c.ceiling*1.15);
+ const yPop=v=>y0-Math.min(146,v*scale);
+ const xT=t=>x0+(x1-x0)*(t/140);
+ const s=[];
+ s.push(RT(0,0,w,h,'#fbfefd','none',0));
+ s.push(LN(x0,y0,x1,y0,C.sub,1.6));s.push(LN(x0,y1,x0,y0,C.sub,1.6));
+ s.push('<text x="14" y="112" text-anchor="middle" font-size="10" font-weight="700" fill="'+C.sub+'" font-family="system-ui,sans-serif" transform="rotate(-90 14 112)">Population</text>');
+ s.push(T(330,214,'Time',C.sub,10,'end'));
+ const cy=yPop(c.ceiling);
+ s.push(LN(x0,cy,x1,cy,C.amber,1.6,'6 5'));
+ s.push(T(x0+4,cy-6,'carrying capacity: '+Math.round(c.ceiling),C.amber,10,'start'));
+ if(c.pts.length>1){let d='M'+xT(c.pts[0].t)+' '+yPop(c.pts[0].p);for(const pt of c.pts)d+='L'+xT(pt.t).toFixed(1)+' '+yPop(pt.p).toFixed(1);
+  s.push('<path d="'+d+'" fill="none" stroke="'+C.green+'" stroke-width="2.6" stroke-linejoin="round"/>');
+  const last=c.pts[c.pts.length-1];s.push(CI(xT(last.t),yPop(last.p),4,C.green));}
+ s.push(T(150,214,'limiting factor: '+c.factor,C.sub,10));
+ return svg(s.join(''),'A population curve rising towards a carrying capacity line of '+Math.round(c.ceiling)+'.',235);
+}
+function curveWidget(){return '<div class="widget"><h3>Push a population against its limit</h3><p class="hint">Press Grow and watch the population slow down as it nears the carrying capacity. Then change the conditions.</p><div id="curve-scene">'+curveScene()+'</div><div class="simrow"><button class="btn small primary" type="button" id="c-grow">Grow</button><button class="btn small" type="button" id="c-food">New food source</button><button class="btn small" type="button" id="c-disease">New disease</button><button class="btn small" type="button" id="c-reset">Reset</button></div><p class="out" id="curve-out"><b>Carrying capacity: 60.</b> The population grows quickly at first, then slows as food runs short.</p></div>';}
+function initCurve(root){
+ const seed=seedCurve(60,60);
+ Object.assign(curve,{ceiling:60,pop:seed.p,t:seed.t,pts:seed.pts,factor:'food',msg:'The population grows quickly at first, then slows as food runs short.'});
+ const sc=root.querySelector('#curve-scene'),out=root.querySelector('#curve-out');
+ function draw(){sc.innerHTML=curveScene();out.innerHTML='<b>Carrying capacity: '+Math.round(curve.ceiling)+'.</b> '+curve.msg;}
+ function stop(){if(curveTimer){clearInterval(curveTimer);curveTimer=null;}}
+ function tick(){curve.t+=2;const r=0.075;curve.pop=Math.max(1,curve.pop+r*curve.pop*(1-curve.pop/curve.ceiling));curve.pts.push({t:curve.t,p:curve.pop});
+  if(curve.t>=140||curve.pop>curve.ceiling*0.995){stop();curve.msg='The population has levelled off at the carrying capacity. That is the largest population this ecosystem can support for a long time.';curve.grow.textContent='Grow';}
+  draw();}
+ curve.grow=root.querySelector('#c-grow');
+ curve.grow.addEventListener('click',()=>{if(curveTimer){stop();curve.grow.textContent='Grow';return;}curve.grow.textContent='Pause';curveTimer=setInterval(tick,120);});
+ root.querySelector('#c-food').addEventListener('click',()=>{curve.ceiling=Math.round(curve.ceiling*1.6);curve.factor='food';curve.msg='A new food source raises the ceiling. The population can grow again towards the new carrying capacity.';draw();});
+ root.querySelector('#c-disease').addEventListener('click',()=>{curve.ceiling=Math.round(curve.ceiling*0.55);curve.factor='food and disease';curve.msg='A new disease lowers the ceiling. The population is now above the carrying capacity, so some members will struggle to survive.';draw();});
+ root.querySelector('#c-reset').addEventListener('click',()=>{stop();const sd=seedCurve(60,60);Object.assign(curve,{ceiling:60,pop:sd.p,t:sd.t,pts:sd.pts,factor:'food',msg:'The population grows quickly at first, then slows as food runs short.'});curve.grow.textContent='Grow';draw();});
+ draw();}
+/* ---------- 9. disturbance before/after ---------- */
+function tree(x,base,col){return RT(x-3,base-34,6,34,'#7a5a3a','none',2)+`<path d="M${x} ${base-64}L${x+14} ${base-30}H${x-14}Z" fill="${col}"/><path d="M${x} ${base-78}L${x+11} ${base-50}H${x-11}Z" fill="${col}"/>`;}
+function forestScene(after){const s=[];
+ s.push(RT(0,0,170,120,after?'#e8eef2':'#eaf5fa','none',0));
+ s.push(RT(0,98,170,22,after?'#c2b190':'#8fb98a','none',0));
+ if(!after){for(const [x,c] of [[26,'#3f8f5f'],[58,'#357f52'],[92,'#4a9c66'],[126,'#357f52'],[154,'#3f8f5f']])s.push(tree(x,100,c));}
+ else{
+  s.push(RT(18,58,8,42,'#7a5a3a','none',2));s.push(`<path d="M14 58L30 50L22 66Z" fill="#5f7f4a"/>`);
+  s.push(RT(142,64,8,36,'#7a5a3a','none',2));
+  for(const [x,y,r] of [[52,104,-7],[88,110,5],[118,102,-4]])s.push(`<g transform="translate(${x} ${y}) rotate(${r})"><rect x="-26" y="-5" width="52" height="10" rx="5" fill="#7a5a3a"/><circle cx="-18" cy="-4" r="5" fill="#5f7f4a"/><circle cx="14" cy="-4" r="4" fill="#5f7f4a"/></g>`);
+  s.push(T(85,30,'trees down',C.sub,9.5));}
+ return svg(s.join(''),after?'Forest after the storm: many trees are down.':'Forest before the storm: tall trees standing.',120);}
+function droughtScene(after){const s=[];
+ s.push(RT(0,0,170,120,'#eaf5fa','none',0));
+ if(!after){s.push(RT(0,96,170,24,'#8fb98a','none',0));s.push(`<path d="M0 100Q40 94 80 102T170 98" fill="none" stroke="${C.water}" stroke-width="10"/>`);s.push(RT(24,56,6,44,'#3f8f5f','none',2));s.push(RT(124,48,6,50,'#3f8f5f','none',2));s.push(T(85,24,'stream',C.sub,9.5));}
+ else{s.push(RT(0,96,170,24,'#c9b083','none',0));s.push(`<path d="M0 104Q40 98 80 106T170 102" fill="none" stroke="#b39a6c" stroke-width="4"/>`);
+  for(let i=0;i<6;i++)s.push(LN(20+i*24,108,26+i*24,116,'#8d7449',1.4));
+  s.push(RT(24,62,5,36,'#8f7a4a','none',2));s.push(RT(124,58,5,40,'#8f7a4a','none',2));
+  s.push(T(85,24,'dry bed',C.sub,9.5));}
+ return svg(s.join(''),after?'Landscape after the drought: the stream bed is dry.':'Landscape before the drought: a stream runs through green ground.',120);}
+function disturbanceWidget(){return '<div class="widget"><h3>Before and after a disturbance</h3><p class="hint">Pick a case. A disturbance changes the structure of the ecosystem.</p><div class="simrow"><button class="btn small primary" type="button" id="ds-storm">Storm</button><button class="btn small" type="button" id="ds-drought">Drought</button></div><div id="ds-art" class="board" style="grid-template-columns:1fr 1fr;gap:8px;margin-top:8px"></div><p class="out" id="ds-out"></p></div>';}
+function initDisturbance(root){const art=root.querySelector('#ds-art'),out=root.querySelector('#ds-out');
+ const show=(kind)=>{if(kind==='storm'){art.innerHTML='<div><div class="visual">'+forestScene(false)+'</div><div class="diagramlabel">Before</div></div><div><div class="visual">'+forestScene(true)+'</div><div class="diagramlabel">After</div></div>';out.innerHTML='<b>Storm.</b> The storm knocks down trees. The structure of the forest changes, so some populations lose shelter and others may increase. The ecosystem recovers only as far as its capacity to adjust allows.';}
+  else{art.innerHTML='<div><div class="visual">'+droughtScene(false)+'</div><div class="diagramlabel">Before</div></div><div><div class="visual">'+droughtScene(true)+'</div><div class="diagramlabel">After</div></div>';out.innerHTML='<b>Drought.</b> The stream dries. The habitat of every organism that needs that water changes, the insects and plants decline, and the animals that depend on them are affected.';}};
+ root.querySelector('#ds-storm').addEventListener('click',()=>show('storm'));
+ root.querySelector('#ds-drought').addEventListener('click',()=>show('drought'));
+ show('storm');}
+/* ---------- app ---------- */
+const $=id=>document.getElementById(id);
+const el=(tag,cls,txt)=>{const n=document.createElement(tag);if(cls)n.className=cls;if(txt!=null)n.textContent=txt;return n;};
+const KEY='omar-science-v1';
+let answers=[],startedAt=0,view='teach',topic=0,pi=0,sel=null,checked=false,qStart=0,shared=null;
+function load(){try{const o=JSON.parse(localStorage.getItem(KEY)||'null');if(o&&Array.isArray(o.a)){answers=o.a.filter(a=>Array.isArray(a)&&typeof a[0]==='number');startedAt=o.b||0;}}catch{}}
+function save(){try{localStorage.setItem(KEY,JSON.stringify({a:answers,b:startedAt}));}catch{}}
+function fmtDate(t){return new Date(t).toLocaleString('en-GB',{day:'numeric',month:'short',hour:'2-digit',minute:'2-digit'});}
+function norm(s){return String(s).toLowerCase().replace(/[\u2019']/g,"'").replace(/[^a-z0-9. ]+/g,' ').replace(/\s+/g,' ').trim();}
+function stat(){const right=answers.filter(a=>a[2]).length;return {right,wrong:answers.length-right,pct:answers.length?Math.round(100*right/answers.length):0};}
+function topicStat(t){const r=answers.filter(a=>Q[a[0]]&&Q[a[0]].s===t);const right=r.filter(a=>a[2]).length;return {right,wrong:r.length-right,n:r.length};}
+function weakest(){return TOPICS.map((T,i)=>({i,...topicStat(i)})).filter(x=>x.n&&x.wrong).sort((a,b)=>b.wrong-a.wrong).slice(0,2);}
+function renderRail(){
+ const nav=$('nav'),selEl=$('select');
+ nav.innerHTML='';selEl.innerHTML='';
+ TOPICS.forEach((T,i)=>{const st=topicStat(i);const b=el('button','topic');b.type='button';b.innerHTML='<span class="n">'+(i+1)+'</span><span>'+T.name+'</span><small>'+(st.n?'✓ '+st.right+'/'+st.n:byTopic(i).length)+'</small>';b.setAttribute('aria-current',String(i===topic&&view!=='report'));b.addEventListener('click',()=>{topic=i;view='teach';render();});nav.append(b);
+  const o=el('option',null,T.name);o.value=i;o.selected=i===topic;selEl.append(o);});
+ selEl.onchange=()=>{topic=+selEl.value;view='teach';render();};
+}
+function renderTeach(){
+ const d=TEACH[topic],visFn={desert,habitat,food:foodWeb,ladder:ladderWidget,sort:sortWidget,ripple:rippleWidget,density:densityWidget,curve:curveWidget}[d.visual];
+ const staticVis=['desert','habitat','food'].includes(d.visual);
+ const worked='<div class="worked"><h3>Worked example from the book</h3><ol>'+d.steps.map(s=>'<li>'+s+'</li>').join('')+'</ol></div>';
+ let html='<div class="meta"><span class="badge">Idea '+(topic+1)+' of '+TOPICS.length+'</span><span class="level">Grade 7 · Unit 4 Ecosystem Structure · Lesson 1</span></div><h2>'+TOPICS[topic].name+'</h2><p class="idea">'+d.idea+'</p>';
+ if(staticVis)html+='<div class="board"><div><div class="visual">'+visFn()+'</div><div class="diagramlabel">From the book</div></div>'+worked+'</div>';
+ else html+=worked;
+ html+='<div class="remember"><b>Remember:</b> '+d.rule+'</div>';
+ if(!staticVis)html+=visFn();
+ if(d.visual==='ripple')html+=disturbanceWidget();
+ html+='<div class="vocab">'+d.vocab.map(([k,v])=>'<span><b>'+k+'</b> · '+v+'</span>').join('')+'</div>';
+ html+='<div class="teachfoot"><button class="btn primary" type="button" id="go-practice">Practise this idea · '+byTopic(topic).length+' questions</button>'+(topic<TOPICS.length-1?'<button class="btn" type="button" id="go-next-topic">Next idea →</button>':'')+'</div>';
+ $('teach').innerHTML=html;$('teach').hidden=false;$('practice').hidden=true;$('report').hidden=true;
+ const stt=stat();$('counter').textContent=TOPICS.length+' ideas · '+Q.length+' questions';$('score').textContent=stt.right+' right · '+stt.wrong+' wrong';$('progress').hidden=true;$('livelabel').textContent='Grade 7 · Unit 4 · Lesson 1';
+ $('go-practice').addEventListener('click',()=>{view='practice';pi=0;render();});
+ if($('go-next-topic'))$('go-next-topic').addEventListener('click',()=>{topic++;view='teach';render();window.scrollTo({top:0,behavior:'smooth'});});
+ if(d.visual==='ladder')initLadder($('teach'));
+ if(d.visual==='sort')initSort($('teach'));
+ if(d.visual==='ripple'){initRipple($('teach'));initDisturbance($('teach'));}
+ if(d.visual==='density')initDensity($('teach'));
+ if(d.visual==='curve')initCurve($('teach'));
+}
+function qList(){return byTopic(topic);}
+function renderPractice(){
+ const list=qList(),q=list[Math.min(pi,list.length-1)];
+ $('teach').hidden=true;$('report').hidden=true;$('practice').hidden=false;$('progress').hidden=false;
+ const st=stat();
+ $('counter').textContent='Idea '+(topic+1)+' · Question '+(pi+1)+' of '+list.length;
+ $('score').textContent=st.right+' right · '+st.wrong+' wrong';
+ $('progress').value=Math.min(pi,list.length);$('progress').max=list.length;
+ $('livelabel').textContent=TOPICS[topic].name;
+ $('lesson').textContent=TOPICS[topic].tag;
+ $('qtag').hidden=!q.tag;$('qtag').textContent=q.tag||'';
+ $('level').textContent=q.r===0?'Level 1 · remember':q.r===1?'Level 2 · apply':'Level 3 · explain';
+ $('prompt').textContent=q.p;
+ const box=$('answer');box.innerHTML='';sel=null;checked=false;
+ if(q.kind==='short'||q.kind==='num'){const wrap=el('div','typed');const inp=el('input');inp.type='text';inp.id='typed';inp.autocomplete='off';inp.setAttribute('aria-label','Your answer');
+  if(q.kind==='num'){inp.inputMode='decimal';inp.placeholder='Type a number';}
+  wrap.append(inp);wrap.append(el('span','tip',q.kind==='num'?'Answer in individuals per square metre. You can write 0.5.':'One or two words. Spelling does not have to be perfect.'));box.append(wrap);
+  inp.addEventListener('input',()=>{sel=inp.value;});inp.addEventListener('keydown',e=>{if(e.key==='Enter'){e.preventDefault();check();}});}
+ else{const fs=el('div','options');fs.setAttribute('role','group');fs.setAttribute('aria-label','Choose an answer');
+  q.o.forEach((o,i)=>{const b=el('button');b.type='button';b.textContent=o;b.setAttribute('aria-pressed','false');b.addEventListener('click',()=>{if(checked)return;sel=o;fs.querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed',String(x===b)));});fs.append(b);});box.append(fs);}
+ $('feedback').hidden=true;$('check').disabled=false;$('next').disabled=true;
+ $('next').textContent=pi<list.length-1?'Next →':'Finish idea';
+ $('back').disabled=pi===0;
+ qStart=Date.now();
+}
+function grade(q,input){
+ if(q.kind==='num'){const v=parseFloat(String(input).replace(',','.').replace(/[^0-9.\-]/g,''));return Number.isFinite(v)&&Math.abs(v-Number(q.a))<0.0011;}
+ if(q.kind==='short'){const n=norm(input);return n.length>1&&q.acc.some(a=>n.includes(norm(a)));}
+ return String(input)===String(q.a);
+}
+function check(){
+ const list=qList(),q=list[Math.min(pi,list.length-1)];
+ if(checked)return;
+ if(sel===null||String(sel).trim()===''){$('feedback').hidden=false;$('feedback').className='feedback';$('feedback').innerHTML='<b>Choose or type an answer first.</b>';return;}
+ const ok=grade(q,sel),sec=Math.round((Date.now()-qStart)/1000);
+ answers.push([q.i,String(sel),ok,sec,Date.now()]);if(!startedAt)startedAt=Date.now();save();checked=true;
+ if(q.kind==='choice'){$('answer').querySelectorAll('button').forEach(b=>{if(b.textContent===q.a)b.classList.add('right');else if(b.textContent===sel)b.classList.add('wrong');b.disabled=true;});}
+ else{const inp=$('typed');if(inp)inp.disabled=true;}
+ const fb=$('feedback');fb.hidden=false;fb.className='feedback'+(ok?' good':'');
+ fb.innerHTML='<b>'+(ok?'Right.':'Not quite.')+'</b>'+(ok?'':' The answer is '+q.a+'.')+' '+q.w;
+ $('check').disabled=true;$('next').disabled=false;
+ const st=stat();$('score').textContent=st.right+' right · '+st.wrong+' wrong';
+ $('progress').value=Math.min(pi+1,list.length);
+ renderRail();
+}
+function next(){const list=qList();if(pi<list.length-1){pi++;renderPractice();window.scrollTo({top:0,behavior:'smooth'});}else if(topic<TOPICS.length-1){topic++;view='teach';render();window.scrollTo({top:0,behavior:'smooth'});}else{view='report';render();}}
+function back(){if(pi>0){pi--;renderPractice();window.scrollTo({top:0,behavior:'smooth'});}else{view='teach';render();}}
+function questionText(q){return q.kind==='sort'?'Sort: '+q.item:q.p;}
+/* ---------- report ---------- */
+function shareText(m,b){
+ const lines=[];
+ lines.push('Omar\u2019s science practice \u2014 Grade 7, Unit 4 Ecosystem Structure, Lesson 1');
+ if(b)lines.push('Started: '+fmtDate(b));
+ lines.push('Questions solved: '+m.unique+' \u00b7 Attempts: '+m.rows.length+' \u00b7 Correct attempts: '+(m.rows.length?m.pct+'%':'\u2014'));
+ lines.push('By idea:');
+ m.per.forEach((t,i)=>{if(t.r+t.w)lines.push(' \u00b7 '+TOPICS[i].name+': '+t.r+' right, '+t.w+' wrong');});
+ const w=weakestFrom(m);
+ lines.push(w.length?'Best to review: '+w.map(x=>TOPICS[x.i].name).join('; '):'No answers to review yet.');
+ lines.push('Shared from the practice page.');
+ return lines.join('\n');
+}
+function model(rows){
+ const valid=rows.filter(r=>Array.isArray(r)&&Q[r[0]]);
+ const right=valid.filter(r=>r[2]).length,wrong=valid.length-right;
+ const per=TOPICS.map((T,i)=>({r:0,w:0}));
+ valid.forEach(r=>{const q=Q[r[0]];if(r[2])per[q.s].r++;else per[q.s].w++;});
+ return {rows:valid,right,wrong,pct:valid.length?Math.round(100*right/valid.length):0,per,unique:new Set(valid.map(r=>r[0])).size};
+}
+function weakestFrom(m){return m.per.map((t,i)=>({i,...t,n:t.r+t.w})).filter(x=>x.n&&x.w).sort((a,b)=>b.w-a.w).slice(0,2);}
+function to64(bytes){let s='';for(const b of bytes)s+=String.fromCharCode(b);return btoa(s).replace(/\+/g,'-').replace(/\//g,'_').replace(/=+$/,'');}
+function from64(str){const s=str.replace(/-/g,'+').replace(/_/g,'/');const bin=atob(s+'='.repeat((4-s.length%4)%4));const out=new Uint8Array(bin.length);for(let i=0;i<bin.length;i++)out[i]=bin.charCodeAt(i);return out;}
+async function encodeReport(data){const raw=JSON.stringify({v:2,a:data.a,b:data.b});const u=new URL(location.href);u.hash='';
+ if(typeof CompressionStream==='function'){const out=await new Response(new Blob([raw]).stream().pipeThrough(new CompressionStream('gzip'))).arrayBuffer();u.hash='report=z'+to64(new Uint8Array(out));}
+ else u.hash='report=j'+to64(new TextEncoder().encode(raw));
+ return u.href;}
+async function decodeReport(hash){const data=hash.slice('#report='.length);if(!/^[jz][A-Za-z0-9_-]+$/.test(data)||data.length>120000)throw Error();let bytes=from64(data.slice(1));
+ if(data[0]==='z'){const reader=new Blob([bytes]).stream().pipeThrough(new DecompressionStream('gzip')).getReader();const chunks=[];let length=0;
+  while(true){const {done,value}=await reader.read();if(done)break;length+=value.length;if(length>1000000){reader.cancel();throw Error();}chunks.push(value);}
+  bytes=new Uint8Array(length);let off=0;for(const c of chunks){bytes.set(c,off);off+=c.length;}}
+ const obj=JSON.parse(new TextDecoder('utf-8',{fatal:true}).decode(bytes));
+ if(!obj||obj.v!==2||!Array.isArray(obj.a)||!obj.a.every(r=>Array.isArray(r)&&typeof r[0]==='number'))throw Error();
+ return obj;}
+async function copyText(s,status){try{await navigator.clipboard.writeText(s);status.textContent='Copied. Open your message to Dr. Mohamed and paste it.';return;}catch{}
+ const area=el('textarea','sharetext');area.setAttribute('aria-label','Report to copy');area.value=s;area.readOnly=true;status.replaceChildren(el('p','quiet','Select and copy the report below, then paste it in your message.'),area);area.focus();area.select();}
+function row(tag,kids,cls){const n=el(tag,cls);for(const k of kids)n.append(k);return n;}
+function renderReport(){
+ const panel=$('report');panel.replaceChildren();
+ const data=shared||{a:answers,b:startedAt},m=model(data.a),reportStarted=data.b,readOnly=!!shared;
+ const title=el('h2',null,readOnly?'Omar\u2019s science report':'Your session report');title.id='report-title';title.tabIndex=-1;
+ panel.append(title,el('p','quiet',reportStarted?'Started: '+fmtDate(reportStarted):'No practice started yet.'));
+ const metric=(n,l)=>row('div',[el('b',null,String(n)),el('span',null,l)],'metric');
+ panel.append(row('div',[metric(m.unique,'Questions solved'),metric(m.rows.length,'Attempts recorded'),metric(m.rows.length?m.pct+'%':'\u2014','Correct attempts')],'rstats'));
+ const ring=row('div',[el('h3',null,'Whole session')],'chart'),arc=el('div'),R=47,CIRC=2*Math.PI*R,fr=m.rows.length?m.right/m.rows.length:0;
+ arc.innerHTML='<svg class="ring" viewBox="0 0 148 129" role="img" aria-label="'+m.right+' right, '+m.wrong+' wrong attempts"><circle cx="74" cy="62" r="'+R+'" fill="none" stroke="'+(m.rows.length?'#c05c3c':'#e3eaf5')+'" stroke-width="16"/>'+(fr?'<circle cx="74" cy="62" r="'+R+'" fill="none" stroke="#087c62" stroke-width="16" stroke-dasharray="'+(CIRC*fr)+' '+CIRC+'" transform="rotate(-90 74 62)"/>':'')+T(74,63,m.rows.length?m.pct+'%':'\u2014',C.ink,24,800)+T(74,82,'correct',C.sub,13)+'</svg>';
+ const legend=row('div',[row('span',[el('i','correctkey'),document.createTextNode(m.right+' right')]),row('span',[el('i','wrongkey'),document.createTextNode(m.wrong+' wrong')])],'legend');
+ ring.append(arc,legend);
+ const by=row('div',[el('h3',null,'Attempts by idea')],'chart'),max=Math.max(1,...m.per.map(t=>t.r+t.w));
+ m.per.forEach(({r,w},i)=>{if(!r&&!w)return;const bar=el('div');bar.innerHTML='<svg viewBox="0 0 240 9" preserveAspectRatio="none" role="img" aria-label="'+r+' right and '+w+' wrong"><rect width="240" height="9" rx="3" fill="#e9eef7"/><rect width="'+(240*r/max)+'" height="9" fill="#087c62"/>'+(w?'<rect x="'+(240*r/max)+'" width="'+(240*w/max)+'" height="9" fill="#c05c3c"/>':'')+'</svg>';
+  by.append(row('div',[row('div',[el('strong',null,TOPICS[i].name),el('span',null,r+' right \u00b7 '+w+' wrong')]),bar],'rrow'));});
+ if(!by.querySelector('.rrow'))by.append(el('p','quiet','No attempts yet.'));
+ const w2=weakestFrom(m);
+ panel.append(row('div',[ring,by],'reportgrid'),row('p',[el('strong',null,'What to review: '),document.createTextNode(w2.length?w2.map(x=>TOPICS[x.i].name).join(' and '):'Nothing yet. Check a few answers first.')],'remember'));
+ const list=el('ol','log');
+ m.rows.forEach(([qi,input,ok,seconds,t])=>{const q=Q[qi];list.append(row('li',[row('p',[el('strong',null,ok?'Right \u00b7 ':'Wrong \u00b7 ',ok?'yes':'no'),document.createTextNode('Idea '+(q.s+1)+' \u00b7 '+TOPICS[q.s].name)]),el('p','quiet',questionText(q)),el('p','quiet','Answer: '+input+(ok?'':' \u00b7 Correct: '+q.a)+' \u00b7 '+seconds+'s \u00b7 '+fmtDate(t))]));});
+ if(m.rows.length){const log=el('details');log.append(el('summary',null,'Answer history \u00b7 '+m.rows.length+' attempts'),list);if(readOnly&&m.rows.length<9)log.open=true;panel.append(log);}
+ else panel.append(el('p','quiet','Once you check an answer, it appears here with the time you took.'));
+ if(readOnly){panel.append(el('p','quiet','Student-shared snapshot. It does not update as more questions are answered.'));return;}
+ const status=el('div','quiet');status.id='share-status';status.setAttribute('role','status');
+ const note=el('p','quiet','Nothing sends automatically. To share, choose WhatsApp and Dr. Mohamed, then tap Send in WhatsApp. Anyone who has a report link can open that snapshot.');
+ const send=el('button','btn primary','Send report to Dr. Mohamed');send.type='button';
+ send.addEventListener('click',async()=>{const message=shareText(m,reportStarted);
+  if(typeof navigator.share==='function'){try{await navigator.share({title:'Omar\u2019s science report',text:message});status.textContent='Report handed to your sharing app. Confirm Send there.';return;}catch(e){if(e.name==='AbortError'){status.textContent='Share cancelled. No report sent.';return;}}}
+  await copyText(message,status);});
+ const link=el('button','btn','Copy report link');link.type='button';
+ link.addEventListener('click',async()=>{try{await copyText(await encodeReport(data),status);}catch{status.textContent='This browser could not build a link. Use the report text instead.';}});
+ const copy=el('button','btn','Copy report text');copy.type='button';copy.addEventListener('click',()=>copyText(shareText(m,reportStarted),status));
+ for(const b of [send,link,copy])b.disabled=!startedAt;
+ panel.append(row('div',[send,link,copy],'rfoot'),note,status);
+}
+function render(){renderRail();if(view==='teach')renderTeach();else if(view==='practice')renderPractice();else{renderReport();$('teach').hidden=true;$('practice').hidden=true;$('report').hidden=false;$('progress').hidden=true;const st=stat();$('counter').textContent='Session report';$('score').textContent=st.right+' right · '+st.wrong+' wrong';$('livelabel').textContent='';}}
+function wire(){
+ $('check').addEventListener('click',check);
+ $('next').addEventListener('click',next);
+ $('back').addEventListener('click',back);
+ $('report-btn').addEventListener('click',()=>{view=view==='report'?'teach':'report';render();});
+}
+async function start(){wire();load();
+ if(location.hash.startsWith('#report=')){try{shared=await decodeReport(location.hash);view='report';render();return;}catch{render();const err=el('p','feedback','This report link is incomplete or invalid. Ask Omar to share it again.');$('teach').prepend(err);$('teach').hidden=false;return;}}
+ render();}
+start();
+</script></body></html>
