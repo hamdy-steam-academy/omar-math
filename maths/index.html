@@ -137,6 +137,18 @@ function validAttempt(x){return Array.isArray(x)&&x.length===5&&cleanIndex(x[0])
 const attempts=Array.isArray(saved.attempts)?saved.attempts.filter(validAttempt):[];
 let at=cleanIndex(saved.at)?saved.at:0,started=asTime(saved.started)?saved.started:null,shown=Date.now(),view='teach',finish=false,stage=0,sorted=false,shared=null,reportBack='teach';
 function save(){try{localStorage.setItem(store,JSON.stringify({at,started,solved:[...solved],attempts}));}catch(e){}}
+window.__progressSnapshot=function(){try{
+ const per=topics.map(t=>({name:t,r:0,w:0}));
+ for(const a of attempts){const q=qs[a[0]];if(!q)continue;const p=per[q.s];if(!p)continue;a[2]?p.r++:p.w++;}
+ const right=attempts.filter(a=>a[2]).length;
+ return {started:started||null,concepts:per,totalRight:right,totalWrong:attempts.length-right,
+   attempts:attempts.slice(-200).map(a=>[qs[a[0]]?qs[a[0]].s:0,a[0],a[2],String(a[1]).slice(0,40),a[4]])};
+}catch(e){return null;}};
+function save(){
+ try{localStorage.setItem(store,JSON.stringify({at,started,solved:[...solved],attempts}));}catch(e){}
+ try{window.__progressQueue&&window.__progressQueue(false);}catch(e){}
+}
+
 const topicIds=s=>qs.map((q,i)=>q.s===s?i:-1).filter(i=>i>=0);
 function firstPending(s){const list=topicIds(s);return list.find(i=>!solved.has(i))??list[0];}
 function jump(i,where='practice'){finish=false;at=i;view=where;stage=0;sorted=false;shown=Date.now();if(where==='practice'&&!started)started=shown;save();render();($(where==='teach'?'teach-title':'prompt'))?.focus({preventScroll:true});if(window.scrollY>170)$('counter').scrollIntoView({block:'start'});}
@@ -177,7 +189,8 @@ async function decodeReport(hash){const data=hash.slice('#report='.length);if(!/
  const obj=JSON.parse(new TextDecoder('utf-8',{fatal:true}).decode(bytes));if(obj?.v!==2||!Array.isArray(obj.a)||!obj.a.every(validAttempt)||(obj.b!==0&&!asTime(obj.b)))throw Error();return obj;}
 function tail(el,t){el.textContent=t;}
 async function copyText(s,status){try{await navigator.clipboard.writeText(s);tail(status,'Copied. Open your message to Dr. Mohamed and paste it.');return;}catch{}const area=node('textarea','','sharetext');area.setAttribute('aria-label','Report to copy');area.value=s;area.readOnly=true;status.replaceChildren(node('p','Select and copy the report below, then paste it in your message.'),area);area.focus();area.select();}
-function renderReport(){const panel=$('report');panel.replaceChildren();const data=shared||makeData(),m=model(data.a),reportStarted=data.b,readOnly=!!shared,title=node('h2',readOnly?'Omar’s algebra report':'Your session report');title.id='report-title';title.tabIndex=-1;panel.append(title,node('p',reportStarted?`Started: ${fmtDate(reportStarted)}`:'No practice started yet.','quiet'));
+function renderReport(){try{window.__progressQueue&&window.__progressQueue(true);}catch(e){}
+ const panel=$('report');panel.replaceChildren();const data=shared||makeData(),m=model(data.a),reportStarted=data.b,readOnly=!!shared,title=node('h2',readOnly?'Omar’s algebra report':'Your session report');title.id='report-title';title.tabIndex=-1;panel.append(title,node('p',reportStarted?`Started: ${fmtDate(reportStarted)}`:'No practice started yet.','quiet'));
  const sessionMetric=(n,l)=>row('div',[node('b',String(n)),node('span',l)],'metric');panel.append(row('div',[sessionMetric(m.unique,'Questions solved'),sessionMetric(m.rows.length,'Attempts recorded'),sessionMetric(m.rows.length?m.pct+'%':'—','Correct attempts')],'rstats'));
  const ring=row('div',[node('h3','Whole session')],'chart'), arc=node('div'), R=47, C=2*Math.PI*R, fraction=m.rows.length?m.right/m.rows.length:0;
  arc.innerHTML=`<svg class="ring" viewBox="0 0 148 129" role="img" aria-label="${m.right} right, ${m.wrong} wrong attempts"><circle cx="74" cy="62" r="${R}" fill="none" stroke="${m.rows.length?'#c05c3c':'#e3eaf5'}" stroke-width="16"/>${fraction?`<circle cx="74" cy="62" r="${R}" fill="none" stroke="#087c62" stroke-width="16" stroke-dasharray="${C*fraction} ${C}" transform="rotate(-90 74 62)"/>`:''}${text(74,63,m.rows.length?`${m.pct}%`:'—',colors.ink,24,800)}${text(74,82,'correct',colors.sub,13)}</svg>`;
@@ -197,4 +210,59 @@ function renderReport(){const panel=$('report');panel.replaceChildren();const da
 async function start(){if(location.hash.startsWith('#report=')){try{shared=await decodeReport(location.hash);view='report';render();return;}catch{render();const erro=node('p','This report link is incomplete or invalid. Ask Omar to share it again.','feedback');$('teach').prepend(erro);return;}}render();}
 
 start();
-</script></body></html>
+</script><script>
+/* Progress reporting: the saved session on this device stays the source of truth.
+   This only tries to copy a snapshot to the teacher's dashboard; it never blocks
+   an exercise and never shows the student an error. */
+(function(){
+  var CFG={url:'https://vijewenrtibrupsnowii.supabase.co',key:'sb_publishable_VDjP4XqiCzcidPuR6kqtEg_IxoTJ9ZK',site:'omar-math',student:'omar'};
+  var SID_KEY='progress-session:'+CFG.site;
+  var timer=0,tries=0,busy=false,lastSig='',pendingForce=false;
+  function sessionId(started){
+    var keep=null;try{keep=JSON.parse(localStorage.getItem(SID_KEY)||'null');}catch(e){}
+    if(keep&&keep.started===started&&keep.id)return keep.id;
+    var b=new Uint8Array(12);
+    if(window.crypto&&crypto.getRandomValues)crypto.getRandomValues(b);else for(var i=0;i<12;i++)b[i]=Math.floor(Math.random()*256);
+    var id='';for(var j=0;j<b.length;j++)id+=('0'+b[j].toString(16)).slice(-2);
+    try{localStorage.setItem(SID_KEY,JSON.stringify({id:id,started:started}));}catch(e){}
+    return id;
+  }
+  function payload(){
+    var snap=null;try{snap=window.__progressSnapshot?window.__progressSnapshot():null;}catch(e){snap=null;}
+    if(!snap)return null;
+    var started=snap.started?new Date(snap.started).toISOString():null;
+    return {session_id:sessionId(started),site:CFG.site,student:CFG.student,started_at:started,
+      last_activity:new Date().toISOString(),concepts:snap.concepts,total_right:snap.totalRight,
+      total_wrong:snap.totalWrong,attempts:snap.attempts};
+  }
+  function retry(){
+    if(tries>=4)return;
+    var wait=[2000,6000,15000,30000][tries]||30000;tries++;
+    clearTimeout(timer);timer=setTimeout(function(){send(true);},wait);
+  }
+  function done(ok,sig){
+    busy=false;
+    if(ok){lastSig=sig;tries=0;}else{retry();}
+    if(pendingForce){pendingForce=false;send(true);}
+  }
+  function send(force){
+    if(busy){if(force)pendingForce=true;return;}
+    var body=payload();if(!body)return;
+    var sig=body.total_right+'|'+body.total_wrong+'|'+body.attempts.length;
+    if(!force&&sig===lastSig)return;
+    busy=true;
+    try{
+      fetch(CFG.url+'/rest/v1/progress_sessions',{method:'POST',mode:'cors',keepalive:true,cache:'no-store',
+        headers:{'Content-Type':'application/json',apikey:CFG.key,Authorization:'Bearer '+CFG.key,Prefer:'return=minimal'},
+        body:JSON.stringify(body)}).then(function(r){done(r.ok,sig);},function(){done(false,sig);});
+    }catch(e){done(false,sig);}
+  }
+  window.__progressQueue=function(immediate){
+    clearTimeout(timer);
+    if(immediate){tries=0;send(true);return;}
+    timer=setTimeout(function(){send(false);},1500);
+  };
+  window.addEventListener('online',function(){try{window.__progressQueue(true);}catch(e){}});
+})();
+</script>
+</body></html>
