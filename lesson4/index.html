@@ -1,0 +1,464 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Omar's Algebra · Lesson 3.4 · Add and Subtract Algebraic Expressions</title>
+<style>
+:root{color-scheme:light;--ink:#122a33;--sub:#546b74;--line:#d7e6e0;--paper:#f1f8f5;--green:#16624f;--deep:#0d2f28;--amber:#a9702a;--red:#a63d2a}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.55 system-ui,-apple-system,"Segoe UI",sans-serif;-webkit-text-size-adjust:100%}
+button{font:inherit;cursor:pointer}
+.hero{background:radial-gradient(ellipse at 94% 6%,#1d5a4b 0%,var(--deep) 62%);color:#fff;padding:26px 0 30px}
+.wrap{width:min(100% - 32px,1060px);margin:auto}
+.kicker{font-size:.72rem;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:#a9d6c6}
+.hero h1{margin:6px 0 8px;font-size:1.85rem;line-height:1.15;letter-spacing:-.02em}
+.hero p{margin:0;color:#d3e8e1;font-size:.94rem;max-width:52ch}
+.credit{margin-top:10px!important;color:#9fc4b8!important;font-size:.78rem!important;letter-spacing:.02em}
+.layout{display:grid;grid-template-columns:250px minmax(0,1fr);gap:16px;padding:16px 0 40px;align-items:start}
+.panel{background:#fff;border:1px solid var(--line);border-radius:18px}
+.rail{padding:14px}
+.eyebrow{margin:0 0 8px;font-size:.7rem;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:var(--sub)}
+.nav{display:flex;flex-direction:column;gap:6px}
+.nav button{text-align:left;border:1px solid transparent;background:#f6fbf9;border-radius:11px;padding:9px 10px;font-size:.86rem;color:var(--ink);display:flex;gap:8px;align-items:baseline}
+.nav button b{color:var(--green);font-size:.78rem;min-width:1.4em}
+.nav button[aria-current="true"]{background:#e7f4ee;border-color:#bfe0d2;font-weight:700}
+.nav button .n{margin-left:auto;font-size:.72rem;color:var(--sub);font-weight:600}
+.card{padding:18px}
+.top{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;margin-bottom:10px}
+.counter{font-size:.8rem;color:var(--sub);font-weight:650}
+.stats{font-size:.8rem;color:var(--sub)}
+progress{width:100%;height:8px;border-radius:6px;border:0;background:#e3efe9;overflow:hidden}
+progress::-webkit-progress-bar{background:#e3efe9;border-radius:6px}
+progress::-webkit-progress-value{background:var(--green);border-radius:6px}
+progress::-moz-progress-bar{background:var(--green);border-radius:6px}
+h2{font-size:1.32rem;letter-spacing:-.02em;margin:6px 0 6px;line-height:1.2}
+h3{font-size:.76rem;text-transform:uppercase;letter-spacing:.09em;color:var(--sub);margin:18px 0 7px}
+.idea{margin:0 0 4px;color:#2c4750}
+.rules{display:grid;gap:8px;margin:6px 0 0}
+.rule{border:1px solid var(--line);border-left:4px solid var(--green);border-radius:10px;padding:9px 11px;background:#f8fcfa;font-size:.9rem}
+.rule b{display:block;font-size:.74rem;text-transform:uppercase;letter-spacing:.07em;color:var(--green);margin-bottom:2px}
+.ex{border:1px solid var(--line);border-radius:12px;padding:11px 12px;margin:8px 0;background:#fff}
+.ex .tag{display:inline-block;font-size:.68rem;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:#8a5a17;background:#fdf3e2;border:1px solid #f0dcb8;border-radius:999px;padding:2px 8px;margin-bottom:6px}
+.ex p{margin:0 0 6px;font-weight:650}
+.ex ol{margin:0;padding-left:1.2em;font-size:.9rem;color:#2c4750}
+.ex ol li{margin:3px 0}
+.mono{font-family:ui-monospace,SFMono-Regular,Menlo,monospace}
+.btn{border:1px solid #c7dcd3;background:#fff;color:var(--ink);border-radius:11px;padding:11px 14px;font-weight:700;min-height:46px}
+.btn.primary{background:var(--green);border-color:var(--green);color:#fff}
+.btn.ghost{background:#f4faf7}
+.btn:disabled{opacity:.55;cursor:default}
+.row{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+.spacer{flex:1 1 auto}
+.meta{display:flex;gap:8px;align-items:center;margin-bottom:4px}
+.badge{font-size:.68rem;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:var(--green);background:#e9f6f0;border:1px solid #c8e3d7;border-radius:999px;padding:3px 9px}
+.level{font-size:.68rem;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:#8a5a17;background:#fdf3e2;border:1px solid #f0dcb8;border-radius:999px;padding:3px 9px}
+.prompt{font-size:1.12rem;font-weight:650;line-height:1.35;margin:4px 0 12px}
+.opts{display:grid;gap:8px}
+.opt{display:flex;gap:10px;align-items:center;text-align:left;border:1.5px solid #cbdcd5;background:#fff;border-radius:12px;padding:12px 13px;font-size:1rem;min-height:50px}
+.opt .k{width:1.5em;height:1.5em;border-radius:50%;background:#eef6f2;color:var(--green);font-weight:800;font-size:.8rem;display:grid;place-items:center;flex:0 0 auto}
+.opt[aria-pressed="true"]{border-color:var(--green);background:#f0f9f5}
+.opt.right{border-color:#1d8f70;background:#eaf8f2}
+.opt.right .k{background:#1d8f70;color:#fff}
+.opt.wrong{border-color:#c4694f;background:#fdf1ee}
+.opt.wrong .k{background:#c4694f;color:#fff}
+.opt:disabled{cursor:default}
+.feedback{border-radius:12px;padding:11px 13px;margin-top:12px;font-size:.94rem;white-space:pre-line;background:#fdf1ee;border:1px solid #f0d3c9;color:#7c2f1c}
+.feedback.good{background:#eaf8f2;border-color:#bfe3d4;color:#14543f}
+.foot{display:flex;gap:8px;flex-wrap:wrap;margin-top:14px}
+.metrics{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;margin:12px 0}
+.metric{border:1px solid var(--line);border-radius:12px;padding:9px 8px;background:#f7fbf9;text-align:center}
+.metric b{display:block;font-size:1.15rem;line-height:1.15}
+.metric span{font-size:.66rem;color:var(--sub);text-transform:uppercase;letter-spacing:.06em}
+table{width:100%;border-collapse:collapse;font-size:.9rem}
+td{padding:6px 0;border-top:1px solid #eef4f1;vertical-align:top}
+td.n{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums;width:80px}
+.cbar{height:7px;border-radius:4px;background:#eef4f1;overflow:hidden;margin-top:4px}
+.cbar i{display:block;height:100%;background:#1d8f70}
+.att{list-style:none;margin:6px 0 0;padding:0;font-size:.86rem}
+.att li{border-top:1px solid #eef4f1;padding:6px 0;display:flex;gap:8px;align-items:baseline}
+.att .mk{font-weight:800;width:1.1em;flex:0 0 auto}
+.att .mk.y{color:var(--green)}
+.att .mk.n{color:var(--red)}
+.att .ans{flex:1 1 auto;overflow-wrap:anywhere}
+.att .t{color:var(--sub);font-size:.74rem;white-space:nowrap}
+.quiet{color:var(--sub);font-size:.86rem}
+.empty{color:var(--sub);text-align:center;padding:26px 12px;font-size:.92rem}
+footer{color:var(--sub);font-size:.78rem;padding:0 0 26px;text-align:center}
+@media(max-width:820px){.layout{grid-template-columns:1fr}.rail{order:2}.metrics{grid-template-columns:repeat(2,minmax(0,1fr))}.hero h1{font-size:1.5rem}}
+</style>
+</head>
+<body>
+<div id="namegate" role="dialog" aria-modal="true" aria-labelledby="ng-title">
+  <div class="ng-card">
+    <p class="ng-kicker">Grade 7 · Algebra · Lesson 3.4 · Omar</p>
+    <h2 id="ng-title">Type your name to start</h2>
+    <p class="ng-sub">اكتب اسمك الأول قبل ما تبدأ — لازم تكتبه بنفسك عشان نعرف إنك دخلت.</p>
+    <label for="ng-name">Your name · اسمك</label>
+    <input id="ng-name" type="text" autocomplete="off" autocapitalize="words" spellcheck="false" placeholder="Omar" enterkeyhint="go">
+    <button id="ng-go" type="button">Start · ابدأ</button>
+    <p class="ng-err" id="ng-err" role="alert"></p>
+    <p class="ng-foot">Your answers go to Dr. Mohamed. No account, no password.</p>
+  </div>
+</div>
+<style id="namegate-style">
+#namegate{position:fixed;inset:0;z-index:9999;display:flex;align-items:center;justify-content:center;padding:18px;
+ background:radial-gradient(ellipse at 50% 0%,#14483c 0%,#08211d 70%);overflow:auto}
+#namegate[hidden]{display:none}
+#namegate .ng-card{width:min(100%,420px);background:#fff;border-radius:20px;padding:22px 20px 20px;box-shadow:0 24px 60px #0006}
+#namegate .ng-kicker{margin:0 0 6px;font-size:.72rem;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:#16624f}
+#namegate h2{margin:0 0 6px;font-size:1.32rem;letter-spacing:-.02em;color:#122a33}
+#namegate .ng-sub{margin:0 0 16px;color:#5a7079;font-size:.9rem;line-height:1.45}
+#namegate label{display:block;font-size:.82rem;font-weight:700;color:#122a33;margin-bottom:6px}
+#namegate input{width:100%;font:inherit;font-size:17px;padding:13px 14px;border:2px solid #c9d9d3;border-radius:12px;background:#fbfdfc;min-height:52px;color:#122a33}
+#namegate input:focus{outline:none;border-color:#16624f;background:#fff}
+#namegate button{width:100%;margin-top:12px;font:inherit;font-weight:800;font-size:1rem;border:0;border-radius:12px;
+ background:#16624f;color:#fff;padding:14px;min-height:52px;cursor:pointer}
+#namegate button:disabled{opacity:.6}
+#namegate .ng-err{margin:10px 0 0;min-height:1.3em;color:#a63d2a;font-size:.86rem;line-height:1.4}
+#namegate .ng-foot{margin:12px 0 0;color:#7c8f97;font-size:.74rem;text-align:center}
+body.ng-lock{overflow:hidden}
+</style>
+<header class="hero"><div class="wrap">
+  <div class="kicker">Grade 7 · Algebra · Lesson 3.4</div>
+  <h1>Add and Subtract Algebraic Expressions</h1>
+  <p>Combining like terms to add and to subtract expressions, with the book's worked examples, then practice that checks every answer and names the mistake.</p>
+  <p class="credit">Created by Dr. Mohamed Hamdy</p>
+</div></header>
+<main class="wrap layout">
+  <aside class="panel rail">
+    <p class="eyebrow">Lesson map</p>
+    <nav class="nav" id="nav" aria-label="Lesson map"></nav>
+    <div style="margin-top:14px">
+      <p class="eyebrow" style="margin-bottom:6px">Practice progress</p>
+      <progress id="railbar" value="0" max="1" aria-label="Questions answered"></progress>
+      <p class="quiet" id="railnote" style="margin:6px 0 0">No answers yet</p>
+    </div>
+  </aside>
+  <section class="panel card" aria-label="Lesson">
+    <div class="top"><span class="counter" id="counter"></span><span class="stats" id="stats"></span></div>
+    <progress id="progress" value="0" max="1" aria-label="Practice questions answered"></progress>
+    <div id="body"></div>
+  </section>
+</main>
+<footer>Progress is saved on this device and your practice numbers reach Dr. Mohamed's progress board. No sign-in and no account.</footer>
+<script>const D = {"student": "Omar", "grade": "Grade 7", "lesson": "Lesson 3.4", "title": "Add and Subtract Algebraic Expressions", "concepts": [{"id": "add", "title": "Adding expressions", "blurb": "Combine like terms: the coefficients change, the variable does not", "idea": "To add algebraic expressions, combine like terms. Like terms have the same variable and the same exponent, so only their coefficients change. The value of the expression stays the same, which is why the result is an equivalent expression.", "rules": [{"name": "Like terms", "text": "4x and 3x are like terms: same variable x, same exponent 1. 4x and 4 are not like terms."}, {"name": "What changes", "text": "Add the coefficients and keep the variable: 4x + 3x = 7x, never 7x²."}, {"name": "Two steps", "text": "Add the variable terms, then add the constant terms."}], "examples": [{"title": "Example 1", "prompt": "Add the expressions: (4x + 5) + (3x + 2)", "steps": ["Remove the parentheses: 4x + 5 + 3x + 2.", "Variable terms: 4x + 3x = 7x.", "Constant terms: 5 + 2 = 7.", "The simplified expression is 7x + 7."]}, {"title": "Example 2", "prompt": "Add the expressions: (7t + 3) + (−2t + 5)", "steps": ["Variable terms: 7t − 2t = 5t.", "Constant terms: 3 + 5 = 8.", "The simplified expression is 5t + 8."]}, {"title": "Example 3", "prompt": "Add the expressions: (1/2 x + 4) + (3/2 x + 2)", "steps": ["Variable terms: 1/2 x + 3/2 x = 4/2 x = 2x.", "Constant terms: 4 + 2 = 6.", "The simplified expression is 2x + 6."]}], "warmup": [{"type": "mc", "prompt": "Simplify 3x + 2x.", "options": ["5x", "5x²", "6x", "5"], "ans": 0, "why": "3x and 2x are like terms, so add the coefficients: 3 + 2 = 5, and keep the x."}, {"type": "mc", "prompt": "Simplify (2x + 1) + (3x + 4).", "options": ["5x + 5", "6x + 4", "5x + 4", "5x² + 5"], "ans": 0, "why": "2x + 3x = 5x and 1 + 4 = 5."}, {"type": "mc", "prompt": "Which pair are like terms?", "options": ["5x and 5y", "4x and 4", "7x and 2x", "3 and 3x"], "ans": 2, "why": "Like terms need the same variable and exponent; 7x and 2x are both x to the first power."}], "practice": [{"type": "mc", "prompt": "Add the expressions: (4x + 5) + (3x + 2)", "options": ["7x + 7", "7x + 3", "12x + 10", "7x² + 7"], "ans": 0, "why": "4x + 3x = 7x and 5 + 2 = 7, so 7x + 7."}, {"type": "mc", "prompt": "Add the expressions: (7t + 3) + (−2t + 5)", "options": ["5t + 8", "9t + 8", "5t + 2", "5t − 2"], "ans": 0, "why": "7t + (−2t) = 5t and 3 + 5 = 8, so 5t + 8."}, {"type": "mc", "prompt": "Add the expressions: (6n + 4) + (3n + 5)", "options": ["9n + 9", "9n + 1", "18n + 9", "9n² + 9"], "ans": 0, "why": "6n + 3n = 9n and 4 + 5 = 9, so 9n + 9."}, {"type": "mc", "prompt": "Add the expressions: (2x + 7) + (5x + 1)", "options": ["7x + 8", "7x + 7", "7x + 6", "10x + 7"], "ans": 0, "why": "2x + 5x = 7x and 7 + 1 = 8."}, {"type": "mc", "prompt": "Add the expressions: (8m + 3) + (2m + 9)", "options": ["10m + 12", "10m + 6", "11m + 9", "10m + 11"], "ans": 0, "why": "8m + 2m = 10m and 3 + 9 = 12."}, {"type": "mc", "prompt": "Add the expressions: (x + 4) + (6x + 2)", "options": ["7x + 6", "7x + 5", "6x + 6", "7x + 8"], "ans": 0, "why": "x + 6x = 7x and 4 + 2 = 6. The x on its own has coefficient 1."}, {"type": "mc", "prompt": "Add the expressions: (3y + 8) + (4y + 5)", "options": ["7y + 13", "7y + 3", "12y + 13", "7y + 12"], "ans": 0, "why": "3y + 4y = 7y and 8 + 5 = 13."}, {"type": "mc", "prompt": "Add the expressions: (−4t + 6) + (2t + 5)", "options": ["−2t + 11", "−2t + 1", "2t + 11", "−6t + 11"], "ans": 0, "why": "−4t + 2t = −2t and 6 + 5 = 11, so −2t + 11."}, {"type": "mc", "prompt": "Add the expressions: (2.5m + 7) + (1.5m + 3)", "options": ["4m + 10", "4m + 4", "3.5m + 10", "4m + 9"], "ans": 0, "why": "2.5m + 1.5m = 4m and 7 + 3 = 10."}, {"type": "mc", "prompt": "Simplify: (5x + 2) + (3x + 7) + (2x + 1)", "options": ["10x + 10", "10x + 9", "9x + 10", "10x + 8"], "ans": 0, "why": "5x + 3x + 2x = 10x and 2 + 7 + 1 = 10."}]}, {"id": "sub", "title": "Subtracting expressions", "blurb": "Distribute the subtraction sign to every term", "idea": "To subtract algebraic expressions, distribute the subtraction sign to each term in the second expression, then combine like terms. Subtracting changes the sign of every term inside the second parentheses, not only the first one.", "rules": [{"name": "Distribute first", "text": "(5x − 7) − (2x + 3) becomes 5x − 7 − 2x − 3. The +3 became −3."}, {"name": "Then combine", "text": "5x − 2x = 3x and −7 − 3 = −10, so 3x − 10."}, {"name": "The classic mistake", "text": "Changing only the first term: 5x − 7 − 2x + 3 gives 3x − 4, which is wrong."}], "examples": [{"title": "Example 1", "prompt": "Subtract the expressions: (5x − 7) − (2x + 3)", "steps": ["Distribute the subtraction sign: 5x − 7 − 2x − 3.", "Variable terms: 5x − 2x = 3x.", "Constant terms: −7 − 3 = −10.", "The simplified expression is 3x − 10."]}, {"title": "Example 2", "prompt": "Subtract the expressions: (−3.5m + 8) − (1.5m − 2)", "steps": ["Distribute the subtraction sign: −3.5m + 8 − 1.5m + 2.", "Variable terms: −3.5m − 1.5m = −5m.", "Constant terms: 8 + 2 = 10.", "The simplified expression is −5m + 10."]}, {"title": "Example 3", "prompt": "Subtract the expressions: (−6t + 4) − (3t − 5)", "steps": ["Distribute the subtraction sign: −6t + 4 − 3t + 5.", "Variable terms: −6t − 3t = −9t.", "Constant terms: 4 + 5 = 9.", "The simplified expression is −9t + 9."]}], "warmup": [{"type": "mc", "prompt": "Remove the parentheses: −(2x + 3)", "options": ["−2x + 3", "−2x − 3", "2x − 3", "2x + 3"], "ans": 1, "why": "The minus multiplies every term: −2x and −3."}, {"type": "mc", "prompt": "Simplify (5x + 3) − (2x + 1).", "options": ["3x + 2", "3x + 4", "7x + 4", "3x − 2"], "ans": 0, "why": "5x + 3 − 2x − 1 = 3x + 2."}, {"type": "mc", "prompt": "Simplify (4x + 5) − (x + 2).", "options": ["3x + 3", "3x + 7", "5x + 7", "3x − 3"], "ans": 0, "why": "4x + 5 − x − 2 = 3x + 3."}], "practice": [{"type": "mc", "prompt": "Subtract the expressions: (5x − 7) − (2x + 3)", "options": ["3x − 10", "3x − 4", "7x − 4", "3x + 10"], "ans": 0, "why": "5x − 7 − 2x − 3 = 3x − 10. 3x − 4 comes from changing only the 2x."}, {"type": "mc", "prompt": "Subtract the expressions: (7x + 6) − (3x + 2)", "options": ["4x + 4", "4x + 8", "10x + 8", "4x − 4"], "ans": 0, "why": "7x + 6 − 3x − 2 = 4x + 4."}, {"type": "mc", "prompt": "Subtract the expressions: (−3.5m + 8) − (1.5m − 2)", "options": ["−5m + 10", "−5m + 6", "−2m + 10", "−5m − 10"], "ans": 0, "why": "−3.5m + 8 − 1.5m + 2 = −5m + 10. The −2 becomes +2."}, {"type": "mc", "prompt": "Subtract the expressions: (4.5m + 9) − (1.5m + 4)", "options": ["3m + 5", "3m + 13", "6m + 5", "3m − 5"], "ans": 0, "why": "4.5m + 9 − 1.5m − 4 = 3m + 5."}, {"type": "mc", "prompt": "Subtract the expressions: (−6t + 4) − (3t − 5)", "options": ["−9t + 9", "−9t − 1", "−3t + 9", "−9t + 1"], "ans": 0, "why": "−6t + 4 − 3t + 5 = −9t + 9."}, {"type": "mc", "prompt": "Subtract the expressions: (−5t + 8) − (2t − 3)", "options": ["−7t + 11", "−7t + 5", "−3t + 11", "−7t − 11"], "ans": 0, "why": "−5t + 8 − 2t + 3 = −7t + 11."}, {"type": "mc", "prompt": "Subtract the expressions: (8n − 5) − (3n + 7)", "options": ["5n − 12", "5n + 2", "11n + 2", "5n − 2"], "ans": 0, "why": "8n − 5 − 3n − 7 = 5n − 12. 5n + 2 comes from subtracting 3n but adding 7."}, {"type": "mc", "prompt": "Subtract the expressions: (9y + 2) − (4y − 6)", "options": ["5y + 8", "5y − 4", "5y + 4", "13y + 8"], "ans": 0, "why": "9y + 2 − 4y + 6 = 5y + 8."}, {"type": "mc", "prompt": "Subtract the expressions: (3x + 10) − (3x + 4)", "options": ["6", "6x + 6", "0", "6x"], "ans": 0, "why": "3x + 10 − 3x − 4 = 6. The x terms cancel."}, {"type": "mc", "prompt": "Subtract the expressions: (6m + 5) − (−2m + 5)", "options": ["8m", "4m", "8m + 10", "4m + 10"], "ans": 0, "why": "6m + 5 + 2m − 5 = 8m. Subtracting a negative gives a plus."}]}, {"id": "fractions", "title": "Fractions and decimals", "blurb": "Same steps, with a common denominator", "idea": "The steps do not change when the coefficients are fractions or decimals: distribute the sign, combine the variable terms with a common denominator, then combine the constants.", "rules": [{"name": "Common denominator", "text": "3/4 x − 1/2 x = 3/4 x − 2/4 x = 1/4 x."}, {"name": "Decimals behave the same", "text": "4.5m − 1.5m = 3m, and 9 − 4 = 5."}, {"name": "Keep the sign", "text": "−(1/2 x + 3) becomes −1/2 x − 3."}], "examples": [{"title": "Example 4", "prompt": "Subtract the expressions: (3/4 x + 5) − (1/2 x + 3)", "steps": ["Distribute the subtraction sign: 3/4 x + 5 − 1/2 x − 3.", "Rewrite with a common denominator: 3/4 x − 2/4 x = 1/4 x.", "Constant terms: 5 − 3 = 2.", "The simplified expression is 1/4 x + 2."]}, {"title": "Example 5", "prompt": "Add the expressions: (3/4 y + 2) + (1/4 y + 3)", "steps": ["Variable terms: 3/4 y + 1/4 y = 4/4 y = y.", "Constant terms: 2 + 3 = 5.", "The simplified expression is y + 5."]}], "warmup": [{"type": "mc", "prompt": "What is 3/4 − 2/4?", "options": ["1/4", "1/2", "5/4", "1/8"], "ans": 0, "why": "Same denominator: 3 − 2 = 1, so 1/4."}, {"type": "mc", "prompt": "Add the expressions: (1/2 x + 4) + (3/2 x + 2)", "options": ["2x + 6", "4x + 6", "2x + 8", "x + 6"], "ans": 0, "why": "1/2 x + 3/2 x = 4/2 x = 2x, and 4 + 2 = 6."}, {"type": "mc", "prompt": "Subtract the expressions: (3/4 x + 5) − (1/2 x + 3)", "options": ["1/4 x + 2", "1/4 x + 8", "1/2 x + 2", "1/4 x − 2"], "ans": 0, "why": "3/4 x − 2/4 x = 1/4 x and 5 − 3 = 2."}], "practice": [{"type": "mc", "prompt": "Add the expressions: (1/2 x + 4) + (3/2 x + 2)", "options": ["2x + 6", "2x + 8", "4x + 6", "2x + 4"], "ans": 0, "why": "1/2 + 3/2 = 4/2 = 2, so 2x + 6."}, {"type": "mc", "prompt": "Subtract the expressions: (3/4 x + 5) − (1/2 x + 3)", "options": ["1/4 x + 2", "1/4 x + 8", "1/2 x + 2", "1/4 x − 2"], "ans": 0, "why": "3/4 x − 2/4 x = 1/4 x and 5 − 3 = 2."}, {"type": "mc", "prompt": "Add the expressions: (3/4 y + 2) + (1/4 y + 3)", "options": ["y + 5", "y + 6", "1/2 y + 5", "4/8 y + 5"], "ans": 0, "why": "3/4 + 1/4 = 1, so y + 5."}, {"type": "mc", "prompt": "Subtract the expressions: (5/6 y + 4) − (1/3 y + 2)", "options": ["1/2 y + 2", "1/2 y + 6", "2/3 y + 2", "1/6 y + 2"], "ans": 0, "why": "5/6 − 1/3 = 5/6 − 2/6 = 3/6 = 1/2, and 4 − 2 = 2."}, {"type": "mc", "prompt": "Add the expressions: (1/2 x + 7) + (1/2 x + 3)", "options": ["x + 10", "x + 4", "1/2 x + 10", "2x + 10"], "ans": 0, "why": "1/2 + 1/2 = 1, so x + 10."}, {"type": "mc", "prompt": "Subtract the expressions: (2/3 x + 5) − (1/3 x + 1)", "options": ["1/3 x + 4", "1/3 x + 6", "1/3 x + 5", "2/3 x + 4"], "ans": 0, "why": "2/3 x − 1/3 x = 1/3 x and 5 − 1 = 4."}, {"type": "mc", "prompt": "Subtract the expressions: (1/4 x + 9) − (1/4 x + 4)", "options": ["5", "5x", "0", "1/2 x + 5"], "ans": 0, "why": "The x terms cancel: 1/4 x − 1/4 x = 0, and 9 − 4 = 5."}, {"type": "mc", "prompt": "Add the expressions: (1.5x + 2.5) + (2.5x + 1.5)", "options": ["4x + 4", "4x + 3", "3.5x + 4", "4x + 4.5"], "ans": 0, "why": "1.5 + 2.5 = 4 and 2.5 + 1.5 = 4."}, {"type": "mc", "prompt": "Subtract the expressions: (4.5x − 1.5) − (1.5x + 0.5)", "options": ["3x − 2", "3x − 1", "6x − 2", "3x + 1"], "ans": 0, "why": "4.5x − 1.5x = 3x and −1.5 − 0.5 = −2."}, {"type": "mc", "prompt": "Subtract the expressions: (0.75x + 2) − (0.25x + 1)", "options": ["0.5x + 1", "0.5x + 3", "1x + 1", "0.5x − 1"], "ans": 0, "why": "0.75x − 0.25x = 0.5x and 2 − 1 = 1."}]}, {"id": "simplify", "title": "Simplifying longer expressions", "blurb": "One expression, several terms, one answer", "idea": "When an expression has several terms, group the like terms first, then add or subtract the coefficients. The order of the terms in your answer does not matter, but the like terms must be combined.", "rules": [{"name": "Group first", "text": "5x + 6 + 3x + 4 − 2 groups to (5x + 3x) + (6 + 4 − 2)."}, {"name": "Then combine", "text": "8x + 8."}, {"name": "Any order", "text": "8x + 8 and 8 + 8x are the same expression."}], "examples": [{"title": "Example 6", "prompt": "Simplify: 5x + 6 + 3x + 4 − 2", "steps": ["Variable terms: 5x + 3x = 8x.", "Constant terms: 6 + 4 − 2 = 8.", "The simplified expression is 8x + 8."]}], "warmup": [{"type": "mc", "prompt": "Simplify: 5x + 6 + 3x + 4 − 2", "options": ["8x + 8", "8x + 12", "8x + 6", "9x + 8"], "ans": 0, "why": "5x + 3x = 8x and 6 + 4 − 2 = 8."}, {"type": "mc", "prompt": "Simplify: 2x + 3x − x", "options": ["4x", "4x²", "5x", "4"], "ans": 0, "why": "2 + 3 − 1 = 4, so 4x."}, {"type": "mc", "prompt": "Simplify: 7 + 2 − 5", "options": ["4", "4x", "14", "9"], "ans": 0, "why": "7 + 2 − 5 = 4. These are all constants."}], "practice": [{"type": "mc", "prompt": "Simplify: 5x + 6 + 3x + 4 − 2", "options": ["8x + 8", "8x + 12", "9x + 8", "8x + 6"], "ans": 0, "why": "5x + 3x = 8x and 6 + 4 − 2 = 8."}, {"type": "mc", "prompt": "Simplify: 4x + 9 − 2x + 3", "options": ["2x + 12", "2x + 6", "6x + 12", "2x − 12"], "ans": 0, "why": "4x − 2x = 2x and 9 + 3 = 12."}, {"type": "mc", "prompt": "Simplify: 6y + 5 − y + 2", "options": ["5y + 7", "5y + 3", "7y + 7", "6y + 7"], "ans": 0, "why": "6y − y = 5y and 5 + 2 = 7."}, {"type": "mc", "prompt": "Simplify: 3x + 8 + x − 5", "options": ["4x + 3", "4x + 13", "3x + 3", "4x − 3"], "ans": 0, "why": "3x + x = 4x and 8 − 5 = 3."}, {"type": "mc", "prompt": "Simplify: 10m − 4 + 2m − 6", "options": ["12m − 10", "12m − 2", "8m − 10", "12m + 10"], "ans": 0, "why": "10m + 2m = 12m and −4 − 6 = −10."}, {"type": "mc", "prompt": "Simplify: 2x + 3 + 4x − 7 + 5", "options": ["6x + 1", "6x + 15", "6x − 1", "5x + 1"], "ans": 0, "why": "2x + 4x = 6x and 3 − 7 + 5 = 1."}, {"type": "mc", "prompt": "Simplify: 8t + 2 − 3t − 9", "options": ["5t − 7", "5t + 11", "11t − 7", "5t − 11"], "ans": 0, "why": "8t − 3t = 5t and 2 − 9 = −7."}, {"type": "mc", "prompt": "Simplify: 5 + 2x − 3 + x", "options": ["3x + 2", "3x + 8", "2x + 2", "3x − 2"], "ans": 0, "why": "2x + x = 3x and 5 − 3 = 2."}, {"type": "mc", "prompt": "Simplify: 7x − 2x + 4 + 6", "options": ["5x + 10", "5x + 4", "9x + 10", "5x − 10"], "ans": 0, "why": "7x − 2x = 5x and 4 + 6 = 10."}, {"type": "mc", "prompt": "Simplify: 9n + 4 − 4n + 1 − 2", "options": ["5n + 3", "5n + 7", "13n + 3", "5n − 3"], "ans": 0, "why": "9n − 4n = 5n and 4 + 1 − 2 = 3."}]}, {"id": "real", "title": "Real-life models", "blurb": "Two situations, one expression", "idea": "Adding and subtracting expressions models situations that change: two customers, two orders, money in and money out. Write an expression for each part, then add or subtract and simplify.", "rules": [{"name": "Bike rental", "text": "Morning (4x + 6) plus afternoon (2x + 3) gives 6x + 9."}, {"name": "Study time", "text": "Planned (5x + 12) minus spent (2x + 5) gives 3x + 7."}, {"name": "Keep the units", "text": "x is the price per hour or per item; the constants are fees in riyals."}], "examples": [{"title": "Example 7", "prompt": "A bike rental shop charges x riyals per hour. In the morning a customer rides 4 hours and pays a 6-riyal service fee: 4x + 6. In the afternoon the same customer rides 2 hours and pays a 3-riyal helmet fee: 2x + 3. Write and simplify the total.", "steps": ["Add the two expressions: (4x + 6) + (2x + 3).", "Variable terms: 4x + 2x = 6x.", "Constant terms: 6 + 3 = 9.", "The total cost is 6x + 9 riyals."]}, {"title": "Example 8", "prompt": "A student plans to study for 5x + 12 minutes and spends 2x + 5 minutes on something else. Find the remaining study time.", "steps": ["Subtract: (5x + 12) − (2x + 5).", "Distribute the sign: 5x + 12 − 2x − 5.", "Variable terms: 5x − 2x = 3x.", "Constant terms: 12 − 5 = 7.", "The remaining time is 3x + 7 minutes."]}], "warmup": [{"type": "mc", "prompt": "A customer pays (4x + 6) in the morning and (2x + 3) in the afternoon. What is the total?", "options": ["6x + 9", "6x + 3", "2x + 9", "8x + 9"], "ans": 0, "why": "4x + 2x = 6x and 6 + 3 = 9."}, {"type": "mc", "prompt": "Planned study is 5x + 12 minutes; 2x + 5 minutes are spent elsewhere. What is left?", "options": ["3x + 7", "3x + 17", "7x + 17", "3x − 7"], "ans": 0, "why": "(5x + 12) − (2x + 5) = 5x + 12 − 2x − 5 = 3x + 7."}, {"type": "mc", "prompt": "Two orders cost (2x + 4) and (3x + 6). What is the total?", "options": ["5x + 10", "5x + 2", "6x + 10", "5x + 9"], "ans": 0, "why": "2x + 3x = 5x and 4 + 6 = 10."}], "practice": [{"type": "mc", "prompt": "Bike shop: morning (4x + 6) and afternoon (2x + 3). Total cost?", "options": ["6x + 9", "6x + 3", "2x + 9", "6x + 8"], "ans": 0, "why": "(4x + 6) + (2x + 3) = 6x + 9."}, {"type": "mc", "prompt": "Planned study 5x + 12 minutes, spent 2x + 5 minutes elsewhere. Remaining time?", "options": ["3x + 7", "3x + 17", "7x + 7", "3x − 7"], "ans": 0, "why": "5x + 12 − 2x − 5 = 3x + 7."}, {"type": "mc", "prompt": "A shop sells (3x + 5) riyals in the morning and (2x + 8) riyals in the afternoon. Total?", "options": ["5x + 13", "5x + 3", "6x + 13", "5x + 12"], "ans": 0, "why": "3x + 2x = 5x and 5 + 8 = 13."}, {"type": "mc", "prompt": "A student saved (8x + 20) riyals and spent (3x + 6). How much is left?", "options": ["5x + 14", "5x + 26", "11x + 26", "5x − 14"], "ans": 0, "why": "8x + 20 − 3x − 6 = 5x + 14."}, {"type": "mc", "prompt": "Two customers pay (3x + 4) and (5x + 2). Total?", "options": ["8x + 6", "8x + 2", "15x + 6", "8x + 5"], "ans": 0, "why": "3x + 5x = 8x and 4 + 2 = 6."}, {"type": "mc", "prompt": "A budget is 10x + 50 riyals and 4x + 15 is spent. What is left?", "options": ["6x + 35", "6x + 65", "14x + 65", "6x − 35"], "ans": 0, "why": "10x + 50 − 4x − 15 = 6x + 35."}, {"type": "mc", "prompt": "A rectangle has sides (2x + 3) and (x + 5). What is the sum of those two sides?", "options": ["3x + 8", "3x + 2", "2x + 8", "3x + 15"], "ans": 0, "why": "2x + x = 3x and 3 + 5 = 8."}, {"type": "mc", "prompt": "A trip of (7x + 3) km, already covered (2x + 1) km. How far is left?", "options": ["5x + 2", "5x + 4", "9x + 4", "5x − 2"], "ans": 0, "why": "7x + 3 − 2x − 1 = 5x + 2."}, {"type": "mc", "prompt": "Two orders cost (2.5x + 4) and (1.5x + 6). Total?", "options": ["4x + 10", "4x + 2", "3.5x + 10", "4x + 9"], "ans": 0, "why": "2.5x + 1.5x = 4x and 4 + 6 = 10."}, {"type": "mc", "prompt": "A book has 12x + 30 pages; 5x + 12 pages are read. How many pages are left?", "options": ["7x + 18", "7x + 42", "17x + 42", "7x − 18"], "ans": 0, "why": "12x + 30 − 5x − 12 = 7x + 18."}]}, {"id": "mistakes", "title": "Spot the mistake", "blurb": "Signs, like terms, and checking your answer", "idea": "Most errors in this lesson are one of three: subtracting without distributing the sign, adding unlike terms, or turning x into x². Checking with a value catches all three.", "rules": [{"name": "Sign error", "text": "(5x − 7) − (2x + 3) = 3x − 4 is wrong: the +3 must become −3, so 3x − 10."}, {"name": "Like-term error", "text": "4x + 3x = 7x, not 7x². Adding like terms never changes the exponent."}, {"name": "Check with a value", "text": "Put x = 1 into both expressions. If the numbers differ, the simplification is wrong."}], "examples": [{"title": "Example 9", "prompt": "A student simplifies (8n − 5) − (3n + 7) as 8n − 5 − 3n + 7 = 5n + 2. Find the mistake.", "steps": ["The subtraction sign must reach both terms: −(+7) = −7.", "So it is 8n − 5 − 3n − 7.", "Combine: 5n − 12.", "Check with n = 1: (8 − 5) − (3 + 7) = 3 − 10 = −7, and 5(1) − 12 = −7. ✔"]}, {"title": "Time to Recall", "prompt": "Factor the expression 36x − 24.", "steps": ["The GCF of 36 and 24 is 12.", "36x ÷ 12 = 3x and 24 ÷ 12 = 2.", "So 36x − 24 = 12(3x − 2)."]}], "warmup": [{"type": "mc", "prompt": "A student writes (5x − 7) − (2x + 3) = 3x − 4. What went wrong?", "options": ["The +3 was not changed to −3", "5x − 2x is not 3x", "The answer should be 7x − 4", "Nothing is wrong"], "ans": 0, "why": "The subtraction sign must distribute to both terms, so 5x − 7 − 2x − 3 = 3x − 10."}, {"type": "mc", "prompt": "A student writes 4x + 3x = 7x². What is wrong?", "options": ["Adding like terms keeps x: 7x", "It should be 12x", "It should be 7", "Nothing is wrong"], "ans": 0, "why": "x · x gives x², but 4x + 3x is adding, so the exponent stays 1: 7x."}, {"type": "mc", "prompt": "Which is the correct simplification of (4x + 5) + (3x + 2)?", "options": ["7x + 7", "7x² + 7", "12x + 7", "7x + 3"], "ans": 0, "why": "4x + 3x = 7x and 5 + 2 = 7."}], "practice": [{"type": "mc", "prompt": "A student simplifies (5x − 7) − (2x + 3) as 3x − 4. What is the correct answer?", "options": ["3x − 10", "3x − 4", "3x + 10", "7x − 10"], "ans": 0, "why": "Distribute the minus to both terms: 5x − 7 − 2x − 3 = 3x − 10."}, {"type": "mc", "prompt": "Which is the correct simplification of (4x + 5) + (3x + 2)?", "options": ["7x + 7", "7x² + 7", "12x + 7", "7x + 3"], "ans": 0, "why": "Add the coefficients of like terms and keep x."}, {"type": "mc", "prompt": "A student writes 4x + 3x = 7x². What is the correct result?", "options": ["7x", "7x²", "12x", "7"], "ans": 0, "why": "Adding like terms never changes the exponent: 7x."}, {"type": "mc", "prompt": "A student simplifies (2x + 3) − (5x − 1) as −3x + 2. What is the correct answer?", "options": ["−3x + 4", "−3x + 2", "−3x − 4", "3x + 4"], "ans": 0, "why": "2x + 3 − 5x + 1 = −3x + 4. The −1 becomes +1."}, {"type": "mc", "prompt": "Check with x = 1: what is (4x + 5) + (3x + 2)?", "options": ["14", "7", "12", "9"], "ans": 0, "why": "(4 + 5) + (3 + 2) = 9 + 5 = 14, and 7(1) + 7 = 14 too."}, {"type": "mc", "prompt": "A student writes (8n − 5) − (3n + 7) = 5n + 2. What is the correct answer?", "options": ["5n − 12", "5n + 2", "5n + 12", "11n − 12"], "ans": 0, "why": "8n − 5 − 3n − 7 = 5n − 12."}, {"type": "mc", "prompt": "Simplify: (6x + 2) − (6x − 2)", "options": ["4", "12x + 4", "0", "4x"], "ans": 0, "why": "6x + 2 − 6x + 2 = 4. The x terms cancel and −(−2) = +2."}, {"type": "mc", "prompt": "Which expression is equivalent to 5x + 6 + 3x + 4 − 2?", "options": ["8x + 8", "8x + 12", "9x + 8", "8x + 6"], "ans": 0, "why": "5x + 3x = 8x and 6 + 4 − 2 = 8."}, {"type": "mc", "prompt": "Simplify: (3x + 4) − (x − 4)", "options": ["2x + 8", "2x", "4x + 8", "2x − 8"], "ans": 0, "why": "3x + 4 − x + 4 = 2x + 8."}, {"type": "mc", "prompt": "Time to Recall: factor 36x − 24.", "options": ["12(3x − 2)", "12(3x − 24)", "6(6x − 4)", "12(3x + 2)"], "ans": 0, "why": "The GCF is 12: 36x ÷ 12 = 3x and 24 ÷ 12 = 2. 6(6x − 4) is equal but not fully factored."}]}]};</script>
+<script>
+'use strict';
+const C = D.concepts, $ = id => document.getElementById(id);
+function node(tag, cls, txt){ const e = document.createElement(tag); if (cls) e.className = cls; if (txt != null) e.textContent = txt; return e; }
+const KEY = 'omar-addsub-v1';
+let S = { started: 0, attempts: [], sel: {}, pos: {} };
+let view = 'home', ci = 0, qi = 0, shown = Date.now(), answered = false;
+
+function load(){ try{ const o = JSON.parse(localStorage.getItem(KEY) || 'null'); if (o && Array.isArray(o.attempts)) S = Object.assign(S, o); }catch(e){} }
+function save(){
+  try{ localStorage.setItem(KEY, JSON.stringify(S)); }catch(e){}
+  try{ window.__progressQueue && window.__progressQueue(false); }catch(e){}
+}
+load();
+
+/* ---------- snapshot for the progress board ---------- */
+window.__progressSnapshot = function(){ try {
+  const gs = window.__gateStarted || 0;
+  const list = S.attempts.filter(a => !gs || a.t >= gs);
+  const per = C.map(c => ({ name: c.title, r: 0, w: 0 }));
+  for (const a of list){ const p = per[a.c]; if (!p) continue; a.ok ? p.r++ : p.w++; }
+  const right = list.filter(a => a.ok).length;
+  return { started: gs || S.started || null, concepts: per, totalRight: right, totalWrong: list.length - right,
+    attempts: list.slice(-200).map(a => {
+      const c = C[a.c]; const q = c ? c.practice[a.qi] : null;
+      const cor = q && q.options ? q.options[q.ans] : '';
+      return [a.c, a.qi, a.ok ? 1 : 0, String(a.input == null ? '' : a.input).slice(0, 40), a.t,
+              q ? String(q.prompt || '').slice(0, 180) : '', String(cor).slice(0, 60)];
+    }) };
+} catch(e){ return null; } };
+
+/* ---------- scoring ---------- */
+function latest(){ const m = new Map(); for (const a of S.attempts) m.set(a.c + ':' + a.qi, a); return m; }
+function conceptStats(i){
+  const m = latest(); let r = 0, w = 0;
+  for (const a of m.values()) if (a.c === i){ a.ok ? r++ : w++; }
+  return { r, w, done: r + w, total: C[i].practice.length };
+}
+function overall(){
+  const m = latest(); let r = 0, w = 0;
+  for (const a of m.values()) a.ok ? r++ : w++;
+  const total = C.reduce((s, c) => s + c.practice.length, 0);
+  return { r, w, done: r + w, total };
+}
+
+/* ---------- views ---------- */
+function renderNav(){
+  const nav = $('nav'); nav.replaceChildren();
+  C.forEach((c, i) => {
+    const b = node('button');
+    b.type = 'button';
+    b.appendChild(node('b', null, String(i + 1)));
+    b.appendChild(document.createTextNode(c.title));
+    const st = conceptStats(i);
+    b.appendChild(node('span', 'n', st.done + '/' + st.total));
+    if (view !== 'home' && view !== 'report' && i === ci) b.setAttribute('aria-current', 'true');
+    b.addEventListener('click', () => { ci = i; showConcept(i); });
+    nav.appendChild(b);
+  });
+  const home = node('button');
+  home.type = 'button';
+  home.appendChild(node('b', null, '·'));
+  home.appendChild(document.createTextNode('Lesson home'));
+  if (view === 'home') home.setAttribute('aria-current', 'true');
+  home.addEventListener('click', showHome);
+  nav.prepend(home);
+  const rep = node('button');
+  rep.type = 'button';
+  rep.appendChild(node('b', null, '★'));
+  rep.appendChild(document.createTextNode('Session report'));
+  if (view === 'report') rep.setAttribute('aria-current', 'true');
+  rep.addEventListener('click', showReport);
+  nav.appendChild(rep);
+}
+function renderStats(){
+  const o = overall();
+  $('stats').textContent = o.r + ' right · ' + o.w + ' wrong · ' + (o.done ? Math.round(o.r * 100 / o.done) + '%' : '—');
+  $('progress').value = o.done; $('progress').max = o.total;
+  $('railbar').value = o.done; $('railbar').max = o.total;
+  $('railnote').textContent = o.done ? o.done + ' of ' + o.total + ' questions answered' : 'No answers yet';
+  $('counter').textContent = view === 'home' ? 'Lesson 3.4' : view === 'report' ? 'Practice record' : (view === 'practice' ? 'Question ' + (qi + 1) + ' of ' + C[ci].practice.length : 'Idea ' + (ci + 1) + ' of ' + C.length);
+}
+function showHome(){
+  view = 'home'; renderNav(); renderStats();
+  const b = $('body'); b.replaceChildren();
+  b.appendChild(node('h2', null, 'What this lesson teaches'));
+  b.appendChild(node('p', 'idea', 'The book asks one question: how can adding and subtracting algebraic expressions help represent and simplify real-life situations involving changing quantities? Six short ideas answer it, each with a warm-up, the worked examples from the book, and ten questions.'));
+  C.forEach((c, i) => {
+    const ex = node('div', 'ex');
+    ex.appendChild(node('span', 'tag', 'Idea ' + (i + 1)));
+    ex.appendChild(node('p', null, c.title));
+    ex.appendChild(node('div', 'quiet', c.blurb));
+    const st = conceptStats(i);
+    const go = node('button', 'btn primary', st.done ? 'Continue · ' + st.done + '/' + st.total : 'Start');
+    go.type = 'button'; go.style.marginTop = '8px';
+    go.addEventListener('click', () => showConcept(i));
+    ex.appendChild(go);
+    b.appendChild(ex);
+  });
+}
+function showConcept(i){
+  ci = i; view = 'concept'; renderNav(); renderStats();
+  const c = C[i], b = $('body'); b.replaceChildren();
+  b.appendChild(node('h2', null, c.title));
+  b.appendChild(node('p', 'idea', c.idea));
+  if (c.rules && c.rules.length){
+    b.appendChild(node('h3', null, 'Remember'));
+    const box = node('div', 'rules');
+    c.rules.forEach(r => { const d = node('div', 'rule'); d.appendChild(node('b', null, r.name)); d.appendChild(document.createTextNode(r.text)); box.appendChild(d); });
+    b.appendChild(box);
+  }
+  if (c.examples && c.examples.length){
+    b.appendChild(node('h3', null, 'Worked examples'));
+    c.examples.forEach(e => {
+      const ex = node('div', 'ex');
+      ex.appendChild(node('span', 'tag', e.title));
+      ex.appendChild(node('p', 'mono', e.prompt));
+      const ol = node('ol');
+      e.steps.forEach(s => ol.appendChild(node('li', 'mono', s)));
+      ex.appendChild(ol);
+      b.appendChild(ex);
+    });
+  }
+  const foot = node('div', 'foot');
+  const go = node('button', 'btn primary', 'Start practice →');
+  go.type = 'button';
+  go.addEventListener('click', () => showPractice(i, 0));
+  foot.appendChild(go);
+  const back = node('button', 'btn ghost', '← Lesson map');
+  back.type = 'button'; back.addEventListener('click', showHome);
+  foot.appendChild(back);
+  b.appendChild(foot);
+}
+function showPractice(i, q){
+  ci = i; qi = Math.max(0, Math.min(q, C[i].practice.length - 1)); view = 'practice';
+  answered = false; shown = Date.now(); renderNav(); renderStats();
+  const c = C[i], Q = c.practice[qi], b = $('body'); b.replaceChildren();
+  const meta = node('div', 'meta');
+  meta.appendChild(node('span', 'badge', 'Idea ' + (i + 1)));
+  meta.appendChild(node('span', 'level', Q.ans === 0 ? 'Start' : qi < 4 ? 'Practice' : 'Challenge'));
+  b.appendChild(meta);
+  b.appendChild(node('p', 'prompt mono', Q.prompt));
+  const opts = node('div', 'opts');
+  Q.options.forEach((o, k) => {
+    const btn = node('button', 'opt');
+    btn.type = 'button';
+    btn.appendChild(node('span', 'k', String.fromCharCode(65 + k)));
+    btn.appendChild(node('span', null, o));
+    btn.dataset.k = String(k);
+    btn.addEventListener('click', () => {
+      if (answered) return;
+      opts.querySelectorAll('.opt').forEach(x => x.setAttribute('aria-pressed', 'false'));
+      btn.setAttribute('aria-pressed', 'true');
+      S.sel[i + ':' + qi] = k;
+      $('check').disabled = false;
+    });
+    opts.appendChild(btn);
+  });
+  b.appendChild(opts);
+  const fb = node('div', 'feedback'); fb.id = 'feedback'; fb.hidden = true; fb.setAttribute('role', 'status');
+  b.appendChild(fb);
+  const foot = node('div', 'foot');
+  const check = node('button', 'btn primary', 'Check answer'); check.id = 'check'; check.type = 'button'; check.disabled = true;
+  check.addEventListener('click', () => {
+    if (answered) return;
+    const sel = S.sel[i + ':' + qi];
+    if (sel == null) return;
+    const ok = Number(sel) === Q.ans;
+    const sec = Math.round((Date.now() - shown) / 1000);
+    if (!S.started) S.started = Date.now();
+    S.attempts.push({ c: i, qi: qi, ok: ok, input: Q.options[sel], sec: sec, t: Date.now() });
+    answered = true; save(); renderStats();
+    opts.querySelectorAll('.opt').forEach(x => {
+      x.disabled = true;
+      const k = Number(x.dataset.k);
+      if (k === Q.ans) x.classList.add('right');
+      else if (k === Number(sel)) x.classList.add('wrong');
+    });
+    fb.hidden = false; fb.className = 'feedback' + (ok ? ' good' : '');
+    fb.textContent = (ok ? 'Correct!\n' : 'Not quite. The answer is ' + Q.options[Q.ans] + '.\n') + Q.why;
+    check.disabled = true;
+    const nb = $('next'); if (nb) nb.focus();
+  });
+  foot.appendChild(check);
+  const next = node('button', 'btn', qi === C[i].practice.length - 1 ? 'Finish idea →' : 'Next →'); next.id = 'next'; next.type = 'button';
+  next.addEventListener('click', () => {
+    if (qi < C[i].practice.length - 1) showPractice(i, qi + 1);
+    else { if (i < C.length - 1) showConcept(i + 1); else showReport(); }
+  });
+  foot.appendChild(next);
+  const back = node('button', 'btn ghost', '← Idea ' + (i + 1));
+  back.type = 'button'; back.addEventListener('click', () => showConcept(i));
+  foot.appendChild(back);
+  b.appendChild(foot);
+}
+function showReport(){
+  view = 'report'; renderNav(); renderStats();
+  const b = $('body'); b.replaceChildren();
+  b.appendChild(node('h2', null, 'Session report'));
+  const gs = window.__gateStarted || 0;
+  const list = S.attempts.filter(a => !gs || a.t >= gs);
+  const right = list.filter(a => a.ok).length, wrong = list.length - right;
+  const grid = node('div', 'metrics');
+  [[String(new Set(list.map(a => a.c + ':' + a.qi)).size), 'Questions'], [String(right), 'Right'], [String(wrong), 'Wrong'], [list.length ? Math.round(right * 100 / list.length) + '%' : '—', 'Accuracy']].forEach(p => {
+    const m = node('div', 'metric'); m.appendChild(node('b', null, p[0])); m.appendChild(node('span', null, p[1])); grid.appendChild(m);
+  });
+  b.appendChild(grid);
+  if (gs) b.appendChild(node('p', 'quiet', 'Session started ' + new Date(gs).toLocaleString()));
+  b.appendChild(node('h3', null, 'By idea'));
+  const t = node('table');
+  C.forEach((c, i) => {
+    const st = conceptStats(i);
+    const tr = node('tr');
+    const name = node('td');
+    name.appendChild(node('div', null, c.title));
+    const bar = node('div', 'cbar'); const fill = node('i'); fill.style.width = Math.round(st.done * 100 / st.total) + '%'; bar.appendChild(fill); name.appendChild(bar);
+    const num = node('td', 'n', st.r + ' ✓ / ' + st.w + ' ✗');
+    tr.appendChild(name); tr.appendChild(num); t.appendChild(tr);
+  });
+  b.appendChild(t);
+  if (list.length){
+    b.appendChild(node('h3', null, 'Attempts'));
+    const ul = node('ul', 'att');
+    list.slice().reverse().forEach(a => {
+      const li = node('li');
+      li.appendChild(node('span', 'mk ' + (a.ok ? 'y' : 'n'), a.ok ? '✓' : '✗'));
+      const c = C[a.c]; const q = c ? c.practice[a.qi] : null;
+      li.appendChild(node('span', 'ans', (a.input || '(blank)') + (q ? ' · ' + q.prompt : '')));
+      li.appendChild(node('span', 't', new Date(a.t).toLocaleTimeString(undefined, { hour: '2-digit', minute: '2-digit' })));
+      ul.appendChild(li);
+    });
+    b.appendChild(ul);
+  } else {
+    b.appendChild(node('p', 'empty', 'No answers yet in this session.'));
+  }
+  const foot = node('div', 'foot');
+  const back = node('button', 'btn ghost', '← Lesson map'); back.type = 'button'; back.addEventListener('click', showHome);
+  foot.appendChild(back);
+  b.appendChild(foot);
+}
+showHome();
+</script>
+<script>
+(function(){
+  var SITE='omar', ACCEPT=['omar','عمر'], SHOW='Omar';
+  var K_NAME='progress-name:'+SITE, K_LAST='progress-last:'+SITE, K_START='progress-start:'+SITE;
+  var IDLE=3*60*60*1000;
+  var gate=document.getElementById('namegate'), inp=document.getElementById('ng-name'),
+      go=document.getElementById('ng-go'), errEl=document.getElementById('ng-err');
+  if(!gate)return;
+  function norm(s){return String(s==null?'':s).toLowerCase()
+    .replace(/[\u064B-\u0652\u0670\u0640\u0651]/g,'')
+    .replace(/[\u0623\u0625\u0622]/g,'\u0627').replace(/\u0629/g,'\u0647')
+    .replace(/[^a-z\u0600-\u06FF ]/g,'').replace(/\s+/g,' ').trim();}
+  function ls(k,v){try{ if(v===undefined)return localStorage.getItem(k); localStorage.setItem(k,v); }catch(e){ return null; } }
+  function show(){ gate.hidden=false; document.body.classList.add('ng-lock'); setTimeout(function(){try{inp.focus();}catch(e){}},80); }
+  function hide(){ gate.hidden=true; document.body.classList.remove('ng-lock'); }
+  function touch(){ ls(K_LAST,String(Date.now())); }
+  function pass(name,started,quiet){ window.__gateName=name; window.__gateStarted=started; hide(); if(!quiet){ try{ window.__progressQueue && window.__progressQueue(true); }catch(e){} } }
+  function begin(){
+    var v=inp.value.trim();
+    if(!v){ errEl.textContent='Type your name first. · اكتب اسمك الأول'; return; }
+    if(ACCEPT.indexOf(norm(v))<0){ inp.value=''; errEl.textContent='That is not the name for this page. Type '+SHOW+' to start. · الاسم مش مطابق، اكتب '+SHOW; try{inp.focus();}catch(e){} return; }
+    var now=Date.now(); ls(K_NAME,v); ls(K_LAST,String(now)); ls(K_START,String(now)); errEl.textContent='';
+    pass(v,now,false);
+  }
+  go.addEventListener('click',begin);
+  inp.addEventListener('keydown',function(e){ if(e.key==='Enter'){ e.preventDefault(); begin(); } });
+  document.addEventListener('click',touch,true);
+  document.addEventListener('keydown',touch,true);
+  var name=ls(K_NAME), last=Number(ls(K_LAST))||0, st=Number(ls(K_START))||0;
+  if(name && ACCEPT.indexOf(norm(name))>=0 && st && (Date.now()-last)<IDLE){ pass(name,st,true); }
+  else { try{ localStorage.removeItem(K_START); }catch(e){} show(); }
+})();
+</script>
+<script>
+(function(){
+  var CFG={url:'https://vijewenrtibrupsnowii.supabase.co',key:'sb_publishable_VDjP4XqiCzcidPuR6kqtEg_IxoTJ9ZK',site:'omar-addsub',student:'omar'};
+  var SID_KEY='progress-session:'+CFG.site;
+  var timer=0,tries=0,busy=false,lastSig='',pendingForce=false;
+  function sessionId(started){
+    var keep=null;try{keep=JSON.parse(localStorage.getItem(SID_KEY)||'null');}catch(e){}
+    if(keep&&keep.started===started&&keep.id)return keep.id;
+    var b=new Uint8Array(12);
+    if(window.crypto&&crypto.getRandomValues)crypto.getRandomValues(b);else for(var i=0;i<12;i++)b[i]=Math.floor(Math.random()*256);
+    var id='';for(var j=0;j<b.length;j++)id+=('0'+b[j].toString(16)).slice(-2);
+    try{localStorage.setItem(SID_KEY,JSON.stringify({id:id,started:started}));}catch(e){}
+    return id;
+  }
+  function payload(){
+    var snap=null;try{snap=window.__progressSnapshot?window.__progressSnapshot():null;}catch(e){snap=null;}
+    if(!snap)return null;
+    var started=snap.started?new Date(snap.started).toISOString():null;
+    return {session_id:sessionId(started),site:CFG.site,student:CFG.student,student_name:(window.__gateName||null),started_at:started,
+      last_activity:new Date().toISOString(),concepts:snap.concepts,total_right:snap.totalRight,
+      total_wrong:snap.totalWrong,attempts:snap.attempts};
+  }
+  function retry(){ if(tries>=4)return; var wait=[2000,6000,15000,30000][tries]||30000;tries++; clearTimeout(timer);timer=setTimeout(function(){send(true);},wait); }
+  function done(ok,sig){ busy=false; if(ok){lastSig=sig;tries=0;}else{retry();} if(pendingForce){pendingForce=false;send(true);} }
+  function send(force){
+    if(busy){if(force)pendingForce=true;return;}
+    var body=payload();if(!body)return;
+    try{localStorage.setItem('progress-last:'+CFG.site,String(Date.now()));}catch(e){}
+    var sig=body.total_right+'|'+body.total_wrong+'|'+body.attempts.length;
+    if(!force&&sig===lastSig)return;
+    busy=true;
+    try{
+      fetch(CFG.url+'/rest/v1/progress_sessions',{method:'POST',mode:'cors',keepalive:true,cache:'no-store',
+        headers:{'Content-Type':'application/json',apikey:CFG.key,Authorization:'Bearer '+CFG.key,Prefer:'return=minimal'},
+        body:JSON.stringify(body)}).then(function(r){done(r.ok,sig);},function(){done(false,sig);});
+    }catch(e){done(false,sig);}
+  }
+  window.__progressQueue=function(immediate){ clearTimeout(timer); if(immediate){tries=0;send(true);return;} timer=setTimeout(function(){send(false);},1500); };
+  window.addEventListener('online',function(){try{window.__progressQueue(true);}catch(e){}});
+})();
+</script>
+</body>
+</html>
