@@ -8,7 +8,40 @@
 @media(max-width:700px){.hero .wrap{display:block}.hero{padding:19px 0 20px}.hero mark{display:none}.layout{grid-template-columns:1fr;gap:10px;margin:12px auto}.rail{padding:10px 13px}.rail nav,.rail .eyebrow,.rail details{display:none}.rail label{display:grid;grid-template-columns:auto minmax(0,1fr);align-items:center;gap:8px;font-weight:750;font-size:.86rem}.rail select{display:block;width:100%;min-height:44px;border:1px solid var(--line);border-radius:8px;padding:5px;color:var(--ink);background:white}.options{gap:7px;grid-template-columns:1fr}.options button{padding:8px 10px;font-size:.95rem}.btn{padding:7px 11px}progress{margin-bottom:14px}.board,.reportgrid{grid-template-columns:1fr}.card{padding:15px}.visual{padding:6px}.viewtools{margin-bottom:5px}.viewtools .btn{font-size:.77rem}.viewtools #livelabel{font-size:.75rem}.reportgrid .ring{max-width:150px}.buckets{grid-template-columns:1fr}.bucket{min-height:74px}}
 @media(max-width:360px){.wrap{width:calc(100% - 22px)}.calcgrid{grid-template-columns:1fr}}
 .subjbar{background:#0d2f28;border-bottom:1px solid #1d5a4b}.subjbar .wrap{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:7px 0;font-size:.82rem;font-weight:750}.subjbar a{color:#cfe8df;text-decoration:none;padding:6px 11px;border-radius:9px;min-height:38px;display:inline-flex;align-items:center}.subjbar a[aria-current=true]{background:#1f7a5c;color:#fff}.subjbar nav{display:flex;gap:6px}
-</style></head><body>
+</style>
+<style id="namegate-style">
+#namegate{position:fixed;inset:0;z-index:9999;display:flex;align-items:center;justify-content:center;padding:18px;
+ background:radial-gradient(ellipse at 50% 0%,#14483c 0%,#08211d 70%);overflow:auto}
+#namegate[hidden]{display:none}
+#namegate .ng-card{width:min(100%,420px);background:#fff;border-radius:20px;padding:22px 20px 20px;box-shadow:0 24px 60px #0006}
+#namegate .ng-kicker{margin:0 0 6px;font-size:.72rem;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:#16624f}
+#namegate h2{margin:0 0 6px;font-size:1.32rem;letter-spacing:-.02em;color:#122a33}
+#namegate .ng-sub{margin:0 0 16px;color:#5a7079;font-size:.9rem;line-height:1.45}
+#namegate label{display:block;font-size:.82rem;font-weight:700;color:#122a33;margin-bottom:6px}
+#namegate input{width:100%;font:inherit;font-size:17px;padding:13px 14px;border:2px solid #c9d9d3;border-radius:12px;background:#fbfdfc;min-height:52px;color:#122a33}
+#namegate input:focus{outline:none;border-color:#16624f;background:#fff}
+#namegate button{width:100%;margin-top:12px;font:inherit;font-weight:800;font-size:1rem;border:0;border-radius:12px;
+ background:#16624f;color:#fff;padding:14px;min-height:52px;cursor:pointer}
+#namegate button:disabled{opacity:.6}
+#namegate .ng-err{margin:10px 0 0;min-height:1.3em;color:#a63d2a;font-size:.86rem;line-height:1.4}
+#namegate .ng-foot{margin:12px 0 0;color:#7c8f97;font-size:.74rem;text-align:center}
+body.ng-lock{overflow:hidden}
+</style>
+</head><body>
+
+<div id="namegate" role="dialog" aria-modal="true" aria-labelledby="ng-title">
+  <div class="ng-card">
+    <p class="ng-kicker">Grade 7 · Science · Omar</p>
+    <h2 id="ng-title">Type your name to start</h2>
+    <p class="ng-sub">اكتب اسمك الأول قبل ما تبدأ — لازم تكتبه بنفسك عشان نعرف إنك دخلت.</p>
+    <label for="ng-name">Your name · اسمك</label>
+    <input id="ng-name" type="text" autocomplete="off" autocapitalize="words" spellcheck="false" placeholder="Omar" enterkeyhint="go">
+    <button id="ng-go" type="button">Start · ابدأ</button>
+    <p class="ng-err" id="ng-err" role="alert"></p>
+    <p class="ng-foot">Your answers go to Dr. Mohamed. No account, no password.</p>
+  </div>
+</div>
+
 <div class="subjbar"><div class="wrap"><a href="../">Omar’s practice</a><nav><a href="../maths/">Maths</a><a href="../science/" aria-current="true">Science</a></nav></div></div>
 <header class="hero"><div class="wrap"><div><div class="kicker">Grade 7 · Unit 4 Ecosystem Structure · Lesson 1</div><h1>What Makes an Ecosystem?</h1><p>Omar's practice session · <span class="credit">Created by Dr. Mohamed Hamdy</span></p></div><mark aria-hidden="true"><svg width="92" height="36" viewBox="0 0 92 36" xmlns="http://www.w3.org/2000/svg"><circle cx="16" cy="18" r="9" fill="#f7c948"/><rect x="44" y="8" width="7" height="21" rx="3.5" fill="#6cc79a"/><rect x="37" y="15" width="8" height="5" rx="2.5" fill="#6cc79a"/><rect x="50" y="18" width="7" height="4" rx="2" fill="#6cc79a"/><path d="M64 25q7-4 14 0" stroke="#a8dcc6" stroke-width="3" stroke-linecap="round"/><circle cx="84" cy="14" r="3" fill="#f7c948"/></svg></mark></div></header>
 <main class="wrap layout"><aside class="panel rail"><h2 class="eyebrow">Lesson ideas</h2><label>Idea <select id="select"></select></label><nav id="nav" aria-label="Lesson ideas"></nav><details><summary>Quick guide</summary><p>Read the short idea, look at the picture, then practise. Each idea starts with a one-sentence explanation and a worked example from the book. You can retry any question and keep going.</p></details></aside>
@@ -497,7 +530,7 @@ const el=(tag,cls,txt)=>{const n=document.createElement(tag);if(cls)n.className=
 const KEY='omar-science-v1';
 let answers=[],startedAt=0,view='teach',topic=0,pi=0,sel=null,checked=false,qStart=0,shared=null;
 function load(){try{const o=JSON.parse(localStorage.getItem(KEY)||'null');if(o&&Array.isArray(o.a)){answers=o.a.filter(a=>Array.isArray(a)&&typeof a[0]==='number');startedAt=o.b||0;}}catch{}}
-function save(){try{localStorage.setItem(KEY,JSON.stringify({a:answers,b:startedAt}));}catch{}}
+function save(){try{localStorage.setItem(KEY,JSON.stringify({a:answers,b:startedAt}));}catch{}try{window.__progressQueue&&window.__progressQueue(false);}catch(e){}}
 function fmtDate(t){return new Date(t).toLocaleString('en-GB',{day:'numeric',month:'short',hour:'2-digit',minute:'2-digit'});}
 function norm(s){return String(s).toLowerCase().replace(/[\u2019']/g,"'").replace(/[^a-z0-9. ]+/g,' ').replace(/\s+/g,' ').trim();}
 function stat(){const right=answers.filter(a=>a[2]).length;return {right,wrong:answers.length-right,pct:answers.length?Math.round(100*right/answers.length):0};}
@@ -663,4 +696,113 @@ async function start(){wire();load();
  if(location.hash.startsWith('#report=')){try{shared=await decodeReport(location.hash);view='report';render();return;}catch{render();const err=el('p','feedback','This report link is incomplete or invalid. Ask Omar to share it again.');$('teach').prepend(err);$('teach').hidden=false;return;}}
  render();}
 start();
-</script></body></html>
+</script>
+<script>
+/* Progress reporting: the saved session on this device stays the source of truth.
+   This only tries to copy a snapshot to the teacher's dashboard; it never blocks
+   an exercise and never shows the student an error. */
+window.__progressSnapshot=function(){try{
+ const gs=window.__gateStarted||0;
+ const list=answers.filter(function(a){return !gs||a[4]>=gs;});
+ const per=TOPICS.map(function(t){return {name:t.name,r:0,w:0};});
+ for(const a of list){const q=Q[a[0]];if(!q)continue;const p=per[q.s];if(!p)continue;a[2]?p.r++:p.w++;}
+ const right=list.filter(function(a){return a[2];}).length;
+ return {started:gs||startedAt||null,concepts:per,totalRight:right,totalWrong:list.length-right,
+   attempts:list.slice(-200).map(function(a){const q=Q[a[0]];return [q?q.s:0,a[0],a[2]?1:0,String(a[1]).slice(0,40),a[4],
+     q?String(q.p||'').slice(0,180):'',q?String(q.a).slice(0,60):''];})};
+}catch(e){return null;}};
+(function(){
+  var CFG={url:'https://vijewenrtibrupsnowii.supabase.co',key:'sb_publishable_VDjP4XqiCzcidPuR6kqtEg_IxoTJ9ZK',site:'omar-science',student:'omar'};
+  var SID_KEY='progress-session:'+CFG.site;
+  var timer=0,tries=0,busy=false,lastSig='',pendingForce=false;
+  function sessionId(started){
+    var keep=null;try{keep=JSON.parse(localStorage.getItem(SID_KEY)||'null');}catch(e){}
+    if(keep&&keep.started===started&&keep.id)return keep.id;
+    var b=new Uint8Array(12);
+    if(window.crypto&&crypto.getRandomValues)crypto.getRandomValues(b);else for(var i=0;i<12;i++)b[i]=Math.floor(Math.random()*256);
+    var id='';for(var j=0;j<b.length;j++)id+=('0'+b[j].toString(16)).slice(-2);
+    try{localStorage.setItem(SID_KEY,JSON.stringify({id:id,started:started}));}catch(e){}
+    return id;
+  }
+  function payload(){
+    var snap=null;try{snap=window.__progressSnapshot?window.__progressSnapshot():null;}catch(e){snap=null;}
+    if(!snap)return null;
+    var started=snap.started?new Date(snap.started).toISOString():null;
+    return {session_id:sessionId(started),site:CFG.site,student:CFG.student,student_name:(window.__gateName||null),started_at:started,
+      last_activity:new Date().toISOString(),concepts:snap.concepts,total_right:snap.totalRight,
+      total_wrong:snap.totalWrong,attempts:snap.attempts};
+  }
+  function retry(){
+    if(tries>=4)return;
+    var wait=[2000,6000,15000,30000][tries]||30000;tries++;
+    clearTimeout(timer);timer=setTimeout(function(){send(true);},wait);
+  }
+  function done(ok,sig){
+    busy=false;
+    if(ok){lastSig=sig;tries=0;}else{retry();}
+    if(pendingForce){pendingForce=false;send(true);}
+  }
+  function send(force){
+    if(busy){if(force)pendingForce=true;return;}
+    var body=payload();if(!body)return;
+    try{localStorage.setItem('progress-last:'+CFG.site,String(Date.now()));}catch(e){}
+    var sig=body.total_right+'|'+body.total_wrong+'|'+body.attempts.length;
+    if(!force&&sig===lastSig)return;
+    busy=true;
+    try{
+      fetch(CFG.url+'/rest/v1/progress_sessions',{method:'POST',mode:'cors',keepalive:true,cache:'no-store',
+        headers:{'Content-Type':'application/json',apikey:CFG.key,Authorization:'Bearer '+CFG.key,Prefer:'return=minimal'},
+        body:JSON.stringify(body)}).then(function(r){done(r.ok,sig);},function(){done(false,sig);});
+    }catch(e){done(false,sig);}
+  }
+  window.__progressQueue=function(immediate){
+    clearTimeout(timer);
+    if(immediate){tries=0;send(true);return;}
+    timer=setTimeout(function(){send(false);},1500);
+  };
+  window.addEventListener('online',function(){try{window.__progressQueue(true);}catch(e){}});
+})();
+</script>
+
+<script id="namegate-script">
+(function(){
+  var SITE="omar", ACCEPT=["omar", "عمر"], SHOW="Omar";
+  var K_NAME='progress-name:'+SITE, K_LAST='progress-last:'+SITE, K_START='progress-start:'+SITE;
+  var IDLE=3*60*60*1000;
+  var gate=document.getElementById('namegate'), inp=document.getElementById('ng-name'),
+      go=document.getElementById('ng-go'), errEl=document.getElementById('ng-err');
+  if(!gate)return;
+  function norm(s){return String(s==null?'':s).toLowerCase()
+    .replace(/[\\u064B-\\u0652\\u0670\\u0640\\u0651]/g,'')
+    .replace(/[\\u0623\\u0625\\u0622]/g,'\\u0627').replace(/\\u0629/g,'\\u0647')
+    .replace(/[^a-z\\u0600-\\u06FF ]/g,'').replace(/\\s+/g,' ').trim();}
+  function ls(k,v){try{ if(v===undefined)return localStorage.getItem(k); localStorage.setItem(k,v); }catch(e){ return null; } }
+  function show(){ gate.hidden=false; document.body.classList.add('ng-lock'); setTimeout(function(){try{inp.focus();}catch(e){}},80); }
+  function hide(){ gate.hidden=true; document.body.classList.remove('ng-lock'); }
+  function touch(){ ls(K_LAST,String(Date.now())); }
+  function pass(name,started,quiet){
+    window.__gateName=name; window.__gateStarted=started; hide();
+    if(!quiet){ try{ window.__progressQueue && window.__progressQueue(true); }catch(e){} }
+  }
+  function begin(){
+    var v=inp.value.trim();
+    if(!v){ errEl.textContent='Type your name first. · اكتب اسمك الأول'; return; }
+    if(ACCEPT.indexOf(norm(v))<0){
+      inp.value=''; errEl.textContent='That is not the name for this page. Type '+SHOW+' to start. · الاسم مش مطابق، اكتب '+SHOW;
+      try{inp.focus();}catch(e){} return;
+    }
+    var now=Date.now();
+    ls(K_NAME,v); ls(K_LAST,String(now)); ls(K_START,String(now));
+    errEl.textContent='';
+    pass(v,now,false);
+  }
+  go.addEventListener('click',begin);
+  inp.addEventListener('keydown',function(e){ if(e.key==='Enter'){ e.preventDefault(); begin(); } });
+  document.addEventListener('click',touch,true);
+  document.addEventListener('keydown',touch,true);
+  var name=ls(K_NAME), last=Number(ls(K_LAST))||0, st=Number(ls(K_START))||0;
+  if(name && ACCEPT.indexOf(norm(name))>=0 && st && (Date.now()-last)<IDLE){ pass(name,st,true); }
+  else { try{ localStorage.removeItem(K_START); }catch(e){} show(); }
+})();
+</script>
+</body></html>
