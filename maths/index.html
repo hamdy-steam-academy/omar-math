@@ -8,7 +8,40 @@
 .hero{background:radial-gradient(ellipse at 95% 10%,#244a83 0%,#11264b 60%)}.hero mark{font-size:1.28rem;padding:17px 23px}.rail h2{font-size:.8rem}.rail .caption{margin:0 0 7px;color:var(--sub);font-size:.82rem}.viewtools{display:flex;align-items:center;justify-content:space-between;gap:8px;margin:0 0 13px;flex-wrap:wrap}.viewtools .btn{font-size:.86rem;min-height:44px;padding:6px 10px}.viewtools #livelabel{font-size:.82rem;font-weight:650;color:var(--sub)}.idea{font-size:1.03rem;margin:8px 0 12px}.board{display:grid;grid-template-columns:minmax(0,1fr) minmax(230px,.8fr);align-items:start;gap:14px}.visual{background:linear-gradient(#f8fbff,#eef5ff);border:1px solid var(--line);border-radius:13px;padding:9px;text-align:center}.visual svg{display:block;width:100%;max-width:465px;margin:auto;height:auto}.diagramlabel,.worked h3{font-size:.77rem;margin:0 0 8px;text-transform:uppercase;letter-spacing:.09em;color:var(--blue)}.worked{border:1px solid var(--line);background:#fff;border-radius:13px;padding:12px 14px}.worked ol{padding-left:1.3em;margin:0;line-height:1.45}.worked li{padding:3px 0;font-size:.92rem}.remember{padding:9px 11px;border:1px solid #e7d4ab;background:#fff8e7;color:#664113;border-radius:9px;margin:11px 0;font-size:.91rem}.teachfoot{display:flex;justify-content:space-between;gap:8px;align-items:center;flex-wrap:wrap}.stages{display:flex;gap:5px;flex-wrap:wrap;justify-content:center;align-items:center;margin-top:6px}.stage{border:1px solid #cadcf6;border-radius:7px;background:white;color:#244a82;font-size:.78rem;font-weight:800;padding:4px 8px;min-height:44px}.stage[aria-pressed=true]{background:#19488f;color:white;border-color:#19488f}.sortbox{margin:10px 0}.sortbox summary{padding:8px 0;color:var(--blue)}.sortboard{max-width:465px;margin:auto}.sortboard svg{width:100%;height:auto;display:block}.reportpanel h2{margin-bottom:2px}.reportpanel p{margin:7px 0}.reportpanel{overflow-wrap:anywhere}.rstats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:7px;margin:12px 0}.metric{border:1px solid var(--line);border-radius:10px;padding:9px;background:#f5f9ff}.metric b{display:block;font-size:1.25rem}.metric span{font-size:.78rem;color:var(--sub)}.reportgrid{display:grid;grid-template-columns:minmax(165px,1fr) minmax(0,1.7fr);gap:12px;align-items:start;margin:13px 0}.chart{border:1px solid var(--line);border-radius:11px;padding:10px;background:#fff}.chart h3{margin:0;color:var(--blue);font-size:.9rem}.chart svg{display:block;height:auto;width:100%}.chart .ring{max-width:196px;margin:auto}.legend{display:flex;gap:12px;flex-wrap:wrap;color:var(--sub);font-size:.78rem}.legend i{display:inline-block;width:10px;height:10px;border-radius:3px;margin-right:4px}.correctkey{background:#087c62}.wrongkey{background:#c05c3c}.rrow{margin-top:5px}.rrow strong{font-size:.8rem}.rrow div{display:flex;justify-content:space-between;gap:5px;font-size:.74rem}.rrow svg{width:100%;height:9px}.log{margin:8px 0;padding:0;list-style:none}.log li{border-top:1px solid var(--line);padding:7px 0}.log li:last-child{border-bottom:1px solid var(--line)}.log li p{font-size:.9rem;margin:0}.log li p:last-child{color:var(--sub);font-size:.84rem}.log .yes{color:#00624f}.log .no{color:#942f22}.rfoot{display:flex;flex-wrap:wrap;margin:12px 0;gap:7px}.quiet{font-size:.84rem;color:var(--sub)}#share-status{min-height:24px}.sharetext{width:100%;min-height:88px;padding:7px}.site-tag{font-size:.76rem;color:var(--sub)}
 @media(max-width:700px){.hero mark{display:none}.board,.reportgrid{grid-template-columns:1fr}.worked{padding:9px 11px}.card{padding:15px}.visual{padding:6px}.viewtools{margin-bottom:5px}.viewtools .btn{font-size:.77rem}.viewtools #livelabel{font-size:.75rem}.reportgrid .ring{max-width:150px}}
 .subjbar{background:#0d2f28;border-bottom:1px solid #1d5a4b}.subjbar .wrap{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:7px 0;font-size:.82rem;font-weight:750}.subjbar a{color:#cfe8df;text-decoration:none;padding:6px 11px;border-radius:9px;min-height:38px;display:inline-flex;align-items:center}.subjbar a[aria-current=true]{background:#1f7a5c;color:#fff}.subjbar nav{display:flex;gap:6px}
-</style></head><body>
+</style>
+<style id="namegate-style">
+#namegate{position:fixed;inset:0;z-index:9999;display:flex;align-items:center;justify-content:center;padding:18px;
+ background:radial-gradient(ellipse at 50% 0%,#14483c 0%,#08211d 70%);overflow:auto}
+#namegate[hidden]{display:none}
+#namegate .ng-card{width:min(100%,420px);background:#fff;border-radius:20px;padding:22px 20px 20px;box-shadow:0 24px 60px #0006}
+#namegate .ng-kicker{margin:0 0 6px;font-size:.72rem;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:#16624f}
+#namegate h2{margin:0 0 6px;font-size:1.32rem;letter-spacing:-.02em;color:#122a33}
+#namegate .ng-sub{margin:0 0 16px;color:#5a7079;font-size:.9rem;line-height:1.45}
+#namegate label{display:block;font-size:.82rem;font-weight:700;color:#122a33;margin-bottom:6px}
+#namegate input{width:100%;font:inherit;font-size:17px;padding:13px 14px;border:2px solid #c9d9d3;border-radius:12px;background:#fbfdfc;min-height:52px;color:#122a33}
+#namegate input:focus{outline:none;border-color:#16624f;background:#fff}
+#namegate button{width:100%;margin-top:12px;font:inherit;font-weight:800;font-size:1rem;border:0;border-radius:12px;
+ background:#16624f;color:#fff;padding:14px;min-height:52px;cursor:pointer}
+#namegate button:disabled{opacity:.6}
+#namegate .ng-err{margin:10px 0 0;min-height:1.3em;color:#a63d2a;font-size:.86rem;line-height:1.4}
+#namegate .ng-foot{margin:12px 0 0;color:#7c8f97;font-size:.74rem;text-align:center}
+body.ng-lock{overflow:hidden}
+</style>
+</head><body>
+
+<div id="namegate" role="dialog" aria-modal="true" aria-labelledby="ng-title">
+  <div class="ng-card">
+    <p class="ng-kicker">Grade 7 · Algebra · Omar</p>
+    <h2 id="ng-title">Type your name to start</h2>
+    <p class="ng-sub">اكتب اسمك الأول قبل ما تبدأ — لازم تكتبه بنفسك عشان نعرف إنك دخلت.</p>
+    <label for="ng-name">Your name · اسمك</label>
+    <input id="ng-name" type="text" autocomplete="off" autocapitalize="words" spellcheck="false" placeholder="Omar" enterkeyhint="go">
+    <button id="ng-go" type="button">Start · ابدأ</button>
+    <p class="ng-err" id="ng-err" role="alert"></p>
+    <p class="ng-foot">Your answers go to Dr. Mohamed. No account, no password.</p>
+  </div>
+</div>
+
 <div class="subjbar"><div class="wrap"><a href="../">Omar’s practice</a><nav><a href="../maths/" aria-current="true">Maths</a><a href="../science/">Science</a></nav></div></div>
 <header class="hero"><div class="wrap"><div><div class="kicker">Grade 7 · Unit 3 · Lessons 3.1 &amp; 3.2</div><h1>Algebra Practice</h1><p>Omar's practice session · <span class="credit">Created by Dr. Mohamed Hamdy</span></p></div><mark aria-hidden="true">3x + 5</mark></div></header>
 <main class="wrap layout"><aside class="panel rail"><h2 class="eyebrow">Practice topics</h2><label>Topic <select id="select"></select></label><nav id="nav" aria-label="Practice topics"></nav><details><summary>Quick guide</summary><p>Start with expression parts and work down the list, or jump to any topic. Check each answer to see the working. You can retry and keep going.</p></details></aside>
@@ -138,11 +171,14 @@ const attempts=Array.isArray(saved.attempts)?saved.attempts.filter(validAttempt)
 let at=cleanIndex(saved.at)?saved.at:0,started=asTime(saved.started)?saved.started:null,shown=Date.now(),view='teach',finish=false,stage=0,sorted=false,shared=null,reportBack='teach';
 function save(){try{localStorage.setItem(store,JSON.stringify({at,started,solved:[...solved],attempts}));}catch(e){}}
 window.__progressSnapshot=function(){try{
+ const gs=window.__gateStarted||0;
+ const list=attempts.filter(a=>!gs||a[4]>=gs);
  const per=topics.map(t=>({name:t,r:0,w:0}));
- for(const a of attempts){const q=qs[a[0]];if(!q)continue;const p=per[q.s];if(!p)continue;a[2]?p.r++:p.w++;}
- const right=attempts.filter(a=>a[2]).length;
- return {started:started||null,concepts:per,totalRight:right,totalWrong:attempts.length-right,
-   attempts:attempts.slice(-200).map(a=>[qs[a[0]]?qs[a[0]].s:0,a[0],a[2],String(a[1]).slice(0,40),a[4]])};
+ for(const a of list){const q=qs[a[0]];if(!q)continue;const p=per[q.s];if(!p)continue;a[2]?p.r++:p.w++;}
+ const right=list.filter(a=>a[2]).length;
+ return {started:gs||started||null,concepts:per,totalRight:right,totalWrong:list.length-right,
+   attempts:list.slice(-200).map(a=>{const q=qs[a[0]];return [q?q.s:0,a[0],a[2],String(a[1]).slice(0,40),a[4],
+     q?String((q.p||'')+(q.m?' '+q.m:'')).slice(0,180):'',q?String(q.ans).slice(0,60):''];})};
 }catch(e){return null;}};
 function save(){
  try{localStorage.setItem(store,JSON.stringify({at,started,solved:[...solved],attempts}));}catch(e){}
@@ -231,7 +267,7 @@ start();
     var snap=null;try{snap=window.__progressSnapshot?window.__progressSnapshot():null;}catch(e){snap=null;}
     if(!snap)return null;
     var started=snap.started?new Date(snap.started).toISOString():null;
-    return {session_id:sessionId(started),site:CFG.site,student:CFG.student,started_at:started,
+    return {session_id:sessionId(started),site:CFG.site,student:CFG.student,student_name:(window.__gateName||null),started_at:started,
       last_activity:new Date().toISOString(),concepts:snap.concepts,total_right:snap.totalRight,
       total_wrong:snap.totalWrong,attempts:snap.attempts};
   }
@@ -248,6 +284,7 @@ start();
   function send(force){
     if(busy){if(force)pendingForce=true;return;}
     var body=payload();if(!body)return;
+    try{localStorage.setItem('progress-last:'+CFG.site,String(Date.now()));}catch(e){}
     var sig=body.total_right+'|'+body.total_wrong+'|'+body.attempts.length;
     if(!force&&sig===lastSig)return;
     busy=true;
@@ -263,6 +300,48 @@ start();
     timer=setTimeout(function(){send(false);},1500);
   };
   window.addEventListener('online',function(){try{window.__progressQueue(true);}catch(e){}});
+})();
+</script>
+
+<script id="namegate-script">
+(function(){
+  var SITE="omar", ACCEPT=["omar", "عمر"], SHOW="Omar";
+  var K_NAME='progress-name:'+SITE, K_LAST='progress-last:'+SITE, K_START='progress-start:'+SITE;
+  var IDLE=3*60*60*1000;
+  var gate=document.getElementById('namegate'), inp=document.getElementById('ng-name'),
+      go=document.getElementById('ng-go'), errEl=document.getElementById('ng-err');
+  if(!gate)return;
+  function norm(s){return String(s==null?'':s).toLowerCase()
+    .replace(/[\u064B-\u0652\u0670\u0640\u0651]/g,'')
+    .replace(/[\u0623\u0625\u0622]/g,'\u0627').replace(/\u0629/g,'\u0647')
+    .replace(/[^a-z\u0600-\u06FF ]/g,'').replace(/\s+/g,' ').trim();}
+  function ls(k,v){try{ if(v===undefined)return localStorage.getItem(k); localStorage.setItem(k,v); }catch(e){ return null; } }
+  function show(){ gate.hidden=false; document.body.classList.add('ng-lock'); setTimeout(function(){try{inp.focus();}catch(e){}},80); }
+  function hide(){ gate.hidden=true; document.body.classList.remove('ng-lock'); }
+  function touch(){ ls(K_LAST,String(Date.now())); }
+  function pass(name,started,quiet){
+    window.__gateName=name; window.__gateStarted=started; hide();
+    if(!quiet){ try{ window.__progressQueue && window.__progressQueue(true); }catch(e){} }
+  }
+  function begin(){
+    var v=inp.value.trim();
+    if(!v){ errEl.textContent='Type your name first. · اكتب اسمك الأول'; return; }
+    if(ACCEPT.indexOf(norm(v))<0){
+      inp.value=''; errEl.textContent='That is not the name for this page. Type '+SHOW+' to start. · الاسم مش مطابق، اكتب '+SHOW;
+      try{inp.focus();}catch(e){} return;
+    }
+    var now=Date.now();
+    ls(K_NAME,v); ls(K_LAST,String(now)); ls(K_START,String(now));
+    errEl.textContent='';
+    pass(v,now,false);
+  }
+  go.addEventListener('click',begin);
+  inp.addEventListener('keydown',function(e){ if(e.key==='Enter'){ e.preventDefault(); begin(); } });
+  document.addEventListener('click',touch,true);
+  document.addEventListener('keydown',touch,true);
+  var name=ls(K_NAME), last=Number(ls(K_LAST))||0, st=Number(ls(K_START))||0;
+  if(name && ACCEPT.indexOf(norm(name))>=0 && st && (Date.now()-last)<IDLE){ pass(name,st,true); }
+  else { try{ localStorage.removeItem(K_START); }catch(e){} show(); }
 })();
 </script>
 </body></html>
