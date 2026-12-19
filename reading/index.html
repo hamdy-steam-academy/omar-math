@@ -1,0 +1,559 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Omar's English Reading · from The Legend of the Wandering King</title>
+<style>
+:root{color-scheme:light;--ink:#122a33;--sub:#546b74;--line:#d7e6e0;--paper:#f1f8f5;--green:#16624f;--deep:#0d2f28;--amber:#a9702a;--red:#a63d2a}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.55 system-ui,-apple-system,"Segoe UI",sans-serif;-webkit-text-size-adjust:100%}
+button{font:inherit;cursor:pointer}
+.hero{background:radial-gradient(ellipse at 94% 6%,#1d5a4b 0%,var(--deep) 62%);color:#fff;padding:26px 0 30px}
+.wrap{width:min(100% - 32px,1060px);margin:auto}
+.kicker{font-size:.72rem;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:#a9d6c6}
+.hero h1{margin:6px 0 8px;font-size:1.85rem;line-height:1.15;letter-spacing:-.02em}
+.hero p{margin:0;color:#d3e8e1;font-size:.94rem;max-width:52ch}
+.credit{margin-top:10px!important;color:#9fc4b8!important;font-size:.78rem!important;letter-spacing:.02em}
+.layout{display:grid;grid-template-columns:250px minmax(0,1fr);gap:16px;padding:16px 0 40px;align-items:start}
+.panel{background:#fff;border:1px solid var(--line);border-radius:18px}
+.rail{padding:14px}
+.eyebrow{margin:0 0 8px;font-size:.7rem;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:var(--sub)}
+.nav{display:flex;flex-direction:column;gap:6px}
+.nav button{text-align:left;border:1px solid transparent;background:#f6fbf9;border-radius:11px;padding:9px 10px;font-size:.86rem;color:var(--ink);display:flex;gap:8px;align-items:baseline}
+.nav button b{color:var(--green);font-size:.78rem;min-width:1.4em}
+.nav button[aria-current="true"]{background:#e7f4ee;border-color:#bfe0d2;font-weight:700}
+.nav button .n{margin-left:auto;font-size:.72rem;color:var(--sub);font-weight:600}
+.card{padding:18px}
+.top{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;margin-bottom:10px}
+.counter{font-size:.8rem;color:var(--sub);font-weight:650}
+.stats{font-size:.8rem;color:var(--sub)}
+progress{width:100%;height:8px;border-radius:6px;border:0;background:#e3efe9;overflow:hidden}
+progress::-webkit-problem-value{background:var(--green)}
+progress::-webkit-progress-bar{background:#e3efe9;border-radius:6px}
+progress::-webkit-progress-value{background:var(--green);border-radius:6px}
+progress::-moz-progress-bar{background:var(--green);border-radius:6px}
+h2{font-size:1.32rem;letter-spacing:-.02em;margin:6px 0 6px;line-height:1.2}
+h3{font-size:.76rem;text-transform:uppercase;letter-spacing:.09em;color:var(--sub);margin:18px 0 7px}
+.idea{margin:0 0 4px;color:#2c4750}
+.rules{display:grid;gap:8px;margin:6px 0 0}
+.rule{border:1px solid var(--line);border-left:4px solid var(--green);border-radius:10px;padding:9px 11px;background:#f8fcfa;font-size:.9rem}
+.rule b{display:block;font-size:.74rem;text-transform:uppercase;letter-spacing:.07em;color:var(--green);margin-bottom:2px}
+.ex{border:1px solid var(--line);border-radius:12px;padding:11px 12px;margin:8px 0;background:#fff}
+.ex .tag{display:inline-block;font-size:.68rem;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:#8a5a17;background:#fdf3e2;border:1px solid #f0dcb8;border-radius:999px;padding:2px 8px;margin-bottom:6px}
+.ex p{margin:0 0 6px;font-weight:650}
+.ex ol{margin:0;padding-left:1.2em;font-size:.9rem;color:#2c4750}
+.ex ol li{margin:3px 0}
+.mono{font-family:ui-monospace,SFMono-Regular,Menlo,monospace}
+.btn{border:1px solid #c7dcd3;background:#fff;color:var(--ink);border-radius:11px;padding:11px 14px;font-weight:700;min-height:46px}
+.btn.primary{background:var(--green);border-color:var(--green);color:#fff}
+.btn.ghost{background:#f4faf7}
+.btn:disabled{opacity:.55;cursor:default}
+.row{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+.spacer{flex:1 1 auto}
+.meta{display:flex;gap:8px;align-items:center;margin-bottom:4px}
+.badge{font-size:.68rem;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:var(--green);background:#e9f6f0;border:1px solid #c8e3d7;border-radius:999px;padding:3px 9px}
+.level{font-size:.68rem;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:#8a5a17;background:#fdf3e2;border:1px solid #f0dcb8;border-radius:999px;padding:3px 9px}
+.prompt{font-size:1.12rem;font-weight:650;line-height:1.35;margin:4px 0 12px}
+.opts{display:grid;gap:8px}
+.opt{display:flex;gap:10px;align-items:center;text-align:left;border:1.5px solid #cbdcd5;background:#fff;border-radius:12px;padding:12px 13px;font-size:1rem;min-height:50px}
+.opt .k{width:1.5em;height:1.5em;border-radius:50%;background:#eef6f2;color:var(--green);font-weight:800;font-size:.8rem;display:grid;place-items:center;flex:0 0 auto}
+.opt[aria-pressed="true"]{border-color:var(--green);background:#f0f9f5}
+.opt.right{border-color:#1d8f70;background:#eaf8f2}
+.opt.right .k{background:#1d8f70;color:#fff}
+.opt.wrong{border-color:#c4694f;background:#fdf1ee}
+.opt.wrong .k{background:#c4694f;color:#fff}
+.opt:disabled{cursor:default}
+.feedback{border-radius:12px;padding:11px 13px;margin-top:12px;font-size:.94rem;white-space:pre-line;background:#fdf1ee;border:1px solid #f0d3c9;color:#7c2f1c}
+.feedback.good{background:#eaf8f2;border-color:#bfe3d4;color:#14543f}
+.foot{display:flex;gap:8px;flex-wrap:wrap;margin-top:14px}
+.metrics{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;margin:12px 0}
+.metric{border:1px solid var(--line);border-radius:12px;padding:9px 8px;background:#f7fbf9;text-align:center}
+.metric b{display:block;font-size:1.15rem;line-height:1.15}
+.metric span{font-size:.66rem;color:var(--sub);text-transform:uppercase;letter-spacing:.06em}
+table{width:100%;border-collapse:collapse;font-size:.9rem}
+td{padding:6px 0;border-top:1px solid #eef4f1;vertical-align:top}
+td.n{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums;width:80px}
+.cbar{height:7px;border-radius:4px;background:#eef4f1;overflow:hidden;margin-top:4px}
+.cbar i{display:block;height:100%;background:#1d8f70}
+.att{list-style:none;margin:6px 0 0;padding:0;font-size:.86rem}
+.att li{border-top:1px solid #eef4f1;padding:6px 0;display:flex;gap:8px;align-items:baseline}
+.att .mk{font-weight:800;width:1.1em;flex:0 0 auto}
+.att .mk.y{color:var(--green)}
+.att .mk.n{color:var(--red)}
+.att .ans{flex:1 1 auto;overflow-wrap:anywhere}
+.att .t{color:var(--sub);font-size:.74rem;white-space:nowrap}
+.quiet{color:var(--sub);font-size:.86rem}
+.empty{color:var(--sub);text-align:center;padding:26px 12px;font-size:.92rem}
+footer{color:var(--sub);font-size:.78rem;padding:0 0 26px;text-align:center}
+@media(max-width:820px){.layout{grid-template-columns:1fr}.rail{order:2}.metrics{grid-template-columns:repeat(2,minmax(0,1fr))}.hero h1{font-size:1.5rem}}
+</style>
+</head>
+<body>
+<div id="namegate" role="dialog" aria-modal="true" aria-labelledby="ng-title">
+  <div class="ng-card">
+    <p class="ng-kicker">Grade 7 · Algebra · Lesson 3.3 · Omar</p>
+    <h2 id="ng-title">Type your name to start</h2>
+    <p class="ng-sub">اكتب اسمك الأول قبل ما تبدأ — لازم تكتبه بنفسك عشان نعرف إنك دخلت.</p>
+    <label for="ng-name">Your name · اسمك</label>
+    <input id="ng-name" type="text" autocomplete="off" autocapitalize="words" spellcheck="false" placeholder="Omar" enterkeyhint="go">
+    <button id="ng-go" type="button">Start · ابدأ</button>
+    <p class="ng-err" id="ng-err" role="alert"></p>
+    <p class="ng-foot">Your answers go to Dr. Mohamed. No account, no password.</p>
+  </div>
+</div>
+<style id="namegate-style">
+#namegate{position:fixed;inset:0;z-index:9999;display:flex;align-items:center;justify-content:center;padding:18px;
+ background:radial-gradient(ellipse at 50% 0%,#14483c 0%,#08211d 70%);overflow:auto}
+#namegate[hidden]{display:none}
+#namegate .ng-card{width:min(100%,420px);background:#fff;border-radius:20px;padding:22px 20px 20px;box-shadow:0 24px 60px #0006}
+#namegate .ng-kicker{margin:0 0 6px;font-size:.72rem;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:#16624f}
+#namegate h2{margin:0 0 6px;font-size:1.32rem;letter-spacing:-.02em;color:#122a33}
+#namegate .ng-sub{margin:0 0 16px;color:#5a7079;font-size:.9rem;line-height:1.45}
+#namegate label{display:block;font-size:.82rem;font-weight:700;color:#122a33;margin-bottom:6px}
+#namegate input{width:100%;font:inherit;font-size:17px;padding:13px 14px;border:2px solid #c9d9d3;border-radius:12px;background:#fbfdfc;min-height:52px;color:#122a33}
+#namegate input:focus{outline:none;border-color:#16624f;background:#fff}
+#namegate button{width:100%;margin-top:12px;font:inherit;font-weight:800;font-size:1rem;border:0;border-radius:12px;
+ background:#16624f;color:#fff;padding:14px;min-height:52px;cursor:pointer}
+#namegate button:disabled{opacity:.6}
+#namegate .ng-err{margin:10px 0 0;min-height:1.3em;color:#a63d2a;font-size:.86rem;line-height:1.4}
+#namegate .ng-foot{margin:12px 0 0;color:#7c8f97;font-size:.74rem;text-align:center}
+body.ng-lock{overflow:hidden}
+</style>
+<header class="hero"><div class="wrap">
+  <div class="kicker">Grade 7 · English · Reading</div>
+  <h1>English Reading · from <i>The Legend of the Wandering King</i></h1>
+  <p>Laura Gallego García, translated by Dan Bellm. Read the story in six sections, learn the key vocabulary, then answer 60 questions that check every answer and explain it.</p>
+  <p class="credit">Created by Dr. Mohamed Hamdy</p>
+</div></header>
+<main class="wrap layout">
+  <aside class="panel rail">
+    <p class="eyebrow">Reading map</p>
+    <nav class="nav" id="nav" aria-label="Lesson map"></nav>
+    <div style="margin-top:14px">
+      <p class="eyebrow" style="margin-bottom:6px">Question progress</p>
+      <progress id="railbar" value="0" max="1" aria-label="Questions answered"></progress>
+      <p class="quiet" id="railnote" style="margin:6px 0 0">No answers yet</p>
+    </div>
+  </aside>
+  <section class="panel card" aria-label="Lesson">
+    <div class="top"><span class="counter" id="counter"></span><span class="stats" id="stats"></span></div>
+    <progress id="progress" value="0" max="1" aria-label="Practice questions answered"></progress>
+    <div id="body"></div>
+  </section>
+</main>
+<footer>Progress is saved on this device and your practice numbers reach Dr. Mohamed's progress board. No sign-in and no account.</footer>
+<script>const D = {"story": [{"title": "1 · The prince of Kinda", "paras": ["Everyone said that Walid ibn Hujr, prince of Kinda, had been touched at the moment of his birth. Handsome of body and fair of soul, generous as a rush of water, he never held back his gifts when it came to pleasing his beloved people, whom he treated with magnanimity (كرم) and justice. At seventeen he was a perfect courtier: gracious, elegant, fluent in several tongues, and blessed with remarkable tact and diplomacy.", "He was also a horseman and a swordsman. He could cross the desert on horseback like a ray of light, and in battle people said he was like a lion, magnificent and untameable. His gifts gave him an insatiable (لا يشبع) desire for knowledge. He learned to read and write in an era when that was still uncommon, and he collected an impressive library in the palace.", "All this stirred great pride in his father, the old King Hujr. But with all these gifts, Walid aspired to one thing more than any other: he wanted to be a great poet."]}, {"title": "2 · The request", "paras": ["One day the prince appeared before the king, bowed respectfully, and asked permission to leave the kingdom for several weeks.", "“Why, my son?” said the king. His father had lost his sight some time before, but he could not help catching the excited tone in his son's voice.", "“I want to attend the annual competition in Ukaz.”", "King Hujr raised an eyebrow and was silent for a moment. When he answered, his tone was sharp. “Not only to attend but to take part, you mean?”", "“Father, you know I am a good poet. The greatest poets in the world gather every year in Ukaz, and the winner has his qasida embroidered in gold letters on silk and hung from the walls of the temple of the Kaaba.”", "“I know very well that you covet that honour,” the king interrupted. “It is good that you seek to exalt the name of your people. But the most renowned poets in the world gather in Ukaz. You might end up in disgrace, my son, and you are not some anonymous young man: you are the heir to the throne of Kinda.”"]}, {"title": "3 · The king's condition", "paras": ["“I will grant you permission to take part in that contest when you have proven yourself the greatest poet in this kingdom, and not until then.”", "Outside, the wind stirred the leaves of the palm trees, and the king turned his head to listen. Walid knew his father loved that sound, so he waited before asking: “And how will I prove that, Father?”", "“Organize your own competition. Bring judges from other lands, impartial (محايد) judges, and offer a generous and tempting prize. When you hear the winner's name from the judges' lips and it is yours, son, you will have my permission to go to Ukaz.”", "The prince said nothing, but he had turned pale. He had no doubt that he could win such a contest, but organizing it meant delaying his journey to Ukaz for another year. Still, he owed it to his father to obey, and he knew him well enough to realize that nothing would change his mind. Muttering a few words of formality, he bowed again and left the room."]}, {"title": "4 · The competition", "paras": ["Soon it became known throughout the land that Prince Walid was calling all poets to a great competition of qasidas, for which the prize would be a bag of gold. The news spread quickly, even beyond the borders of Kinda. Walid organized the competition alongside his other affairs of state, and he announced that none other than the famous poet al-Nabiga al-Dubyani would preside over the panel of judges. His verses reigned supreme in all of Arabia.", "On the day of the competition the sun rose brightly over Kinda. Dhat Kahal, the kingdom's proud capital, was bustling. Outside the city walls a multitude was camped: Bedouins, visitors from other villages, even caravans whose guides had changed their routes to be present. Along with merchants, foreigners, ruffians and curious folk, rawis (رواة) of every rank could be seen here and there: reciters of poetry who aspired to compose verses of their own one day, but who contented themselves for now with declaiming the qasidas of their masters, whom they represented before the jury."]}, {"title": "5 · The judges and the boy", "paras": ["A platform had been built in the plaza where market days were usually held, covered with canvas against the relentless Arabian sun. In the crowd a woman said, “The prince is going to win, and everyone knows it. He is the best.” A boy who overheard muttered, “But what if he doesn't win?” “But he will win,” the woman insisted.", "There were five judges: one from Syria, one from Persia, a third from Palmyra, the next from the palaces of Egypt, and the fifth an Arab, al-Nabiga al-Dubyani, the greatest poet of his time, who served as court poet of al-Hira and who had once triumphed in the competition of Ukaz with a muallaqa, a qasida honoured by being embroidered in gold letters on silk and hung from the veils of the temple of the Kaaba.", "The royal family entered: King Hujr, his oldest son Walid, and the grand vizier, followed by the king's two wives and their servants. The king spoke a few words; his speech was not long or eloquent, for King Hujr had never been a poet, nor was he eloquent as his son was. Kinda was a small kingdom: one city, three or four villages, six or seven nomadic tribes and a stretch of desert. It was Prince Walid who had been forming, little by little, an elegant and cultured life at court."]}, {"title": "6 · The rawi and the poem", "paras": ["The contest began. Each contestant's qasida was recited by a rawi, and the first rawi, perhaps because he was very young, went astray several times and stumbled in frustration. The contestants kept coming forward, one by one, and the crowd applauded each qasida as if it were unique in its beauty.", "Then the secretary announced: “Amin ibn Hammad!” At once a very young rawi, perhaps eleven years old, leapt to the stage and saluted the judges with a self-assured bow. He was slender, dark-skinned and sprightly, and some could not stifle a laugh when they saw him: he was wearing a threadbare and faded djellaba. But he displayed a dazzling smile. “Are you ready, son?” al-Nabiga asked him in a friendly voice.", "Amin recited without losing his enchanting smile. The first part of a qasida, the nasib, usually tells of the poet's own experience of the desert; the words of the poem left the young boy's lips and floated above the plaza, and the desert seemed to form in the minds of the listeners. At last he turned to the madih, the part that praises an important person. It is simple, and it is difficult, because poets have said everything before. Amin's madih was not a boast; it was a warm and tender homage to King Hujr, simple and sincere, and it became moving in a new way, as if it were much more than beautiful words.", "When the last verse left his lips, a hush fell over the plaza, and then everyone turned to al-Nabiga, who nodded toward the royal dais. King Hujr smiled, but the prince seemed pale and troubled. The boy leapt from the stage and disappeared into the crowd.", "The contest went on, but every qasida sounded cold and lifeless after Amin's. At last Hakim, the rawi of Prince Walid, ascended the stage with a complacent (راضٍ عن نفسه) smile. He and the prince exchanged a knowing look, and the rawi nodded almost imperceptibly. Walid's qasida was very beautiful, a work of uncommon perfection and loveliness, and the crowd answered it with heartfelt cheers.", "Prince Walid's poem concluded the competition. The judges retired to deliberate. Murmurs were heard: “What did I tell you? The prince is going to win!” “If everyone knew it already, why organize a contest at all?” “But there was another qasida that was truly beautiful…” Walid smiled as he spoke quietly with the vizier. The debate seemed to take forever. Finally al-Nabiga al-Dubyani rose, bowed respectfully toward King Hujr, and spoke three words to the king, privately, in a low voice.", "The king's face remained impassive as he rose and announced in a voice that echoed throughout the plaza: “Amir ibn Hammad!”"]}], "vocab": [{"word": "courtier", "say": "KOR-tee-yehr", "pos": "noun", "meaning": "a member of the court, often an adviser to the king or queen", "ar": "من رجال البلاط"}, {"word": "magnanimity", "say": "mag-nuh-NIM-ih-tee", "pos": "noun", "meaning": "the quality of being generous and kind", "ar": "كرم وشهامة"}, {"word": "emissaries", "say": "EM-ih-seh-reez", "pos": "noun", "meaning": "diplomatic representatives", "ar": "مبعوثون"}, {"word": "insatiable", "say": "in-SAY-shuh-buhl", "pos": "adjective", "meaning": "impossible to satisfy", "ar": "لا يشبع"}, {"word": "qasida", "say": "kuh-SEE-duh", "pos": "noun", "meaning": "a traditional, elaborately structured Arabic poem, usually used to express praise", "ar": "قصيدة"}, {"word": "impartial", "say": "im-PAHR-shuhl", "pos": "adjective", "meaning": "fair; not favouring one side over another", "ar": "محايد"}, {"word": "dais", "say": "DAY-ihs", "pos": "noun", "meaning": "a low platform at the front of a room where important people sit or give speeches", "ar": "منصة"}, {"word": "declaiming", "say": "dih-KLAY-ming", "pos": "verb", "meaning": "speaking or reciting to an audience", "ar": "إلقاء بصوت عالٍ"}, {"word": "detachment", "say": "dih-TACH-muhnt", "pos": "noun", "meaning": "a group of soldiers on a special mission", "ar": "فصيل من الجنود"}, {"word": "vizier", "say": "veh-ZEER", "pos": "noun", "meaning": "a high official", "ar": "وزير"}, {"word": "muallaqa", "say": "moo-AL-luh-kuh", "pos": "noun", "meaning": "a qasida honoured by being embroidered in gold letters on silk and hung from the veils of the temple of the Kaaba", "ar": "المعلقة"}, {"word": "eloquent", "say": "EL-uh-kwuhnt", "pos": "adjective", "meaning": "able to speak clearly and in a way that moves people's feelings", "ar": "بليغ"}, {"word": "complacent", "say": "kuhm-PLAY-suhnt", "pos": "adjective", "meaning": "pleased with oneself or one's achievements, often without seeing the danger", "ar": "راضٍ عن نفسه"}, {"word": "desolation", "say": "dehs-uh-LAY-shuhn", "pos": "noun", "meaning": "deep sadness", "ar": "حزن عميق"}, {"word": "astray", "say": "uh-STRAY", "pos": "adverb", "meaning": "away from the right path or the right answer", "ar": "ضل الطريق"}, {"word": "rawi", "say": "RAH-wee", "pos": "noun", "meaning": "a reciter of poetry who represents a poet before the judges", "ar": "راوي"}], "concepts": [{"id": "prince", "title": "The prince and his gifts", "blurb": "Comprehension · the opening of the story", "idea": "The opening builds a picture of a gifted prince who has everything except the one thing he wants most.", "rules": [{"name": "Read again", "text": "Sections 1 and 2: the prince's qualities, his library, and the one ambition that matters to him."}], "warmup": [{"type": "mc", "prompt": "Who is Walid ibn Hujr?", "options": ["The prince of Kinda", "The king of Ukaz", "A famous poet of al-Hira", "A rawi from Egypt"], "ans": 0, "why": "The story opens with Walid ibn Hujr, prince of Kinda, son of King Hujr."}, {"type": "mc", "prompt": "How old was Walid when he was described as a perfect courtier?", "options": ["Eleven", "Seventeen", "Twenty-one", "Thirty"], "ans": 1, "why": "“At the age of seventeen, he was a perfect courtier.”"}, {"type": "mc", "prompt": "What did Walid want more than anything else?", "options": ["To be a great poet", "To be king", "To be a soldier", "To travel to Egypt"], "ans": 0, "why": "“He wanted to be a great poet.” It is the one ambition the opening returns to."}], "practice": [{"type": "mc", "prompt": "Which phrase describes the prince's generosity?", "options": ["“generous as a rush of water”", "“like a lion, magnificent”", "“like a ray of light”", "“thin and long-faced”"], "ans": 0, "why": "The water image carries the idea of a gift that never stops flowing."}, {"type": "mc", "prompt": "What does the story say about the prince's reading and writing?", "options": ["He learned in an era when it was uncommon", "He never learned to read", "He learned only from poets", "He learned in Egypt"], "ans": 0, "why": "“He learned to read and write in an era when that was still uncommon.”"}, {"type": "mc", "prompt": "What did Walid collect in the palace?", "options": ["An impressive library", "A detachment of guards", "A caravan of merchants", "A panel of judges"], "ans": 0, "why": "His insatiable desire for knowledge led him to collect an impressive palace library."}, {"type": "mc", "prompt": "What does “insatiable desire for knowledge” mean?", "options": ["A desire that can never be fully satisfied", "A short interest in books", "A fear of learning", "A desire to travel"], "ans": 0, "why": "Insatiable means impossible to satisfy: he always wanted to learn more."}, {"type": "mc", "prompt": "How is Walid described in battle?", "options": ["Like a lion, magnificent and untameable", "Like a cautious adviser", "Like a patient teacher", "Like a quiet scholar"], "ans": 0, "why": "The story says anyone who saw him fight said he was like a lion."}, {"type": "mc", "prompt": "What had happened to King Hujr?", "options": ["He had lost his sight", "He had lost his kingdom", "He had gone to Ukaz", "He had become a poet"], "ans": 0, "why": "“His father had lost his sight some time ago.”"}, {"type": "mc", "prompt": "What did Walid ask his father for?", "options": ["Permission to leave the kingdom for several weeks", "A bag of gold", "A new library", "A place on the judges' panel"], "ans": 0, "why": "He asked permission to take leave of the kingdom for several weeks."}, {"type": "mc", "prompt": "Where did Walid want to go?", "options": ["To the annual competition in Ukaz", "To the court of al-Hira", "To Dhat Kahal", "To Palmyra"], "ans": 0, "why": "“I want to attend the annual competition in Ukaz.”"}, {"type": "mc", "prompt": "What was the honour given to the winner at Ukaz?", "options": ["His qasida was embroidered in gold letters on silk and hung from the walls of the temple of the Kaaba", "He became king of Kinda", "He received a detachment of guards", "He chose the next judges"], "ans": 0, "why": "Walid explains this honour when he asks to go."}, {"type": "mc", "prompt": "What is a courtier?", "options": ["A member of the court, often an adviser to the king", "A reciter of poetry", "A desert guide", "A merchant from the East"], "ans": 0, "why": "The footnote gives exactly this meaning."}]}, {"id": "condition", "title": "The king's condition", "blurb": "Comprehension · the deal between father and son", "idea": "The king does not forbid the dream; he sets a test. The test costs Walid a year.", "rules": [{"name": "Read again", "text": "Sections 2 and 3: the king's fear of disgrace, the condition, and Walid's reaction."}], "warmup": [{"type": "mc", "prompt": "Why did the king's tone become sharp?", "options": ["Walid wanted to take part, not only to attend", "Walid had lied to him", "Walid wanted to be king", "Walid refused to read"], "ans": 0, "why": "“Not only to attend but to take part, you mean?”"}, {"type": "mc", "prompt": "What was the king's condition?", "options": ["Prove yourself the greatest poet in this kingdom first", "Win a sword fight first", "Bring back a muallaqa", "Marry before you go"], "ans": 0, "why": "The permission comes only after Walid proves himself the greatest poet in the kingdom."}, {"type": "mc", "prompt": "How was Walid to prove himself?", "options": ["Organize his own competition with impartial judges and a generous prize", "Ask al-Nabiga to judge him", "Write a poem for his father", "Travel to Ukaz secretly"], "ans": 0, "why": "That is the king's instruction in section 3."}], "practice": [{"type": "mc", "prompt": "What did the king fear for his son at Ukaz?", "options": ["Disgrace, because Walid is the heir to the throne", "That he would spend too much gold", "That he would stay away too long", "That he would lose his library"], "ans": 0, "why": "“You might end up in disgrace, my son, and you are not some anonymous young man.”"}, {"type": "mc", "prompt": "What was the prize Walid offered?", "options": ["A bag of gold", "A silk robe", "A place in the palace", "A horse"], "ans": 0, "why": "He called poets to a competition “for which the prize would be a bag of gold”."}, {"type": "mc", "prompt": "How did Walid react to the condition?", "options": ["He turned pale but obeyed", "He refused and left the kingdom", "He laughed at his father", "He asked his mother to help"], "ans": 0, "why": "“He had turned pale… Still, he owed it to his father to obey.”"}, {"type": "mc", "prompt": "What did the condition cost Walid?", "options": ["Another year before he could go to Ukaz", "His library", "His place as heir", "The judges' respect"], "ans": 0, "why": "Organizing the contest meant delaying his journey by another year."}, {"type": "mc", "prompt": "What does “impartial judges” mean?", "options": ["Judges who are fair and favour no one", "Judges from Kinda only", "Judges who are poets", "Judges who are paid"], "ans": 0, "why": "Impartial means not favouring one side over another."}, {"type": "mc", "prompt": "Why did Walid wait before asking his next question?", "options": ["He knew his father loved the sound of the wind in the palms", "He was afraid of the guards", "He was waiting for the vizier", "He had forgotten the words"], "ans": 0, "why": "The story says he knew his father loved that sound, so he waited cautiously."}, {"type": "mc", "prompt": "What did the king mean by “when you hear the winner's name from the judges' lips and it is yours”?", "options": ["Walid must win his own competition", "Walid must be a judge", "Walid must write for someone else", "Walid must announce the winner"], "ans": 0, "why": "The permission depends on the judges naming Walid as the winner."}, {"type": "mc", "prompt": "What is a qasida?", "options": ["A traditional, elaborately structured Arabic poem", "A kind of desert tent", "A gold coin", "A group of judges"], "ans": 0, "why": "The footnote defines it as a traditional, elaborately structured Arabic poem, usually used to express praise."}, {"type": "mc", "prompt": "Who would preside over the judges at Walid's competition?", "options": ["al-Nabiga al-Dubyani", "King Hujr", "Hakim", "Amin ibn Hammad"], "ans": 0, "why": "Walid announced that the famous poet al-Nabiga al-Dubyani would preside."}, {"type": "mc", "prompt": "How did Walid leave the room?", "options": ["With a few words of formality and another bow", "In anger, without a word", "Promising to return with gold", "Asking the vizier for advice"], "ans": 0, "why": "“Muttering a few words of formality, Walid ibn Hujr bowed again before the king… and left the room.”"}]}, {"id": "vocab", "title": "Vocabulary in context", "blurb": "Word meanings from the story", "idea": "These are the words the book glosses. Knowing them is what lets you read the poem's world: the court, the desert, and the honour of a qasida.", "rules": [{"name": "Use the sentence", "text": "The sentence around a word is the best clue. Read the whole line before you choose."}], "warmup": [{"type": "mc", "prompt": "“He treated his people with magnanimity.” Magnanimity means…", "options": ["generosity and kindness", "strictness", "silence", "speed"], "ans": 0, "why": "The gloss gives “the quality of being generous and kind”."}, {"type": "mc", "prompt": "“Emissaries from far-off lands.” Emissaries are…", "options": ["diplomatic representatives", "soldiers", "merchants", "poets"], "ans": 0, "why": "The footnote defines emissaries as diplomatic representatives."}, {"type": "mc", "prompt": "“He was blessed with remarkable tact and diplomacy.” Tact here means…", "options": ["skill in dealing with people without causing offence", "a kind of poem", "a sharp sword", "a love of travel"], "ans": 0, "why": "Tact and diplomacy are paired: both are about handling people well."}], "practice": [{"type": "mc", "prompt": "A courtier is…", "options": ["a member of the court, often an adviser", "a reciter of poetry", "a desert guide", "a merchant"], "ans": 0, "why": "The book's footnote says exactly this."}, {"type": "mc", "prompt": "A dais is…", "options": ["a low platform where important people sit", "a covered market", "a gold coin", "a poem of praise"], "ans": 0, "why": "The royal family took their places on the dais."}, {"type": "mc", "prompt": "A vizier is…", "options": ["a high official", "a poet", "a guard", "a judge from Egypt"], "ans": 0, "why": "The grand vizier entered with the royal family: a high official of the court."}, {"type": "mc", "prompt": "“A detachment of guards” is…", "options": ["a group of soldiers on a special mission", "a kind of platform", "a group of poets", "a caravan of merchants"], "ans": 0, "why": "The book glosses detachment as a group of soldiers on a special mission."}, {"type": "mc", "prompt": "Someone who is eloquent…", "options": ["speaks clearly and moves people's feelings", "writes only poetry", "is always silent", "speaks very little"], "ans": 0, "why": "The king's speech was not eloquent: it was short and plain."}, {"type": "mc", "prompt": "A complacent smile is…", "options": ["a smile of someone pleased with himself, unaware of the danger", "a sad smile", "an angry smile", "a shy smile"], "ans": 0, "why": "Hakim's complacent smile shows he was sure of winning."}, {"type": "mc", "prompt": "Desolation means…", "options": ["deep sadness", "a wide desert", "great anger", "complete silence"], "ans": 0, "why": "The gloss gives “deep sadness”."}, {"type": "mc", "prompt": "A muallaqa is…", "options": ["a qasida embroidered in gold and hung at the temple of the Kaaba", "a judge from al-Hira", "a bag of gold", "a reciter's robe"], "ans": 0, "why": "al-Nabiga had won at Ukaz with a muallaqa."}, {"type": "mc", "prompt": "A rawi is…", "options": ["a reciter who represents a poet before the judges", "a poet who writes qasidas", "a judge from Persia", "a servant of the king"], "ans": 0, "why": "The rawis declaimed the qasidas of their masters."}, {"type": "mc", "prompt": "“The first rawi went astray several times.” This means he…", "options": ["lost his place and made mistakes in the poem", "left the plaza", "refused to recite", "spoke too quietly"], "ans": 0, "why": "To go astray is to lose the right path: he stumbled over the verses."}]}, {"id": "sequence", "title": "Sequence of events", "blurb": "What happened, and in what order", "idea": "A story is a chain. Put the links in the right order and the ending makes sense.", "rules": [{"name": "Watch the time words", "text": "“Soon”, “On the day”, “At last”, “Finally” mark the steps."}], "warmup": [{"type": "mc", "prompt": "What happened first?", "options": ["Walid asked his father for permission to go to Ukaz", "The competition took place", "Amin ibn Hammad recited", "The king announced the winner"], "ans": 0, "why": "The request comes in section 2, before anything else happens."}, {"type": "mc", "prompt": "What did Walid do after his father set the condition?", "options": ["He organized a competition of qasidas", "He went to Ukaz anyway", "He stopped writing poetry", "He asked al-Nabiga to go for him"], "ans": 0, "why": "“Soon it became known throughout the land that Prince Walid was calling all poets to a great competition.”"}, {"type": "mc", "prompt": "Who entered the plaza just before the contest began?", "options": ["The royal family, with guards and the vizier", "The five judges", "The caravan guides", "Amin ibn Hammad"], "ans": 0, "why": "The judges took their places and remained standing because the royal family had entered."}], "practice": [{"type": "mc", "prompt": "What happened just before the first contestant recited?", "options": ["The royal family took their seats on the dais", "The king announced the winner", "Amin leapt from the stage", "The judges left the plaza"], "ans": 0, "why": "The king spoke a few words after everyone was seated, and then the contest began."}, {"type": "mc", "prompt": "Who recited first?", "options": ["A young rawi who went astray several times", "Amin ibn Hammad", "Hakim", "al-Nabiga"], "ans": 0, "why": "The first rawi was young and stumbled; Amin came later."}, {"type": "mc", "prompt": "Whose qasida closed the competition?", "options": ["Prince Walid's", "Amin ibn Hammad's", "al-Nabiga's", "The first rawi's"], "ans": 0, "why": "“Prince Walid's poem concluded the competition.”"}, {"type": "mc", "prompt": "What did the judges do after the last poem?", "options": ["They retired to deliberate", "They announced a second round", "They asked for the bag of gold", "They left without deciding"], "ans": 0, "why": "The judges retired to deliberate, and the debate seemed to take forever."}, {"type": "mc", "prompt": "What did al-Nabiga do before the announcement?", "options": ["He bowed to the king and spoke three words privately", "He read the qasidas again", "He called for silence", "He gave the prize to Walid"], "ans": 0, "why": "He rose, bowed respectfully, and spoke three words to the king in a low voice."}, {"type": "mc", "prompt": "Who announced the winner?", "options": ["King Hujr", "al-Nabiga", "the vizier", "the secretary"], "ans": 0, "why": "The king rose and announced the name in a voice that echoed through the plaza."}, {"type": "mc", "prompt": "What did Amin do after his recitation?", "options": ["He leapt from the stage and disappeared into the crowd", "He waited for the judges' decision", "He sat with the prince", "He recited a second poem"], "ans": 0, "why": "“The boy leapt from the stage and disappeared into the crowd.”"}, {"type": "mc", "prompt": "What did the crowd expect?", "options": ["That the prince would win", "That al-Nabiga would win", "That no one would win", "That the contest would be cancelled"], "ans": 0, "why": "“The prince is going to win!” the crowd murmured."}, {"type": "mc", "prompt": "Who won the competition?", "options": ["Amir ibn Hammad", "Prince Walid", "Hakim", "al-Nabiga al-Dubyani"], "ans": 0, "why": "The king announced “Amir ibn Hammad!”"}, {"type": "mc", "prompt": "Which of these happened last?", "options": ["King Hujr announced the winner", "Walid's poem concluded the competition", "al-Nabiga spoke three words to the king", "The judges retired to deliberate"], "ans": 0, "why": "The announcement is the final moment of the excerpt: after the poem, the deliberation, and the three words."}]}, {"id": "character", "title": "Character and inference", "blurb": "What the words and gestures reveal", "idea": "Writers rarely tell you what a character is like. They show a gesture, a look, a smile, and let you infer.", "rules": [{"name": "Infer", "text": "An inference is a conclusion you draw from evidence in the text, not a guess from nothing."}], "warmup": [{"type": "mc", "prompt": "al-Nabiga says: “I fear I do not deserve them.” What does this reveal?", "options": ["He is modest", "He is angry", "He is afraid of the king", "He does not understand poetry"], "ans": 0, "why": "The greatest poet of his time refuses praise: that is modesty."}, {"type": "mc", "prompt": "Why did some people laugh when Amin came to the stage?", "options": ["He was young and wore a threadbare djellaba", "He forgot his poem", "He was late", "He was a foreigner"], "ans": 0, "why": "They judged him by his age and his worn clothes, not by his talent."}, {"type": "mc", "prompt": "Why did Amin's madih move the crowd?", "options": ["It was simple and sincere, without exaggeration", "It was the longest poem", "It used the hardest words", "It praised Amin himself"], "ans": 0, "why": "The story says its simplicity and sincerity made it moving in a new way."}], "practice": [{"type": "mc", "prompt": "Why did the prince seem pale and troubled after Amin's poem?", "options": ["He realized Amin's poem was better than his own", "He was ill", "He had lost his father", "He had forgotten his poem"], "ans": 0, "why": "He had heard the crowd's silence and knew what it meant."}, {"type": "mc", "prompt": "What does Hakim's complacent smile suggest?", "options": ["He was sure of winning", "He was sorry for Amin", "He was afraid", "He did not want to recite"], "ans": 0, "why": "He smiled with self-satisfaction and exchanged a knowing look with the prince."}, {"type": "mc", "prompt": "Why did the king's face stay impassive as he announced the winner?", "options": ["He was hiding his feelings in public", "He did not know the name", "He was pleased with the crowd", "He was still blind"], "ans": 0, "why": "An impassive face shows nothing: the king kept his feelings to himself."}, {"type": "mc", "prompt": "Which words best describe Walid?", "options": ["Gifted and proud, hungry for glory", "Lazy and careless", "Cruel and dishonest", "Shy and silent"], "ans": 0, "why": "He is gifted, but he covets the honour and expects to win."}, {"type": "mc", "prompt": "Why did the king set the condition instead of saying no?", "options": ["He wanted Walid to prove himself and avoid disgrace", "He wanted the gold", "He wanted to keep Walid at home forever", "He did not believe in poetry"], "ans": 0, "why": "The king feared disgrace for the heir to the throne, and wanted proof first."}, {"type": "mc", "prompt": "What does Amin's “dazzling smile” show about him?", "options": ["Confidence and joy in the poem", "Nervousness", "Anger at the judges", "That he wanted the gold"], "ans": 0, "why": "He bows self-assuredly, smiles, and recites without losing the smile."}, {"type": "mc", "prompt": "What does the woman in the crowd represent?", "options": ["The general expectation that the prince must win", "The judges' opinion", "The voice of the king", "The poet al-Nabiga"], "ans": 0, "why": "She repeats what everyone assumes: the prince is the best."}, {"type": "mc", "prompt": "Why is the boy's question “But what if he doesn't win?” important?", "options": ["It opens the possibility the ending depends on", "It shows he dislikes the prince", "It proves the contest is unfair", "It is a joke"], "ans": 0, "why": "It plants the doubt the whole story turns on."}, {"type": "mc", "prompt": "What kind of poet was Walid, according to the story?", "options": ["Technically perfect but not as moving as Amin", "Untalented", "Better than al-Nabiga", "A writer of songs only"], "ans": 0, "why": "His qasida was “a work of uncommon perfection”, yet it sounded cold after Amin's."}, {"type": "mc", "prompt": "What does the crowd's murmuring “If everyone knew it already, why organize a contest at all?” reveal?", "options": ["People doubted the fairness of the contest", "People wanted to go home", "People disliked poetry", "People wanted a second prize"], "ans": 0, "why": "If the result were known in advance, the contest would be a show, not a test."}]}, {"id": "lesson", "title": "The story's lesson", "blurb": "Theme, craft and the ending", "idea": "The ending is a surprise that the story has been preparing. Sincerity wins over privilege, and the author makes us feel the surprise before we understand it.", "rules": [{"name": "Theme", "text": "A theme is a big idea the story leaves you with, not the plot. Here: real art comes from sincerity, not from rank."}], "warmup": [{"type": "mc", "prompt": "What is the main lesson of the story?", "options": ["Sincere art can beat privilege and skill", "Never enter competitions", "Kings are always wrong", "Poetry is only for the rich"], "ans": 0, "why": "The unknown boy with the worn robe wins, and the crowd feels it."}, {"type": "mc", "prompt": "How does the author build suspense?", "options": ["By letting everyone assume the prince will win", "By hiding the judges' names", "By skipping the poems", "By telling the ending first"], "ans": 0, "why": "The crowd's certainty is what makes the last line a surprise."}, {"type": "mc", "prompt": "Why is the ending a surprise?", "options": ["The prince was expected to win, but Amir ibn Hammad won", "The king cancelled the contest", "al-Nabiga won his own prize", "Nobody won"], "ans": 0, "why": "The whole plaza expected the prince's name."}], "practice": [{"type": "mc", "prompt": "Which detail best foreshadows the ending?", "options": ["Amin's dazzling smile and self-assured bow", "The bag of gold", "The canvas over the platform", "The king's lost sight"], "ans": 0, "why": "Confidence and joy are there before the poem is heard."}, {"type": "mc", "prompt": "Why does the story give so much space to Amin's madih?", "options": ["It is the moment the contest is decided", "It is the shortest poem", "It explains the rules", "It describes the desert only"], "ans": 0, "why": "The simple, sincere praise of King Hujr is what wins."}, {"type": "mc", "prompt": "What does the prince's behaviour before the announcement suggest?", "options": ["He still believed he would win", "He knew he had lost", "He wanted to leave", "He was angry with Hakim"], "ans": 0, "why": "He smiled and spoke quietly with the vizier, as if the result were settled."}, {"type": "mc", "prompt": "What does the bag of gold represent?", "options": ["The prize that draws poets to the contest", "The king's tax", "Amin's payment", "The judges' fee"], "ans": 0, "why": "It is the generous and tempting prize the king asked for."}, {"type": "mc", "prompt": "Why does al-Nabiga speak only three words to the king?", "options": ["The name of the winner was all that was needed", "He was too tired to speak", "He was afraid of the crowd", "He did not know the poems"], "ans": 0, "why": "The judges had decided; three words carried the decision."}, {"type": "mc", "prompt": "What is the best summary of the excerpt?", "options": ["A gifted prince must win a contest he organizes to earn his father's permission, but an unknown young rawi wins it", "A king sends his son to Egypt to learn poetry", "A poet from al-Hira loses his prize", "A boy runs away from home to become king"], "ans": 0, "why": "That is the chain of events from the request to the announcement."}, {"type": "mc", "prompt": "What does the crowd's silence after Amin's poem show?", "options": ["The poem had genuinely moved them", "They were bored", "They did not hear it", "They were angry"], "ans": 0, "why": "A hush fell over the plaza before anyone turned to the judges."}, {"type": "mc", "prompt": "What does the story suggest about talent and rank?", "options": ["Talent can appear where no one expects it", "Rank is always deserved", "Talent belongs to the court", "Rank makes better poems"], "ans": 0, "why": "The winner is a poor boy, not the heir to the throne."}, {"type": "mc", "prompt": "Why is Walid's qasida described as “cold and lifeless” after Amin's?", "options": ["The crowd compared it with the sincerity they had just heard", "It was badly written", "Hakim recited it wrongly", "It was too short"], "ans": 0, "why": "The story says every qasida sounded cold and lifeless after Amin's."}, {"type": "mc", "prompt": "What question does the book's Discuss box ask you to think about?", "options": ["Whether you were surprised, and what you predicted", "What the prize was worth", "How old the king was", "Where Dhat Kahal is"], "ans": 0, "why": "It asks about your prediction and how it compares with the ending."}]}]};</script>
+<script>
+'use strict';
+const C = D.concepts, ST = D.story, VOC = D.vocab, $ = id => document.getElementById(id);
+function node(tag, cls, txt){ const e = document.createElement(tag); if (cls) e.className = cls; if (txt != null) e.textContent = txt; return e; }
+const KEY = 'omar-reading-v1';
+let S = { started: 0, attempts: [], sel: {}, pos: {} };
+let view = 'home', ci = 0, qi = 0, shown = Date.now(), answered = false;
+
+function load(){ try{ const o = JSON.parse(localStorage.getItem(KEY) || 'null'); if (o && Array.isArray(o.attempts)) S = Object.assign(S, o); }catch(e){} }
+function save(){
+  try{ localStorage.setItem(KEY, JSON.stringify(S)); }catch(e){}
+  try{ window.__progressQueue && window.__progressQueue(false); }catch(e){}
+}
+load();
+
+/* ---------- snapshot for the progress board ---------- */
+window.__progressSnapshot = function(){ try {
+  const gs = window.__gateStarted || 0;
+  const list = S.attempts.filter(a => !gs || a.t >= gs);
+  const per = C.map(c => ({ name: c.title, r: 0, w: 0 }));
+  for (const a of list){ const p = per[a.c]; if (!p) continue; a.ok ? p.r++ : p.w++; }
+  const right = list.filter(a => a.ok).length;
+  return { started: gs || S.started || null, concepts: per, totalRight: right, totalWrong: list.length - right,
+    attempts: list.slice(-200).map(a => {
+      const c = C[a.c]; const q = c ? c.practice[a.qi] : null;
+      const cor = q && q.options ? q.options[q.ans] : '';
+      return [a.c, a.qi, a.ok ? 1 : 0, String(a.input == null ? '' : a.input).slice(0, 40), a.t,
+              q ? String(q.prompt || '').slice(0, 180) : '', String(cor).slice(0, 60)];
+    }) };
+} catch(e){ return null; } };
+
+/* ---------- scoring ---------- */
+function latest(){ const m = new Map(); for (const a of S.attempts) m.set(a.c + ':' + a.qi, a); return m; }
+function conceptStats(i){
+  const m = latest(); let r = 0, w = 0;
+  for (const a of m.values()) if (a.c === i){ a.ok ? r++ : w++; }
+  return { r, w, done: r + w, total: C[i].practice.length };
+}
+function overall(){
+  const m = latest(); let r = 0, w = 0;
+  for (const a of m.values()) a.ok ? r++ : w++;
+  const total = C.reduce((s, c) => s + c.practice.length, 0);
+  return { r, w, done: r + w, total };
+}
+
+/* ---------- views ---------- */
+function renderNav(){
+  const nav = $('nav'); nav.replaceChildren();
+  C.forEach((c, i) => {
+    const b = node('button');
+    b.type = 'button';
+    b.appendChild(node('b', null, String(i + 1)));
+    b.appendChild(document.createTextNode(c.title));
+    const st = conceptStats(i);
+    b.appendChild(node('span', 'n', st.done + '/' + st.total));
+    if (view !== 'home' && view !== 'report' && i === ci) b.setAttribute('aria-current', 'true');
+    b.addEventListener('click', () => { ci = i; showConcept(i); });
+    nav.appendChild(b);
+  });
+  const home = node('button');
+  home.type = 'button';
+  home.appendChild(node('b', null, '·'));
+  home.appendChild(document.createTextNode('Lesson home'));
+  if (view === 'home') home.setAttribute('aria-current', 'true');
+  home.addEventListener('click', showHome);
+  nav.prepend(home);
+  const stb = node('button');
+  stb.type = 'button';
+  stb.appendChild(node('b', null, '▤'));
+  stb.appendChild(document.createTextNode('Read the story'));
+  if (view === 'story') stb.setAttribute('aria-current', 'true');
+  stb.addEventListener('click', showStory);
+  nav.insertBefore(stb, home.nextSibling);
+  const vb = node('button');
+  vb.type = 'button';
+  vb.appendChild(node('b', null, '✎'));
+  vb.appendChild(document.createTextNode('Key vocabulary'));
+  if (view === 'vocab') vb.setAttribute('aria-current', 'true');
+  vb.addEventListener('click', showVocab);
+  nav.insertBefore(vb, stb.nextSibling);
+  const rep = node('button');
+  rep.type = 'button';
+  rep.appendChild(node('b', null, '★'));
+  rep.appendChild(document.createTextNode('Session report'));
+  if (view === 'report') rep.setAttribute('aria-current', 'true');
+  rep.addEventListener('click', showReport);
+  nav.appendChild(rep);
+}
+function renderStats(){
+  const o = overall();
+  $('stats').textContent = o.r + ' right · ' + o.w + ' wrong · ' + (o.done ? Math.round(o.r * 100 / o.done) + '%' : '—');
+  $('progress').value = o.done; $('progress').max = o.total;
+  $('railbar').value = o.done; $('railbar').max = o.total;
+  $('railnote').textContent = o.done ? o.done + ' of ' + o.total + ' questions answered' : 'No answers yet';
+  $('counter').textContent = view === 'home' ? 'English Reading' : view === 'story' ? 'The story' : view === 'vocab' ? 'Key vocabulary'
+    : view === 'report' ? 'Practice record' : (view === 'practice' ? 'Question ' + (qi + 1) + ' of ' + C[ci].practice.length : 'Question set ' + (ci + 1) + ' of ' + C.length);
+}
+function showHome(){
+  view = 'home'; renderNav(); renderStats();
+  const b = $('body'); b.replaceChildren();
+  b.appendChild(node('h2', null, 'Read, then practise'));
+  b.appendChild(node('p', 'idea', 'This is the story of Walid ibn Hujr, prince of Kinda, who wanted to be the greatest poet in Arabia. Read it in six sections, then learn the sixteen words the book explains. Six question sets follow: comprehension, the king\'s condition, vocabulary in context, sequence, character and inference, and the story\'s lesson.'));
+  const sb = node('div', 'ex');
+  sb.appendChild(node('span', 'tag', 'Start here'));
+  sb.appendChild(node('p', null, 'The story in six sections'));
+  sb.appendChild(node('div', 'quiet', 'From the prince\'s request to the last line of the contest.'));
+  const sgo = node('button', 'btn primary', 'Read the story →');
+  sgo.type = 'button'; sgo.style.marginTop = '8px';
+  sgo.addEventListener('click', showStory);
+  sb.appendChild(sgo);
+  b.appendChild(sb);
+  const vcard = node('div', 'ex');
+  vcard.appendChild(node('span', 'tag', 'Words'));
+  vcard.appendChild(node('p', null, 'Key vocabulary · 16 words'));
+  vcard.appendChild(node('div', 'quiet', 'Each word with its pronunciation, meaning and a short Arabic gloss.'));
+  const vgo = node('button', 'btn', 'Open the word list →');
+  vgo.type = 'button'; vgo.style.marginTop = '8px';
+  vgo.addEventListener('click', showVocab);
+  vcard.appendChild(vgo);
+  b.appendChild(vcard);
+  b.appendChild(node('h3', null, 'The six question sets'));
+  C.forEach((c, i) => {
+    const ex = node('div', 'ex');
+    ex.appendChild(node('span', 'tag', 'Set ' + (i + 1)));
+    ex.appendChild(node('p', null, c.title));
+    ex.appendChild(node('div', 'quiet', c.blurb));
+    const st = conceptStats(i);
+    const go = node('button', 'btn primary', st.done ? 'Continue · ' + st.done + '/' + st.total : 'Start');
+    go.type = 'button'; go.style.marginTop = '8px';
+    go.addEventListener('click', () => showConcept(i));
+    ex.appendChild(go);
+    b.appendChild(ex);
+  });
+}
+function showConcept(i){
+  ci = i; view = 'concept'; renderNav(); renderStats();
+  const c = C[i], b = $('body'); b.replaceChildren();
+  b.appendChild(node('h2', null, c.title));
+  b.appendChild(node('p', 'idea', c.idea));
+  if (c.rules && c.rules.length){
+    b.appendChild(node('h3', null, 'Before you answer'));
+    const box = node('div', 'rules');
+    c.rules.forEach(r => { const d = node('div', 'rule'); d.appendChild(node('b', null, r.name)); d.appendChild(document.createTextNode(r.text)); box.appendChild(d); });
+    b.appendChild(box);
+  }
+  if (c.examples && c.examples.length){
+    b.appendChild(node('h3', null, 'Worked examples'));
+    c.examples.forEach(e => {
+      const ex = node('div', 'ex');
+      ex.appendChild(node('span', 'tag', e.title));
+      ex.appendChild(node('p', 'mono', e.prompt));
+      const ol = node('ol');
+      e.steps.forEach(s => ol.appendChild(node('li', 'mono', s)));
+      ex.appendChild(ol);
+      b.appendChild(ex);
+    });
+  }
+  const foot = node('div', 'foot');
+  const go = node('button', 'btn primary', 'Start practice →');
+  go.type = 'button';
+  go.addEventListener('click', () => showPractice(i, 0));
+  foot.appendChild(go);
+  const back = node('button', 'btn ghost', '← Lesson map');
+  back.type = 'button'; back.addEventListener('click', showHome);
+  foot.appendChild(back);
+  b.appendChild(foot);
+}
+function showPractice(i, q){
+  ci = i; qi = Math.max(0, Math.min(q, C[i].practice.length - 1)); view = 'practice';
+  answered = false; shown = Date.now(); renderNav(); renderStats();
+  const c = C[i], Q = c.practice[qi], b = $('body'); b.replaceChildren();
+  const meta = node('div', 'meta');
+  meta.appendChild(node('span', 'badge', 'Set ' + (i + 1)));
+  meta.appendChild(node('span', 'level', Q.ans === 0 ? 'Start' : qi < 4 ? 'Practice' : 'Challenge'));
+  b.appendChild(meta);
+  b.appendChild(node('p', 'prompt', Q.prompt));
+  const opts = node('div', 'opts');
+  Q.options.forEach((o, k) => {
+    const btn = node('button', 'opt');
+    btn.type = 'button';
+    btn.appendChild(node('span', 'k', String.fromCharCode(65 + k)));
+    btn.appendChild(node('span', null, o));
+    btn.dataset.k = String(k);
+    btn.addEventListener('click', () => {
+      if (answered) return;
+      opts.querySelectorAll('.opt').forEach(x => x.setAttribute('aria-pressed', 'false'));
+      btn.setAttribute('aria-pressed', 'true');
+      S.sel[i + ':' + qi] = k;
+      $('check').disabled = false;
+    });
+    opts.appendChild(btn);
+  });
+  b.appendChild(opts);
+  const fb = node('div', 'feedback'); fb.id = 'feedback'; fb.hidden = true; fb.setAttribute('role', 'status');
+  b.appendChild(fb);
+  const foot = node('div', 'foot');
+  const check = node('button', 'btn primary', 'Check answer'); check.id = 'check'; check.type = 'button'; check.disabled = true;
+  check.addEventListener('click', () => {
+    if (answered) return;
+    const sel = S.sel[i + ':' + qi];
+    if (sel == null) return;
+    const ok = Number(sel) === Q.ans;
+    const sec = Math.round((Date.now() - shown) / 1000);
+    if (!S.started) S.started = Date.now();
+    S.attempts.push({ c: i, qi: qi, ok: ok, input: Q.options[sel], sec: sec, t: Date.now() });
+    answered = true; save(); renderStats();
+    opts.querySelectorAll('.opt').forEach(x => {
+      x.disabled = true;
+      const k = Number(x.dataset.k);
+      if (k === Q.ans) x.classList.add('right');
+      else if (k === Number(sel)) x.classList.add('wrong');
+    });
+    fb.hidden = false; fb.className = 'feedback' + (ok ? ' good' : '');
+    fb.textContent = (ok ? 'Correct!\n' : 'Not quite. The answer is ' + Q.options[Q.ans] + '.\n') + Q.why;
+    check.disabled = true;
+    const nb = $('next'); if (nb) nb.focus();
+  });
+  foot.appendChild(check);
+  const next = node('button', 'btn', qi === C[i].practice.length - 1 ? 'Finish set →' : 'Next →'); next.id = 'next'; next.type = 'button';
+  next.addEventListener('click', () => {
+    if (qi < C[i].practice.length - 1) showPractice(i, qi + 1);
+    else { if (i < C.length - 1) showConcept(i + 1); else showReport(); }
+  });
+  foot.appendChild(next);
+  const back = node('button', 'btn ghost', '← Set ' + (i + 1));
+  back.type = 'button'; back.addEventListener('click', () => showConcept(i));
+  foot.appendChild(back);
+  b.appendChild(foot);
+}
+function showReport(){
+  view = 'report'; renderNav(); renderStats();
+  const b = $('body'); b.replaceChildren();
+  b.appendChild(node('h2', null, 'Session report'));
+  const gs = window.__gateStarted || 0;
+  const list = S.attempts.filter(a => !gs || a.t >= gs);
+  const right = list.filter(a => a.ok).length, wrong = list.length - right;
+  const grid = node('div', 'metrics');
+  [[String(new Set(list.map(a => a.c + ':' + a.qi)).size), 'Questions'], [String(right), 'Right'], [String(wrong), 'Wrong'], [list.length ? Math.round(right * 100 / list.length) + '%' : '—', 'Accuracy']].forEach(p => {
+    const m = node('div', 'metric'); m.appendChild(node('b', null, p[0])); m.appendChild(node('span', null, p[1])); grid.appendChild(m);
+  });
+  b.appendChild(grid);
+  if (gs) b.appendChild(node('p', 'quiet', 'Session started ' + new Date(gs).toLocaleString()));
+  b.appendChild(node('h3', null, 'By question set'));
+  const t = node('table');
+  C.forEach((c, i) => {
+    const st = conceptStats(i);
+    const tr = node('tr');
+    const name = node('td');
+    name.appendChild(node('div', null, c.title));
+    const bar = node('div', 'cbar'); const fill = node('i'); fill.style.width = Math.round(st.done * 100 / st.total) + '%'; bar.appendChild(fill); name.appendChild(bar);
+    const num = node('td', 'n', st.r + ' ✓ / ' + st.w + ' ✗');
+    tr.appendChild(name); tr.appendChild(num); t.appendChild(tr);
+  });
+  b.appendChild(t);
+  if (list.length){
+    b.appendChild(node('h3', null, 'Attempts'));
+    const ul = node('ul', 'att');
+    list.slice().reverse().forEach(a => {
+      const li = node('li');
+      li.appendChild(node('span', 'mk ' + (a.ok ? 'y' : 'n'), a.ok ? '✓' : '✗'));
+      const c = C[a.c]; const q = c ? c.practice[a.qi] : null;
+      li.appendChild(node('span', 'ans', (a.input || '(blank)') + (q ? ' · ' + q.prompt : '')));
+      li.appendChild(node('span', 't', new Date(a.t).toLocaleTimeString(undefined, { hour: '2-digit', minute: '2-digit' })));
+      ul.appendChild(li);
+    });
+    b.appendChild(ul);
+  } else {
+    b.appendChild(node('p', 'empty', 'No answers yet in this session.'));
+  }
+  const foot = node('div', 'foot');
+  const back = node('button', 'btn ghost', '← Lesson map'); back.type = 'button'; back.addEventListener('click', showHome);
+  foot.appendChild(back);
+  b.appendChild(foot);
+}
+function showStory(){
+  view = 'story'; renderNav(); renderStats();
+  const b = $('body'); b.replaceChildren();
+  b.appendChild(node('h2', null, 'from The Legend of the Wandering King'));
+  b.appendChild(node('p', 'idea', 'by Laura Gallego Garc\u00eda · translated by Dan Bellm · retold here in six sections'));
+  ST.forEach(sec => {
+    b.appendChild(node('h3', null, sec.title));
+    sec.paras.forEach(p => {
+      const d = node('p');
+      d.style.margin = '0 0 11px';
+      d.textContent = p;
+      b.appendChild(d);
+    });
+  });
+  b.appendChild(node('h3', null, 'Now try the questions'));
+  b.appendChild(node('p', 'quiet', 'Every question has one best answer, checked the moment you choose it, with a short explanation.'));
+  const foot = node('div', 'foot');
+  const go = node('button', 'btn primary', 'Start the questions →');
+  go.type = 'button'; go.addEventListener('click', () => showConcept(0));
+  foot.appendChild(go);
+  const vb = node('button', 'btn ghost', 'Key vocabulary →');
+  vb.type = 'button'; vb.addEventListener('click', showVocab);
+  foot.appendChild(vb);
+  const back = node('button', 'btn ghost', '← Reading map');
+  back.type = 'button'; back.addEventListener('click', showHome);
+  foot.appendChild(back);
+  b.appendChild(foot);
+}
+function showVocab(){
+  view = 'vocab'; renderNav(); renderStats();
+  const b = $('body'); b.replaceChildren();
+  b.appendChild(node('h2', null, 'Key vocabulary'));
+  b.appendChild(node('p', 'idea', 'The sixteen words the book explains in the margin, with the meaning it gives and a short Arabic gloss.'));
+  VOC.forEach(v => {
+    const d = node('div', 'rule');
+    d.style.marginBottom = '8px';
+    const head = node('div');
+    const w = node('b', null, v.word);
+    w.style.fontSize = '.95rem';
+    head.appendChild(w);
+    const sy = node('span', 'quiet', ' · ' + v.say + ' · ' + v.pos);
+    head.appendChild(sy);
+    d.appendChild(head);
+    d.appendChild(node('div', null, v.meaning));
+    const ar = node('div', 'quiet');
+    ar.dir = 'rtl';
+    ar.lang = 'ar';
+    ar.textContent = v.ar;
+    d.appendChild(ar);
+    b.appendChild(d);
+  });
+  const foot = node('div', 'foot');
+  const go = node('button', 'btn primary', 'Practise the words →');
+  go.type = 'button'; go.addEventListener('click', () => showConcept(2));
+  foot.appendChild(go);
+  const back = node('button', 'btn ghost', '← Reading map');
+  back.type = 'button'; back.addEventListener('click', showHome);
+  foot.appendChild(back);
+  b.appendChild(foot);
+}
+showHome();
+</script>
+<script>
+(function(){
+  var SITE='omar', ACCEPT=['omar','عمر'], SHOW='Omar';
+  var K_NAME='progress-name:'+SITE, K_LAST='progress-last:'+SITE, K_START='progress-start:'+SITE;
+  var IDLE=3*60*60*1000;
+  var gate=document.getElementById('namegate'), inp=document.getElementById('ng-name'),
+      go=document.getElementById('ng-go'), errEl=document.getElementById('ng-err');
+  if(!gate)return;
+  function norm(s){return String(s==null?'':s).toLowerCase()
+    .replace(/[\u064B-\u0652\u0670\u0640\u0651]/g,'')
+    .replace(/[\u0623\u0625\u0622]/g,'\u0627').replace(/\u0629/g,'\u0647')
+    .replace(/[^a-z\u0600-\u06FF ]/g,'').replace(/\s+/g,' ').trim();}
+  function ls(k,v){try{ if(v===undefined)return localStorage.getItem(k); localStorage.setItem(k,v); }catch(e){ return null; } }
+  function show(){ gate.hidden=false; document.body.classList.add('ng-lock'); setTimeout(function(){try{inp.focus();}catch(e){}},80); }
+  function hide(){ gate.hidden=true; document.body.classList.remove('ng-lock'); }
+  function touch(){ ls(K_LAST,String(Date.now())); }
+  function pass(name,started,quiet){ window.__gateName=name; window.__gateStarted=started; hide(); if(!quiet){ try{ window.__progressQueue && window.__progressQueue(true); }catch(e){} } }
+  function begin(){
+    var v=inp.value.trim();
+    if(!v){ errEl.textContent='Type your name first. · اكتب اسمك الأول'; return; }
+    if(ACCEPT.indexOf(norm(v))<0){ inp.value=''; errEl.textContent='That is not the name for this page. Type '+SHOW+' to start. · الاسم مش مطابق، اكتب '+SHOW; try{inp.focus();}catch(e){} return; }
+    var now=Date.now(); ls(K_NAME,v); ls(K_LAST,String(now)); ls(K_START,String(now)); errEl.textContent='';
+    pass(v,now,false);
+  }
+  go.addEventListener('click',begin);
+  inp.addEventListener('keydown',function(e){ if(e.key==='Enter'){ e.preventDefault(); begin(); } });
+  document.addEventListener('click',touch,true);
+  document.addEventListener('keydown',touch,true);
+  var name=ls(K_NAME), last=Number(ls(K_LAST))||0, st=Number(ls(K_START))||0;
+  if(name && ACCEPT.indexOf(norm(name))>=0 && st && (Date.now()-last)<IDLE){ pass(name,st,true); }
+  else { try{ localStorage.removeItem(K_START); }catch(e){} show(); }
+})();
+</script>
+<script>
+(function(){
+  var CFG={url:'https://vijewenrtibrupsnowii.supabase.co',key:'sb_publishable_VDjP4XqiCzcidPuR6kqtEg_IxoTJ9ZK',site:'omar-reading',student:'omar'};
+  var SID_KEY='progress-session:'+CFG.site;
+  var timer=0,tries=0,busy=false,lastSig='',pendingForce=false;
+  function sessionId(started){
+    var keep=null;try{keep=JSON.parse(localStorage.getItem(SID_KEY)||'null');}catch(e){}
+    if(keep&&keep.started===started&&keep.id)return keep.id;
+    var b=new Uint8Array(12);
+    if(window.crypto&&crypto.getRandomValues)crypto.getRandomValues(b);else for(var i=0;i<12;i++)b[i]=Math.floor(Math.random()*256);
+    var id='';for(var j=0;j<b.length;j++)id+=('0'+b[j].toString(16)).slice(-2);
+    try{localStorage.setItem(SID_KEY,JSON.stringify({id:id,started:started}));}catch(e){}
+    return id;
+  }
+  function payload(){
+    var snap=null;try{snap=window.__progressSnapshot?window.__progressSnapshot():null;}catch(e){snap=null;}
+    if(!snap)return null;
+    var started=snap.started?new Date(snap.started).toISOString():null;
+    return {session_id:sessionId(started),site:CFG.site,student:CFG.student,student_name:(window.__gateName||null),started_at:started,
+      last_activity:new Date().toISOString(),concepts:snap.concepts,total_right:snap.totalRight,
+      total_wrong:snap.totalWrong,attempts:snap.attempts};
+  }
+  function retry(){ if(tries>=4)return; var wait=[2000,6000,15000,30000][tries]||30000;tries++; clearTimeout(timer);timer=setTimeout(function(){send(true);},wait); }
+  function done(ok,sig){ busy=false; if(ok){lastSig=sig;tries=0;}else{retry();} if(pendingForce){pendingForce=false;send(true);} }
+  function send(force){
+    if(busy){if(force)pendingForce=true;return;}
+    var body=payload();if(!body)return;
+    try{localStorage.setItem('progress-last:'+CFG.site,String(Date.now()));}catch(e){}
+    var sig=body.total_right+'|'+body.total_wrong+'|'+body.attempts.length;
+    if(!force&&sig===lastSig)return;
+    busy=true;
+    try{
+      fetch(CFG.url+'/rest/v1/progress_sessions',{method:'POST',mode:'cors',keepalive:true,cache:'no-store',
+        headers:{'Content-Type':'application/json',apikey:CFG.key,Authorization:'Bearer '+CFG.key,Prefer:'return=minimal'},
+        body:JSON.stringify(body)}).then(function(r){done(r.ok,sig);},function(){done(false,sig);});
+    }catch(e){done(false,sig);}
+  }
+  window.__progressQueue=function(immediate){ clearTimeout(timer); if(immediate){tries=0;send(true);return;} timer=setTimeout(function(){send(false);},1500); };
+  window.addEventListener('online',function(){try{window.__progressQueue(true);}catch(e){}});
+})();
+</script>
+</body>
+</html>
