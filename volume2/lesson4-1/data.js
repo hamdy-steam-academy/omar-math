@@ -327,3 +327,5 @@ D.concepts[D.concepts.length - 1].questions.push(
     steps: ["Subtract 4 from both sides: 1/3 x = 6", "Divide both sides by 1/3: x = 6 × 3 = 18"],
     why: "Dividing by one third is the same as multiplying by 3.", check: "Check: 1/3(18) + 4 = 6 + 4 = 10 ✔" }
 );
+
+window.D41 = D;

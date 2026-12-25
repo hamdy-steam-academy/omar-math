@@ -1,27 +1,54 @@
 'use strict';
-var C = window.D.concepts, $ = function(id){ return document.getElementById(id); };
+var LESSONS = [window.D41, window.D42];
+var KEYS = ['omar-v2-l4-1-v1', 'omar-v2-l4-2-v1'];
+var li = 0;
+var $ = function(id){ return document.getElementById(id); };
 function node(tag, cls, txt){ var e = document.createElement(tag); if (cls) e.className = cls; if (txt != null) e.textContent = txt; return e; }
-var KEY = 'omar-v2-l4-1-v1';
+function L(){ return LESSONS[li]; }
+function C(){ return L().concepts; }
 var S = { attempts: [], sel: {} };
 var view = 'home', ci = 0, qi = 0, shown = Date.now(), answered = false;
 
-function load(){ try { var o = JSON.parse(localStorage.getItem(KEY) || 'null'); if (o && Array.isArray(o.attempts)) S = { attempts: o.attempts, sel: o.sel || {} }; } catch(e){} }
-function save(){ try { localStorage.setItem(KEY, JSON.stringify(S)); } catch(e){} }
+function load(){ S = { attempts: [], sel: {} }; try { var o = JSON.parse(localStorage.getItem(KEYS[li]) || 'null'); if (o && Array.isArray(o.attempts)) S = { attempts: o.attempts, sel: o.sel || {} }; } catch(e){} }
+function save(){ try { localStorage.setItem(KEYS[li], JSON.stringify(S)); } catch(e){} }
 load();
 
 function latest(){ var m = new Map(); S.attempts.forEach(function(a){ m.set(a.c + ':' + a.qi, a); }); return m; }
 function conceptStats(i){
   var m = latest(), r = 0, w = 0;
   m.forEach(function(a){ if (a.c === i) { a.ok ? r++ : w++; } });
-  return { r: r, w: w, done: r + w, total: C[i].questions.length };
+  return { r: r, w: w, done: r + w, total: C()[i].questions.length };
 }
 function overall(){
   var m = latest(), r = 0, w = 0, total = 0;
   m.forEach(function(a){ a.ok ? r++ : w++; });
-  C.forEach(function(c){ total += c.questions.length; });
+  C().forEach(function(c){ total += c.questions.length; });
   return { r: r, w: w, done: r + w, total: total };
 }
 
+function renderHero(){
+  $('hero-kicker').textContent = 'Grade 7 · Maths · ' + L().lesson;
+  $('hero-title').textContent = L().title;
+  $('hero-sub').textContent = L().essential;
+  document.title = "Omar's Maths · " + L().lesson + " · " + L().title;
+}
+function renderSwitcher(){
+  var box = $('switcher'); if (!box) return;
+  box.replaceChildren();
+  LESSONS.forEach(function(ls, i){
+    var label = ls.lesson.replace('Volume 2 · ', '') + ' · ' + (i === 0 ? 'Write and solve two-step equations' : 'Solve equations using the distributive property');
+    var b = node('button', 'sw' + (i === li ? ' on' : ''), label);
+    b.type = 'button';
+    b.setAttribute('aria-pressed', i === li ? 'true' : 'false');
+    b.addEventListener('click', function(){ if (i !== li) switchLesson(i); });
+    box.appendChild(b);
+  });
+}
+function switchLesson(i){
+  save(); li = i; load(); ci = 0; qi = 0; answered = false;
+  renderHero(); renderSwitcher(); showHome();
+  window.scrollTo(0, 0);
+}
 function renderNav(){
   var nav = $('nav'); nav.replaceChildren();
   var home = node('button'); home.type = 'button';
@@ -30,7 +57,7 @@ function renderNav(){
   if (view === 'home') home.setAttribute('aria-current', 'true');
   home.addEventListener('click', showHome);
   nav.appendChild(home);
-  C.forEach(function(c, i){
+  C().forEach(function(c, i){
     var b = node('button'); b.type = 'button';
     b.appendChild(node('b', null, String(i + 1)));
     b.appendChild(document.createTextNode(c.title));
@@ -53,24 +80,24 @@ function renderStats(){
   $('progress').value = o.done; $('progress').max = o.total;
   $('railbar').value = o.done; $('railbar').max = o.total;
   $('railnote').textContent = o.done ? o.done + ' of ' + o.total + ' questions answered' : 'No answers yet';
-  $('counter').textContent = view === 'home' ? 'Volume 2 · Lesson 4.1'
-    : view === 'report' ? 'My result'
-    : view === 'practice' ? 'Question ' + (qi + 1) + ' of ' + C[ci].questions.length
-    : 'Idea ' + (ci + 1) + ' of ' + C.length;
+  $('counter').textContent = view === 'home' ? L().lesson
+    : view === 'report' ? 'My result · ' + L().lesson
+    : view === 'practice' ? 'Question ' + (qi + 1) + ' of ' + C()[ci].questions.length
+    : 'Idea ' + (ci + 1) + ' of ' + C().length;
 }
 
 function showHome(){
   view = 'home'; renderNav(); renderStats();
   var b = $('body'); b.replaceChildren();
   b.appendChild(node('h2', null, 'What this lesson teaches'));
-  b.appendChild(node('p', 'idea', window.D.essential));
+  b.appendChild(node('p', 'idea', L().essential));
   b.appendChild(node('h3', null, 'By the end you can'));
   var ol = node('ol'); ol.style.cssText = 'margin:0;padding-left:1.2em;font-size:.92rem;color:#2c4750';
-  window.D.objectives.forEach(function(t){ ol.appendChild(node('li', null, t)); });
+  L().objectives.forEach(function(t){ ol.appendChild(node('li', null, t)); });
   b.appendChild(ol);
   b.appendChild(node('h3', null, 'Key vocabulary'));
   var vw = node('div', 'vocab');
-  window.D.vocab.forEach(function(v){
+  L().vocab.forEach(function(v){
     var d = node('div', 'vc');
     d.appendChild(node('b', null, v.w));
     d.appendChild(node('span', null, v.d));
@@ -78,8 +105,8 @@ function showHome(){
     vw.appendChild(d);
   });
   b.appendChild(vw);
-  b.appendChild(node('h3', null, 'The lesson in six steps'));
-  C.forEach(function(c, i){
+  b.appendChild(node('h3', null, 'The lesson in ' + C().length + ' steps'));
+  C().forEach(function(c, i){
     var ex = node('div', 'ex');
     ex.appendChild(node('span', 'tag', 'Idea ' + (i + 1)));
     ex.appendChild(node('p', null, c.title));
@@ -95,7 +122,7 @@ function showHome(){
 
 function showConcept(i){
   ci = i; view = 'concept'; renderNav(); renderStats();
-  var c = C[i], b = $('body'); b.replaceChildren();
+  var c = C()[i], b = $('body'); b.replaceChildren();
   b.appendChild(node('h2', null, c.title));
   b.appendChild(node('p', 'idea', c.idea));
   b.appendChild(node('h3', null, 'Remember'));
@@ -130,9 +157,9 @@ function showConcept(i){
 }
 
 function showPractice(i, q){
-  ci = i; qi = Math.max(0, Math.min(q, C[i].questions.length - 1)); view = 'practice';
+  ci = i; qi = Math.max(0, Math.min(q, C()[i].questions.length - 1)); view = 'practice';
   answered = false; shown = Date.now(); renderNav(); renderStats();
-  var c = C[i], Q = c.questions[qi], b = $('body'); b.replaceChildren();
+  var c = C()[i], Q = c.questions[qi], b = $('body'); b.replaceChildren();
   var meta = node('div', 'meta');
   meta.appendChild(node('span', 'badge', 'Idea ' + (i + 1)));
   meta.appendChild(node('span', 'src', Q.src));
@@ -185,7 +212,7 @@ function showPractice(i, q){
       var raw = ($('numin') ? $('numin').value : '').replace(/[−–]/g, '-').replace(/,/g, '.').trim();
       var v = parseFloat(raw);
       if (isNaN(v)) return;
-      ok = Math.abs(v - Q.ans) < 1e-6; given = raw;
+      ok = Math.abs(v - Q.ans) <= (Q.tol || 1e-6); given = raw;
       S.sel[i + ':' + qi] = raw;
     }
     answered = true;
@@ -200,8 +227,7 @@ function showPractice(i, q){
       });
     } else if ($('numin')) { $('numin').disabled = true; }
     fb.hidden = false; fb.className = 'feedback' + (ok ? ' good' : '');
-    var head = node('div', 'head', ok ? 'Correct!' : 'Not quite. The answer is x = ' + Q.ans + '.');
-    fb.appendChild(head);
+    fb.appendChild(node('div', 'head', ok ? 'Correct!' : 'Not quite. The answer is ' + (Q.type === 'mc' ? Q.options[Q.ans] : 'x = ' + Q.ans) + '.'));
     if (Q.steps && Q.steps.length){
       var ol = node('ol');
       Q.steps.forEach(function(s){ ol.appendChild(node('li', 'mono', s)); });
@@ -217,7 +243,7 @@ function showPractice(i, q){
   next.id = 'next'; next.type = 'button';
   next.addEventListener('click', function(){
     if (qi < c.questions.length - 1) showPractice(i, qi + 1);
-    else if (i < C.length - 1) showConcept(i + 1);
+    else if (i < C().length - 1) showConcept(i + 1);
     else showReport();
   });
   foot.appendChild(next);
@@ -230,7 +256,7 @@ function showPractice(i, q){
 function showReport(){
   view = 'report'; renderNav(); renderStats();
   var b = $('body'); b.replaceChildren();
-  b.appendChild(node('h2', null, 'My result'));
+  b.appendChild(node('h2', null, 'My result · ' + L().lesson));
   var m = latest(), list = Array.from(m.values());
   var right = list.filter(function(a){ return a.ok; }).length;
   var wrong = list.length - right;
@@ -241,11 +267,12 @@ function showReport(){
   });
   b.appendChild(grid);
   var o = overall();
-  if (o.done < o.total) b.appendChild(node('p', 'quiet', 'You have answered ' + o.done + ' of the ' + o.total + ' questions in this lesson.'));
-  else b.appendChild(node('p', 'quiet', 'You have answered all ' + o.total + ' questions in this lesson.'));
+  b.appendChild(node('p', 'quiet', o.done < o.total
+    ? 'You have answered ' + o.done + ' of the ' + o.total + ' questions in ' + L().lesson + '.'
+    : 'You have answered all ' + o.total + ' questions in ' + L().lesson + '.'));
   b.appendChild(node('h3', null, 'By idea'));
   var t = node('table');
-  C.forEach(function(c, i){
+  C().forEach(function(c, i){
     var st = conceptStats(i), tr = node('tr'), name = node('td');
     name.appendChild(node('div', null, c.title));
     var bar = node('div', 'cbar'), fill = node('i');
@@ -258,10 +285,10 @@ function showReport(){
     b.appendChild(node('h3', null, 'Every question you answered'));
     var ul = node('ul', 'att');
     list.slice().sort(function(a, b2){ return b2.t - a.t; }).forEach(function(a){
-      var c = C[a.c], q = c.questions[a.qi], li = node('li');
-      li.appendChild(node('span', 'mk ' + (a.ok ? 'y' : 'n'), a.ok ? '✓' : '✗'));
-      li.appendChild(node('span', 'ans', q.src + ' · ' + q.prompt + ' → your answer: ' + (a.input || '(blank)')));
-      ul.appendChild(li);
+      var q = C()[a.c].questions[a.qi], li2 = node('li');
+      li2.appendChild(node('span', 'mk ' + (a.ok ? 'y' : 'n'), a.ok ? '✓' : '✗'));
+      li2.appendChild(node('span', 'ans', q.src + ' · ' + q.prompt + ' → your answer: ' + (a.input || '(blank)')));
+      ul.appendChild(li2);
     });
     b.appendChild(ul);
   } else {
@@ -274,11 +301,11 @@ function showReport(){
     var reset = node('button', 'btn', 'Start over');
     reset.type = 'button';
     reset.addEventListener('click', function(){
-      if (!confirm('Clear your answers and start again?')) return;
+      if (!confirm('Clear your answers in ' + L().lesson + ' and start again?')) return;
       S = { attempts: [], sel: {} }; save(); showHome();
     });
     foot.appendChild(reset);
   }
   b.appendChild(foot);
 }
-showHome();
+renderHero(); renderSwitcher(); showHome();
