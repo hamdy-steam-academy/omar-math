@@ -253,6 +253,109 @@ function showPractice(i, q){
   b.appendChild(foot);
 }
 
+/* ---------- Exam target: chance of scoring 98% or more ---------- */
+function binomAtLeast(N, p, k){
+  if (k > N) return 0;
+  if (k <= 0) return 1;
+  if (p <= 0) return 0;
+  if (p >= 1) return 1;
+  var q = 1 - p, logC = 0, i;
+  for (i = 1; i <= k; i++) logC += Math.log((N - k + i) / i);
+  var t = Math.exp(logC + k * Math.log(p) + (N - k) * Math.log(q));
+  var sum = t;
+  for (var c = k; c < N; c++){
+    t = t * ((N - c) / (c + 1)) * (p / q);
+    sum += t;
+  }
+  return Math.min(1, sum);
+}
+function neededP(N, k, target){
+  var lo = 0, hi = 1;
+  for (var i = 0; i < 60; i++){
+    var mid = (lo + hi) / 2;
+    if (binomAtLeast(N, mid, k) >= target) hi = mid; else lo = mid;
+  }
+  return hi;
+}
+function pct(x){
+  if (x >= 0.995) return '100%';
+  if (x >= 0.005) return Math.round(x * 100) + '%';
+  if (x > 0) return '<1%';
+  return '0%';
+}
+function examN(){
+  var v = parseInt(localStorage.getItem('omar-exam-n') || '25', 10);
+  if (!v || v < 10 || v > 60) v = 25;
+  return v;
+}
+function examBlock(){
+  var o = overall();
+  var acc = o.done ? o.r / o.done : null;
+  var wrap = node('div', 'exam');
+  var head = node('div', 'exam-head');
+  head.appendChild(node('b', null, 'Exam target'));
+  head.appendChild(node('span', 'quiet', 'Your chance of scoring 98% or more'));
+  wrap.appendChild(head);
+  var lab = node('label', 'exam-n');
+  lab.appendChild(document.createTextNode('Exam questions'));
+  var inp = node('input'); inp.type = 'number'; inp.id = 'examN';
+  inp.min = '10'; inp.max = '60'; inp.step = '1';
+  inp.value = String(examN());
+  lab.appendChild(inp);
+  wrap.appendChild(lab);
+  var grid = node('div', 'exam-grid');
+  wrap.appendChild(grid);
+  var line = node('p', 'exam-line');
+  wrap.appendChild(line);
+  var tbl = node('table', 'exam-table');
+  var thead = node('tr');
+  var th1 = node('th', null, 'Accuracy in practice'); th1.style.width = '58%';
+  var th2 = node('th', null, 'Chance on 25 questions'); th2.style.textAlign = 'right';
+  thead.appendChild(th1); thead.appendChild(th2);
+  tbl.appendChild(thead);
+  [['90%', '7%'], ['95%', '28%'], ['96%', '36%'], ['98%', '60%'], ['99%', '78%'], ['100%', '100%']].forEach(function(r){
+    var tr = node('tr');
+    tr.appendChild(node('td', null, r[0]));
+    var td = node('td', null, r[1]); td.style.textAlign = 'right';
+    tr.appendChild(td);
+    tbl.appendChild(tr);
+  });
+  wrap.appendChild(tbl);
+
+  function draw(){
+    var N = parseInt(inp.value, 10);
+    if (!N || N < 10) N = 10;
+    if (N > 60) N = 60;
+    if (String(N) !== inp.value) inp.value = String(N);
+    try { localStorage.setItem('omar-exam-n', String(N)); } catch(e){}
+    var k = Math.ceil(0.98 * N), allowed = N - k;
+    grid.replaceChildren();
+    function cell(label, value){
+      var d = node('div');
+      d.appendChild(node('span', null, label));
+      d.appendChild(node('b', null, value));
+      grid.appendChild(d);
+    }
+    cell('Allowed mistakes', allowed + ' of ' + N);
+    cell('Chance of 98%+', acc == null ? '—' : pct(binomAtLeast(N, acc, k)));
+    cell('Accuracy for 95% confidence', acc == null ? '—' : (neededP(N, k, 0.95) * 100).toFixed(1) + '%');
+    if (acc == null){
+      line.textContent = 'Answer some questions first and your chance of reaching 98% appears here.';
+    } else if (acc >= 1){
+      line.textContent = 'Target reached — keep it clean.';
+    } else {
+      var first = allowed === 0
+        ? '98% on a ' + N + '-question exam means zero mistakes.'
+        : '98% on a ' + N + '-question exam allows ' + allowed + (allowed === 1 ? ' mistake.' : ' mistakes.');
+      line.textContent = first + ' One clean run of all ' + o.total + ' questions in this lesson is the only proof.';
+    }
+  }
+  inp.addEventListener('input', draw);
+  inp.addEventListener('change', draw);
+  draw();
+  return wrap;
+}
+
 function showReport(){
   view = 'report'; renderNav(); renderStats();
   var b = $('body'); b.replaceChildren();
@@ -270,6 +373,7 @@ function showReport(){
   b.appendChild(node('p', 'quiet', o.done < o.total
     ? 'You have answered ' + o.done + ' of the ' + o.total + ' questions in ' + L().lesson + '.'
     : 'You have answered all ' + o.total + ' questions in ' + L().lesson + '.'));
+  b.appendChild(examBlock());
   b.appendChild(node('h3', null, 'By idea'));
   var t = node('table');
   C().forEach(function(c, i){
